@@ -89,6 +89,39 @@ afterthought.
 Say both of these out loud when you present the redesign, or the first question you get
 will be "why is the target column empty".
 
+**The arrows don't carry either.** The to-be starts as a straight line: its steps are new
+records with new ids, and none of the as-is `transitions` come across. A redesign that
+removes a loop or moves a disqualifying check earlier changes the flow as much as the
+steps, so propose the to-be's arrows as part of the design (below).
+
+## Propose the to-be's arrows
+
+Redesign the flow, not only the steps. Read the as-is `flow` from `kowalah_get_process`
+and look for:
+
+- **A loop to remove or shorten.** A review that goes round three times is often a missing
+  acceptance criterion upstream. Fix the cause and the loop goes, or drops to once.
+- **An early disqualifying exit.** If items are disqualified late, after several steps of
+  work, add the check at the front and an `exit` with `exit_outcome` `disqualified` there.
+- **A branch that routes the simple cases past the heavy steps.** Give it a share only if
+  someone can say what it will be, and flag it as an estimate.
+- **Work that can run in parallel** instead of waiting in line: a `next` arrow with
+  `parallel: true`.
+
+Then propose the to-be's full set of arrows, using the to-be's step ids (read it with
+`kowalah_get_process` on the redesign's id). Show the set in plain words beside the as-is
+flow, and mark which arrows changed and why. Shares on a process that hasn't run yet are
+estimates: say so, and leave a share null where nobody can estimate it.
+
+Only after a clear yes, save them with `kowalah_save_process_transitions` on the
+**redesign's id**, sending the whole set, with a `reason` saying it is the proposed flow.
+Relay any warnings. Never change the as-is arrows here: the as-is records what happens
+today, and the redesign is still a proposal. If the redesign is linear by design, leave it
+with no arrows.
+
+With competing options, each to-be gets its own arrows. The flow is often where two
+options differ most.
+
 ## Competing options are allowed and usually better
 
 Call `kowalah_propose_redesign` twice and you get option A beside option B, both held
@@ -108,6 +141,8 @@ argument:
 - Which steps were eliminated and what made them unnecessary
 - Which were merged and what handoff that removes
 - What the constraint step becomes
+- How the flow changes: the loops removed or shortened, where items now leave, and how
+  the exit mix is expected to move
 - What the elapsed-time claim rests on — and flag it as an estimate, because the to-be's
   timings are exactly that until the process runs
 
@@ -124,3 +159,5 @@ Check the `access` block on `kowalah_get_process` first. **When `can_edit` is fa
 route is `kowalah_propose_process_change`** — it files an opportunity against the process
 (optionally pinned to one step) so the owner can pick it up. Nothing about the process
 changes. Anyone may propose against any process they can see, so this route is always open.
+That covers a proposed change to the flow too: describe the arrows in the proposal rather
+than saving them.
