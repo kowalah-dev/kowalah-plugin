@@ -2,7 +2,7 @@
   "name": "kowalah",
   "displayName": "Kowalah",
   "version": "1.0.2",
-  "description": "Run your AI operating model from Claude. Read your vision map and process coverage, diagnose where cycle time goes, redesign processes, set quality bars on AI-run steps, track your AI tools and outcomes, raise opportunities, and turn it into dashboards, decks and scheduled updates. Connects to your Kowalah account.",
+  "description": "See how good marketing teams work, set it up for yours, and hit your number with the same team. For marketing leaders: set your team up once (what you sell, your number, who owns what, your tools), then run demand gen processes such as inbound lead response the way the best teams do, with an owner and a KPI for every step, sourced benchmarks and your real numbers from the tools you've connected. With Kowalah, your team keeps its version, its goals and the results.",
   "author": {
     "name": "Kowalah",
     "url": "https://kowalah.com"
@@ -12,11 +12,11 @@
   "license": "MIT",
   "privacyPolicyUrl": "https://www.kowalah.com/privacy-policy",
   "keywords": [
-    "ai-transformation",
-    "operating-model",
-    "process-redesign",
-    "business-process",
-    "change-management",
-    "ai-implementation"
+    "marketing",
+    "demand-generation",
+    "lead-management",
+    "marketing-operations",
+    "revenue-marketing",
+    "business-process"
   ]
 }
