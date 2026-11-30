@@ -133,23 +133,35 @@ they can't edit, they can propose a change instead.
 |---|---|
 | `/kowalah:marketing-team-context` | Set your team up once: what you sell and to whom, your share of the number, who owns what, your tools and the processes you run today. Every other skill reads it first and asks only for what's missing. Also connects Kowalah and checks which organisation you landed in. |
 | `/kowalah:inbound-response` | How fast should we follow up leads, and who does it? Set up, improve or run inbound response and signal follow-up, from the form fill or buying signal to a meeting handed to sales. Replies to a lead and follow-ups on a signal are drafted for you to approve. |
+| `/kowalah:lead-handoff` | Sales says our leads are rubbish. Agree what a good lead is, scoring both teams trust, the handoff and the feedback that comes back. |
+| `/kowalah:pipeline-review` | Where are we against plan, and what do we do about it? A review that ends in decisions, built from your real pipeline. |
+| `/kowalah:marketing-plan` | Build next quarter's plan that finance will back: work back from the number to channels, budget and people, with the assumptions written down. |
+| `/kowalah:campaign-planning` | Plan a campaign that moves pipeline: who it's for, what it says, channels, cost, owners and how you'll know it worked. |
+| `/kowalah:nurture` | What do we do with leads who aren't ready? Who goes in, what they get, and what brings them back to sales. |
+| `/kowalah:event-programme` | Before, on the day and after: run an event that turns into pipeline, including the follow-up. |
+| `/kowalah:target-accounts` | Run a programme for your top accounts with sales: which accounts, who in each, what you say. |
+| `/kowalah:product-launch` | Launching something next month: the plan, the owners, and making sure sales and customers actually use it. |
+| `/kowalah:win-loss-and-competitors` | Why do we lose, and to whom? Win-loss interviews, the readout and battlecards that stay current. |
+| `/kowalah:customer-onboarding` | New customers take too long to get value: marketing's part in getting them to a first result, alongside customer success. |
+| `/kowalah:churn-reduction` | Which customers are at risk, and what do we do? Spot them early and run the plays, with customer success. |
 | `/kowalah:spot-opportunities` | Talk through your team's work and find where AI would help you hit your number, starting from what you already run and what already exists. |
 | `/kowalah:outcomes` | Record what your team's AI work has delivered, on the step it happened in and against the goal it counts towards, and report it honestly: verified apart from claimed, recurring apart from one-off. |
 | `/kowalah:raise-opportunity` | Raise an idea properly: check what exists, say what it would move, score it, and put it on your organisation's backlog. |
 
 Skills activate on their own when the context fits; the slash commands are there when you
-want to be explicit. More process skills follow: lead handoff, pipeline review, nurture,
-campaign planning and the marketing plan.
+want to be explicit.
 
 ## How the skills work
 
-**Each process skill works at three levels.** On its own, it carries how good teams run
-the process: the steps, an owner and a KPI for each, sourced benchmarks, the common ways
-it goes wrong, and something concrete at the end (an agreement with sales, a gap read, this
-week's list). With Kowalah, it reads the published reference process and uses that over its
-own copy, lets the team adopt it or compare it with its own, finds agents on the shelf for
-weak steps, and logs the results. With your other connectors (CRM, marketing automation,
-analytics, intent, enrichment), it reads your real numbers.
+**The skill holds the method; Kowalah holds the process.** Each process skill knows how to
+run the work with you: the questions to ask, three modes (set it up, improve what we have,
+run it this week), and something concrete at the end, such as an agreement with sales, a
+plan or this week's list. The process itself (its steps, an owner and a KPI for each,
+sourced benchmarks and checks) comes from Kowalah's reference map for that work, so it
+stays current. Where there's no reference map yet, the skill builds the process with you
+from how you work today, says it isn't a Kowalah reference, and offers to keep it as your
+team's own. With your other connectors (CRM, marketing automation, analytics, intent,
+enrichment), it reads your real numbers.
 
 **Context first.** Every skill reads the team context before it asks anything, and asks
 only for what's missing.
@@ -173,7 +185,7 @@ a finding, not a zero.
   mcp.json             The same Kowalah server, in the shape Cursor reads
 assets/                Plugin icon for Cursor and Codex
 .mcp.json              Registers mcp.kowalah.com as an authenticated HTTP connector
-skills/                Five skills, one directory each. `marketing-team-context` also
+skills/                Sixteen skills, one directory each. `marketing-team-context` also
                        covers connecting and troubleshooting
 ```
 
