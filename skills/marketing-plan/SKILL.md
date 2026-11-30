@@ -1,6 +1,6 @@
 ---
 name: marketing-plan
-description: How do we build next quarter's plan so finance will back it? Set up, improve or run the team's marketing plan, from the number you're asked to deliver to the channels, budget and people that get you there, and the assumptions finance will test. Use for "build our Q1 plan", "how much pipeline can we deliver with this budget", "finance wants a plan by Friday", "where should we spend next quarter", "we've been given a bigger number", "work back from the target", "defend our budget", or "re-plan because we're behind".
+description: How do we build next quarter's plan so finance will back it? Set up, improve or run the team's marketing plan, from the number you're asked to deliver to the channels, budget and people that get you there, and the assumptions finance will test. Use for "build our Q1 plan", "how much pipeline can we deliver with this budget", "finance wants a plan by Friday", "where should we spend next quarter", "we've been given a bigger number", "work back from the target", "defend our budget", "where are we on budget", "what's unspent", or "re-plan because we're behind".
 ---
 
 # Marketing plan
@@ -94,6 +94,16 @@ The output is a **plan review**: which assumptions held, which didn't, and what 
 
 The output is a **plan check**: on track or not, against each assumption, and any move to
 make now. If it turns into a full review of pipeline, hand over to `pipeline-review`.
+
+## Track spend against plan
+
+Monthly, or when they ask "where are we on budget": compare spend with the plan, line by
+line. Read actuals from their finance or BI tool if it's connected, or from an export, and
+add what's committed but not yet invoiced (signed contracts, booked events, agency
+retainers). Then reforecast the rest of the period: what will land where, what's at risk of
+going unspent, and what's over. Finish with what to move, and what each move does to the
+number. Name the source and date for every figure, and never change anything in their
+finance tools.
 
 ## Defend the budget
 

@@ -134,8 +134,8 @@ they can't edit, they can propose a change instead.
 | `/kowalah:marketing-team-context` | Set your team up once: what you sell and to whom, your share of the number, who owns what, your tools and the processes you run today. Every other skill reads it first and asks only for what's missing. Also connects Kowalah and checks which organisation you landed in. |
 | `/kowalah:inbound-response` | How fast should we follow up leads, and who does it? Set up, improve or run inbound response and signal follow-up, from the form fill or buying signal to a meeting handed to sales. Replies to a lead and follow-ups on a signal are drafted for you to approve. |
 | `/kowalah:lead-handoff` | Sales says our leads are rubbish. Agree what a good lead is, scoring both teams trust, the handoff and the feedback that comes back. |
-| `/kowalah:pipeline-review` | Where are we against plan, and what do we do about it? A review that ends in decisions, built from your real pipeline. |
-| `/kowalah:marketing-plan` | Build next quarter's plan that finance will back: work back from the number to channels, budget and people, with the assumptions written down. |
+| `/kowalah:pipeline-review` | Where are we against plan, and what do we do about it? A review that ends in decisions, built from your real pipeline, and the quarterly board update. |
+| `/kowalah:marketing-plan` | Build next quarter's plan that finance will back: work back from the number to channels, budget and people, with the assumptions written down. Track spend against it each month. |
 | `/kowalah:campaign-planning` | Plan a campaign that moves pipeline: who it's for, what it says, channels, cost, owners and how you'll know it worked. |
 | `/kowalah:nurture` | What do we do with leads who aren't ready? Who goes in, what they get, and what brings them back to sales. |
 | `/kowalah:event-programme` | Before, on the day and after: run an event that turns into pipeline, including the follow-up. |
@@ -144,6 +144,11 @@ they can't edit, they can propose a change instead.
 | `/kowalah:win-loss-and-competitors` | Why do we lose, and to whom? Win-loss interviews, the readout and battlecards that stay current. |
 | `/kowalah:customer-onboarding` | New customers take too long to get value: marketing's part in getting them to a first result, alongside customer success. |
 | `/kowalah:churn-reduction` | Which customers are at risk, and what do we do? Spot them early and run the plays, with customer success. |
+| `/kowalah:positioning-and-messaging` | Is everyone saying the same thing about us? Set the positioning, pillars, proof points, voice and claims you don't make once, keep them current, and check work against them. Every other skill writes from what it stores. |
+| `/kowalah:content-production` | Get more good content out without it all going through you: brief, draft, review, approval, publish, repurpose and measure, with owners and approval gates. |
+| `/kowalah:customer-advocacy` | Case studies, references and reviews: find happy customers, ask at the right moment, get their approval and don't over-ask the same ones. |
+| `/kowalah:marketing-requests` | Everyone wants something from marketing: intake, triage against the team's number, response times and a reasoned no. |
+| `/kowalah:new-marketer-onboarding` | A new hire's first weeks, built from what the team keeps in Kowalah: what you sell, the number, who owns what and how each process runs. |
 | `/kowalah:spot-opportunities` | Talk through your team's work and find where AI would help you hit your number, starting from what you already run and what already exists. |
 | `/kowalah:outcomes` | Record what your team's AI work has delivered, on the step it happened in and against the goal it counts towards, and report it honestly: verified apart from claimed, recurring apart from one-off. |
 | `/kowalah:raise-opportunity` | Raise an idea properly: check what exists, say what it would move, score it, and put it on your organisation's backlog. |
@@ -185,7 +190,7 @@ a finding, not a zero.
   mcp.json             The same Kowalah server, in the shape Cursor reads
 assets/                Plugin icon for Cursor and Codex
 .mcp.json              Registers mcp.kowalah.com as an authenticated HTTP connector
-skills/                Sixteen skills, one directory each. `marketing-team-context` also
+skills/                Twenty-one skills, one directory each. `marketing-team-context` also
                        covers connecting and troubleshooting
 ```
 

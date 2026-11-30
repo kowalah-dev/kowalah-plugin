@@ -1,0 +1,177 @@
+---
+name: customer-advocacy
+description: We need case studies, references and reviews. Who's asking customers? Set up, improve or run how your team finds happy customers, asks them at the right moment, gets their approval, produces the story, and looks after the reference pool so the same customers aren't asked every time, alongside customer success and sales. Use for "we need more case studies", "sales keeps asking for references", "how do we get reviews", "which customers would speak for us", "write up this customer story", "we keep asking the same three customers", "set up a customer advocacy programme", or "find proof for this launch".
+---
+
+# Customer advocacy
+
+For the marketing team leader who needs proof (case studies, quotes, references, reviews)
+and keeps finding that nobody owns asking for it. The job is a steady supply of customer
+proof, asked for at the right moment, approved by the customer, and shared fairly so the
+best customers aren't worn out.
+
+Advocacy usually stalls because it sits between teams. Customer success knows who's happy,
+sales needs the reference, marketing writes the story, and nobody asks. Be clear who owns
+each part: usually customer success owns the relationship and says when to ask, sales owns
+reference calls on live deals, and marketing owns the programme and the assets. That's
+how it usually works, not a rule.
+
+This skill is the method: how to run the conversation, what to produce and where the
+evidence comes from. **The process itself (its steps, who or what runs each one, its KPIs,
+benchmarks and checks) lives in Kowalah's reference map** when there is one, so it stays
+current. Never write steps, KPIs or benchmarks from memory and present them as Kowalah's.
+
+## Before you start
+
+**1. Read the reference process.** Call `kowalah_get_reference_map` with
+`customer-advocacy`.
+
+- **If it returns,** use it as it returns it: `why_it_matters` opens the conversation,
+  `steps` and `transitions` are the process, each step's `recommended_disposition`,
+  `redesign_pattern` and `escalation_trigger` say how AI takes it and when a person
+  decides, and its `kpis` and `checks` are what to measure and what good looks like. Say
+  which version you're using.
+- **If there's no published map,** say plainly that Kowalah has no reference process for
+  this yet. Build the process with them, from how they work today and good practice, and
+  label it as theirs, not a Kowalah reference. Quote no benchmark you can't source.
+- **If Kowalah isn't connected,** say that connecting keeps the process and who owns each
+  part in one place across marketing, customer success and sales, and offer to connect it
+  (`marketing-team-context` has the steps). Carry on with the principles at the end of
+  this skill.
+
+**2. Read the team context.** `kowalah_get_context`, or `marketing-team-context.md`. You
+need the ICP and segments, `positioning` (so stories prove the pillars), `voice`,
+`claims_we_dont_make`, the handoffs to customer success and sales, and who owns advocacy.
+Ask only for what's missing.
+
+**3. See what's connected.**
+
+| Kind | Examples | What it gives this process |
+|---|---|---|
+| CRM | HubSpot, Salesforce | Customers, deals, reference requests, who's been asked |
+| Customer success platform | Gainsight, ChurnZero, Vitally | Health, milestones reached, renewals |
+| Survey | Delighted, Typeform, Qualtrics | Who scores you highly, and what they said |
+| Support desk | Zendesk, Intercom | Recent issues, so you don't ask at the wrong time |
+| Call recording | Gong, Chorus | What customers said, in their words |
+| Review sites | G2, Capterra | Existing reviews |
+
+Say which you'll use and what's missing. Read from their tools; never copy customer data
+into Kowalah.
+
+**4. Check for their own version.** Look in the team's unit
+(`kowalah_get_operating_model_unit`) for an advocacy or reference process, and read it
+with `kowalah_get_process`. Where theirs and the reference differ, theirs comes first.
+
+## Pick the mode
+
+- **Set it up:** there's no programme, and proof is gathered when someone panics.
+- **Improve what we have:** it exists, but the same customers are asked every time, or
+  stories take months to approve.
+- **Run it this week:** work this week's asks, approvals and reference requests.
+
+## Set it up
+
+The output is an **advocacy programme on a page**. The frame is in `references/outputs.md`.
+
+1. **Agree the moments to ask:** a milestone reached, a strong survey score, a renewal, a
+   good result reported to customer success. Avoid asking after a support issue or during
+   a renewal negotiation.
+2. **Agree who asks.** Usually the person who owns the relationship, with marketing
+   preparing the ask.
+3. **Agree the kinds of advocacy,** from light to heavy: a review, a quote, a logo, a case
+   study, a reference call, speaking at an event. Customers start light.
+4. **Agree consent and approval:** what the customer approves (every quote, every figure,
+   the use of their name and logo), in writing, and where it's recorded.
+5. **Agree the pool rules:** how often any one customer is asked, and who decides when
+   sales wants the same customer twice.
+6. **Agree where proof goes:** which pillars and segments need it most, so stories fill
+   gaps rather than repeat what's there.
+
+## Improve what we have
+
+The output is an **advocacy review**: where proof is thin, which customers are over-asked,
+and the two or three changes that matter most.
+
+1. **Map the proof you have** against the pillars and segments. Where are the gaps?
+2. **Check the pool:** who's been asked, how often, and when.
+3. **Trace recent stories** from ask to published. Where did each wait?
+4. **Recommend changes,** each with the step, the owner, the KPI it should move and how
+   they'll know.
+
+## Run it this week
+
+The output is **this week's advocacy list**: customers ready to ask, approvals waiting,
+and reference requests to fill.
+
+1. Pull customers who hit a moment to ask, from customer success or survey tools.
+2. Check each against recent support issues and the pool rules.
+3. Draft the ask for the relationship owner to send. Never contact a customer without an
+   explicit yes.
+4. List approvals waiting with the customer, and reference requests from sales.
+
+## Write up this customer story
+
+From an interview transcript, notes or a call recording: draft the story in the team's
+voice, as challenge, what changed and the result. Use the customer's own words, quoted
+accurately. Every figure comes from the customer and is marked for their approval. Never
+invent or round up a result. The draft goes to the customer for approval before anything
+is published.
+
+## Find a reference for this deal
+
+From the deal's segment, size, use case and competitor: suggest customers from the pool who
+match and haven't been asked recently, with why each fits. The relationship owner decides
+and asks.
+
+## Keep it in Kowalah
+
+- **With a map,** admins and core team adopt it with `kowalah_adopt_reference_map` and the
+  team's `org_unit_id`, then capture how each step is done today with
+  `kowalah_save_process_step` (`current_disposition`). Members suggest it to their admin
+  through `raise-opportunity`.
+- **Without a map,** offer to save their process with `kowalah_save_process` and
+  `kowalah_save_process_step`: each step with its owner (marketing, customer success or
+  sales) and how it's done today. Add KPIs with `kowalah_save_process` `kpis`:
+  `baseline_value` now, `target_value` once agreed, and `benchmark_value` only with a
+  `benchmark_source`.
+- **Weak steps:** check the shelf with `kowalah_find_accelerator` (for example "case study
+  drafting", "reference matching"). Before a step goes to an agent, agree its check with
+  the owner and save it with `kowalah_save_process_step_eval`. Propose changes to an
+  existing process with `kowalah_propose_redesign` or `kowalah_propose_process_change`. If
+  nothing fits, offer `raise-opportunity`.
+- **Proof that wins:** offer to add strong, approved proof points to the messaging house
+  through `positioning-and-messaging`.
+
+## Real numbers
+
+Customers asked, agreed and declined, and reference requests, come from the CRM; health
+and milestones from the customer success platform; scores from survey tools; reviews from
+review sites. Name the source and date range. A number that can't be read is a finding,
+not a zero.
+
+## Log what happened
+
+Offer to record what changed, only with a yes: a KPI reading with `kowalah_save_process`
+`kpis` (`current_value`), progress on the team's goal with `kowalah_record_goal_reading`,
+and value delivered through `outcomes`. Without Kowalah, add a dated line to
+`marketing-team-context.md`. Feed new proof into `win-loss-and-competitors` and
+`product-launch` where it helps.
+
+## Principles that hold whatever the version
+
+- Ask at a moment of success, never after a problem.
+- The person who owns the relationship asks.
+- Start light: a quote before a case study, a case study before a reference call.
+- The customer approves every quote, figure and use of their name, in writing.
+- Share the pool fairly, so the best customers aren't worn out.
+- Gather proof where the messaging has gaps.
+- Thank customers, and tell them where their story was used.
+
+## Rules
+
+- **Never contact a customer without an explicit yes,** and nothing is published or sent
+  without one.
+- **Customer quotes are accurate and used only as the customer has approved.**
+- **No invented customers, quotes or results,** and no rounding up a figure.
+- **No steps, KPIs or benchmarks from memory presented as Kowalah's or as sourced.**
+- **Name the work, not the tool:** the ask, the approval, the pool.
