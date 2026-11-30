@@ -1,6 +1,6 @@
 ---
 name: customer-onboarding
-description: Why do new customers take so long to get value, and what do we do about it? Set up, improve or run how your team welcomes new customers and gets them to their first result, alongside customer success. Use for "new customers take too long to get going", "what should onboarding look like", "write our welcome sequence", "plan this customer's first 90 days", "who owns onboarding, marketing or CS", "customers sign and go quiet", "what's our time to value", or "which new customers are stuck".
+description: Why do new customers take so long to get value, and what do we do about it? Set up, improve or run how your team welcomes new customers and gets them to their first result, alongside customer success. Not for customers at risk, renewals or expansion (`churn-reduction`). Use for "new customers take too long to get going", "what should onboarding look like", "write our welcome sequence", "plan this customer's first 90 days", "who owns onboarding, marketing or CS", "customers sign and go quiet", "what's our time to value", or "which new customers are stuck".
 ---
 
 # Customer onboarding

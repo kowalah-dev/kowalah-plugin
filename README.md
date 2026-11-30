@@ -143,12 +143,18 @@ they can't edit, they can propose a change instead.
 | `/kowalah:product-launch` | Launching something next month: the plan, the owners, and making sure sales and customers actually use it. |
 | `/kowalah:win-loss-and-competitors` | Why do we lose, and to whom? Win-loss interviews, the readout and battlecards that stay current. |
 | `/kowalah:customer-onboarding` | New customers take too long to get value: marketing's part in getting them to a first result, alongside customer success. |
-| `/kowalah:churn-reduction` | Which customers are at risk, and what do we do? Spot them early and run the plays, with customer success. |
+| `/kowalah:churn-reduction` | Which customers are at risk, and who's ready to buy more? Spot risk early, treat renewal as year-round work, and grow the customers who stay, with customer success. |
 | `/kowalah:positioning-and-messaging` | Is everyone saying the same thing about us? Set the positioning, pillars, proof points, voice and claims you don't make once, keep them current, and check work against them. Every other skill writes from what it stores. |
 | `/kowalah:content-production` | Get more good content out without it all going through you: brief, draft, review, approval, publish, repurpose and measure, with owners and approval gates. |
 | `/kowalah:customer-advocacy` | Case studies, references and reviews: find happy customers, ask at the right moment, get their approval and don't over-ask the same ones. |
 | `/kowalah:marketing-requests` | Everyone wants something from marketing: intake, triage against the team's number, response times and a reasoned no. |
 | `/kowalah:new-marketer-onboarding` | A new hire's first weeks, built from what the team keeps in Kowalah: what you sell, the number, who owns what and how each process runs. |
+| `/kowalah:referrals` | How do we get more referrals? One owner across teams, the right contact named before anyone asks, the closest person makes the ask, and results reported in one place. |
+| `/kowalah:customer-interviews` | When did we last talk to customers about why they bought? A standing interview programme by persona, covering buying, expanding, renewing and leaving, feeding positioning, win-loss and content. |
+| `/kowalah:buyer-enablement-tools` | What can we give buyers so they can make the case internally? Diagnostics and business-case tools built with sales, customer success and product, tested with real users. |
+| `/kowalah:growth-experiments` | What should we test next to grow pipeline? A small rotating team that scores ideas, runs tests, keeps the winners and stops the rest. |
+| `/kowalah:sales-plays` | How do we get sales to actually use what marketing makes? Small plays for specific buyer and seller situations, in the flow of work, measured by what changes. |
+| `/kowalah:website` | Who owns the website, and is it doing its job? Page owners, how changes get in and published, a monthly review, and copy that matches your positioning. Not SEO or conversion craft. |
 | `/kowalah:spot-opportunities` | Talk through your team's work and find where AI would help you hit your number, starting from what you already run and what already exists. |
 | `/kowalah:outcomes` | Record what your team's AI work has delivered, on the step it happened in and against the goal it counts towards, and report it honestly: verified apart from claimed, recurring apart from one-off. |
 | `/kowalah:raise-opportunity` | Raise an idea properly: check what exists, say what it would move, score it, and put it on your organisation's backlog. |
@@ -190,7 +196,7 @@ a finding, not a zero.
   mcp.json             The same Kowalah server, in the shape Cursor reads
 assets/                Plugin icon for Cursor and Codex
 .mcp.json              Registers mcp.kowalah.com as an authenticated HTTP connector
-skills/                Twenty-one skills, one directory each. `marketing-team-context` also
+skills/                Twenty-seven skills, one directory each. `marketing-team-context` also
                        covers connecting and troubleshooting
 ```
 

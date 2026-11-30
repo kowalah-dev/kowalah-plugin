@@ -1,6 +1,6 @@
 ---
 name: new-marketer-onboarding
-description: We've hired someone. How do they learn how we work here? Build a new marketer's first weeks from what the team already keeps (what we sell, the number, who owns what, our processes and their KPIs), so they learn how things are done here, not from a stale wiki. Use for "we've got a new starter on Monday", "write an onboarding plan for our new demand gen manager", "how do I get up to speed", "I've just joined the marketing team", "what should a new hire read first", "who should they meet", or "set up onboarding for the team".
+description: We've hired someone. How do they learn how we work here? Build a new marketer's first weeks from what the team already keeps (what we sell, the number, who owns what, our processes and their KPIs), so they learn how things are done here, not from a stale wiki. Not for setting up the team context in the first place (`marketing-team-context`). Use for "we've got a new starter on Monday", "write an onboarding plan for our new demand gen manager", "how do I get up to speed", "I've just joined the marketing team", "what should a new hire read first", "who should they meet", or "set up onboarding for the team".
 ---
 
 # New marketer onboarding

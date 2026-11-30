@@ -1,6 +1,6 @@
 ---
 name: campaign-planning
-description: How do we plan a campaign that actually moves pipeline? Who it's for, what it says, which channels, what it costs, who does what, and how you'll know it worked. Use for "plan a campaign", "we need a campaign for Q1", "write the campaign brief", "which channels should we use", "how much should we spend on this", "why didn't our last campaign work", "run this week's campaign tasks", or "set up how we plan campaigns".
+description: How do we plan a campaign that actually moves pipeline? Who it's for, what it says, which channels, what it costs, who does what, and how you'll know it worked. Not for events (`event-programme`), launches (`product-launch`) or small tests (`growth-experiments`). Use for "plan a campaign", "we need a campaign for Q1", "write the campaign brief", "which channels should we use", "how much should we spend on this", "why didn't our last campaign work", "run this week's campaign tasks", or "set up how we plan campaigns".
 ---
 
 # Campaign planning

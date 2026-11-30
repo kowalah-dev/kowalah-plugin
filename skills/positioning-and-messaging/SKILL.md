@@ -1,6 +1,6 @@
 ---
 name: positioning-and-messaging
-description: Is everyone saying the same thing about us? Set up, improve or run your positioning and messaging, from the one line that says what you do and for whom to the pillars, proof points, voice and claims you never make, kept in one place the whole team and every skill reads. Use for "write our positioning", "build a messaging house", "our website, sales deck and ads all say different things", "what's our tone of voice", "check this copy is on message", "what claims can we make", "a new competitor launched, do we need to change our messaging", or "update our positioning".
+description: Is everyone saying the same thing about us? Set up, improve or run your positioning and messaging, from the one line that says what you do and for whom to the pillars, proof points, voice and claims you never make, kept in one place the whole team and every skill reads. Not for why deals are lost (`win-loss-and-competitors`) or a customer interview programme (`customer-interviews`). Use for "write our positioning", "build a messaging house", "our website, sales deck and ads all say different things", "what's our tone of voice", "check this copy is on message", "what claims can we make", "a new competitor launched, do we need to change our messaging", or "update our positioning".
 ---
 
 # Positioning and messaging

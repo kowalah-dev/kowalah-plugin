@@ -1,6 +1,6 @@
 ---
 name: win-loss-and-competitors
-description: Why do we lose, and to whom? Set up, improve or run your team's win-loss reviews and competitive intelligence, from the closed deal to a sharper message and a battlecard sales actually uses. Use for "why did we lose this deal", "who are we losing to", "what do buyers say about us", "set up win-loss interviews", "write a battlecard for this competitor", "our positioning isn't landing", "a new competitor keeps coming up", "what did we learn from last quarter's losses", or "update our competitor list".
+description: Why do we lose, and to whom? Set up, improve or run your team's win-loss reviews and competitive intelligence, from the closed deal to a sharper message and a battlecard sales actually uses. Not for setting the positioning itself (`positioning-and-messaging`) or a standing interview programme (`customer-interviews`). Use for "why did we lose this deal", "who are we losing to", "what do buyers say about us", "set up win-loss interviews", "write a battlecard for this competitor", "our positioning isn't landing", "a new competitor keeps coming up", "what did we learn from last quarter's losses", "update our competitor list", "sales keep hearing the same product gap", "is our pricing losing us deals", or "set up a product and pricing feedback loop".
 ---
 
 # Win-loss and competitors
@@ -140,6 +140,26 @@ Offer to update the organisation's `competitors` and `positioning` sections with
 `kowalah_update_context`, as drafts (`source: "proposed"`), with a one-line reason.
 Members can't change the organisation layer: draft it and suggest who to send it to.
 Without Kowalah, update `marketing-team-context.md`.
+
+## Run the monthly product and pricing feedback
+
+What sales and customer success hear about the product and the price rarely reaches the
+people who decide. A short monthly loop fixes that.
+
+1. **Keep an open channel** where anyone in the field can drop a story: what the buyer
+   said, about which deal or customer, and what it cost.
+2. **A small group meets monthly,** with someone from marketing, sales, customer success
+   and product. Rotate the members so the loop doesn't belong to one person.
+3. **Prioritise before the meeting.** Members read the items and pick the ones that
+   matter, so the hour is spent deciding, not reading.
+4. **Triage each item** into one of three: enablement (sales can handle it with better
+   material), product (a gap to raise with product) or pricing (how it's packaged or
+   priced).
+5. **Review pricing regularly,** using what this loop and the win-loss reviews have
+   gathered, not one loud deal.
+
+Output: a one-page note of what was raised, where each item went and who owns it. Product
+gaps that need help can go to `raise-opportunity`.
 
 ## Keep it in Kowalah
 

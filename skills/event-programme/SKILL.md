@@ -1,6 +1,6 @@
 ---
 name: event-programme
-description: We're running an event. What do we do before, on the day and after, so it turns into pipeline? Plan, run and follow up events, webinars, roundtables and trade shows. Use for "we've got a stand at a trade show", "plan our webinar", "who should we invite", "how do we follow up these attendees", "our events don't produce pipeline", "write the event run sheet", or "is this event worth it".
+description: We're running an event. What do we do before, on the day and after, so it turns into pipeline? Plan, run and follow up events, webinars, roundtables and trade shows. Not for a campaign with no event (`campaign-planning`) or replying to one lead (`inbound-response`). Use for "we've got a stand at a trade show", "plan our webinar", "who should we invite", "how do we follow up these attendees", "our events don't produce pipeline", "write the event run sheet", or "is this event worth it".
 ---
 
 # Event programme

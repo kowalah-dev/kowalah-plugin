@@ -1,6 +1,6 @@
 ---
 name: outcomes
-description: Record and report what your team's AI work has actually delivered, such as hours saved, meetings booked, pipeline won or a faster response, on the process or step it happened in, against the goal it counts towards. Use for "log that win", "we're saving 5 hours a week on this", "that signal turned into a meeting", "what has AI done for my team", "what has this agent delivered", "how are we tracking against our number", "I need results for my QBR", or checking a claimed result before it goes in a board pack.
+description: Record and report what your team's AI work has actually delivered, such as hours saved, meetings booked, pipeline won or a faster response, on the process or step it happened in, against the goal it counts towards. Not for the pipeline review itself (`pipeline-review`). Use for "log that win", "we're saving 5 hours a week on this", "that signal turned into a meeting", "what has AI done for my team", "what has this agent delivered", "how are we tracking against our number", "I need results for my QBR", or checking a claimed result before it goes in a board pack.
 ---
 
 # Outcomes

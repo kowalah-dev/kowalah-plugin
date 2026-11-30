@@ -1,6 +1,6 @@
 ---
 name: marketing-team-context
-description: Set your marketing team up once, so every other skill starts from what you've already said. What the organisation sells and to whom, the team's share of the number, who's in the team and what they own, the tools you use and the processes you run today. Use for "set up my team", "here's what we do", "what do you know about my team", "update our context", "we've hired someone", "we've changed CRM", "our target changed", or when Kowalah has just been connected. Other skills read it first and ask only for what's missing.
+description: Set your marketing team up once, so every other skill starts from what you've already said. What the organisation sells and to whom, the team's share of the number, who's in the team and what they own, the tools you use and the processes you run today. Not for the organisation's positioning and messaging (`positioning-and-messaging`). Use for "set up my team", "here's what we do", "what do you know about my team", "update our context", "we've hired someone", "we've changed CRM", "our target changed", or when Kowalah has just been connected. Other skills read it first and ask only for what's missing.
 ---
 
 # Marketing team context

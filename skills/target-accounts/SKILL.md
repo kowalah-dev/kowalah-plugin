@@ -1,6 +1,6 @@
 ---
 name: target-accounts
-description: How do we run a programme for our top accounts? Which accounts, who in each, what we say, and how marketing and sales work them together. Use for "pick our target accounts", "set up ABM", "which accounts should we focus on", "build the account list", "plan plays for our top accounts", "which target accounts are showing intent", "what's happening in our target accounts this week", or "our account-based programme isn't working".
+description: How do we run a programme for our top accounts? Which accounts, who in each, what we say, and how marketing and sales work them together. Not for following up a single signal or hand-raiser (`inbound-response`) or a campaign to a wider audience (`campaign-planning`). Use for "pick our target accounts", "set up ABM", "which accounts should we focus on", "build the account list", "plan plays for our top accounts", "which target accounts are showing intent", "what's happening in our target accounts this week", or "our account-based programme isn't working".
 ---
 
 # Target accounts

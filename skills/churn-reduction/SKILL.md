@@ -1,15 +1,15 @@
 ---
 name: churn-reduction
-description: Which customers are at risk, and what do we do? Set up, improve or run how your team spots customers at risk of leaving and acts in time, alongside customer success. Use for "who's at risk of churning", "why are customers leaving", "what do we send this at-risk customer", "set up a health score", "renewals are coming up", "build a save play", "marketing's role in retention", or "what did churn cost us last quarter".
+description: Which customers are at risk, and what do we do? Set up, improve or run how your team keeps and grows customers, alongside customer success. Spot the ones at risk of leaving and act in time, treat renewal as year-round work, and find who's ready to buy more. Not for a new customer's first weeks (`customer-onboarding`). Use for "who's at risk of churning", "why are customers leaving", "what do we send this at-risk customer", "set up a health score", "renewals are coming up", "build a save play", "marketing's role in retention", "what did churn cost us last quarter", "who should we upsell", "why don't customers buy more", "who owns expansion", or "plan a customer roundtable".
 ---
 
-# Churn reduction
+# Churn reduction, retention and expansion
 
 For the marketing team leader who shares the number after the sale. Customer success
 usually owns each account and the renewal; marketing often owns the plays that reach many
 customers at once: the re-engagement campaigns, the content, the customer stories and the
 signals from email and the website. The job is to spot customers at risk early, act
-before the renewal conversation, and learn why customers leave.
+before the renewal conversation, learn why customers leave, and grow the ones who stay.
 
 By the time a customer says they're leaving, it's usually too late. This process finds the
 signs earlier and makes sure someone acts on each one.
@@ -125,6 +125,25 @@ Read what's on record about the account. Say what the risk is and how sure you a
 a touch that's useful to them (a result they haven't reached, a feature they haven't
 used, a person to talk to), in the team's voice. Never pretend not to know they're
 struggling, and never send it without a yes.
+
+## Renewal is year-round
+
+Treat renewal as work that runs all year, not a conversation in the last month. Know who
+owns each renewal, check value delivered against what the customer bought it for well
+before the date, and start the renewal conversation early enough to fix what's wrong.
+
+## Grow the customers who stay
+
+1. **One clear owner for upsell and cross-sell.** Agree who it is (account management,
+   customer success or sales) and what marketing feeds them. Without one owner, nobody
+   does it.
+2. **Interview customers who did and didn't expand,** regularly. Ask what made them buy
+   more, or what stopped them. Keep their words apart from the team's assumptions.
+3. **Bring customers together by persona:** roundtables, small events and peer groups
+   where customers learn from each other. Expansion often starts there.
+4. **Marketing's plays:** content and campaigns for the next use case, aimed at customers
+   whose usage or goals say they're ready. Nothing goes to a customer without the account
+   owner's yes.
 
 ## Why did this customer leave
 

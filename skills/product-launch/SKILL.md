@@ -1,6 +1,6 @@
 ---
 name: product-launch
-description: We're launching something next month. What needs to happen, who does it, and how do we make sure sales and customers actually use it? Plan and run a product or feature launch from positioning to the first results. Use for "we're launching next month", "write the launch brief", "plan the launch", "how big should this launch be", "sales don't know about the new feature", "write the launch announcement", or "our last launch fell flat".
+description: We're launching something next month. What needs to happen, who does it, and how do we make sure sales and customers actually use it? Plan and run a product or feature launch from positioning to the first results. Not for the sales assets on their own (`sales-plays`) or a campaign with nothing launching (`campaign-planning`). Use for "we're launching next month", "write the launch brief", "plan the launch", "how big should this launch be", "sales don't know about the new feature", "write the launch announcement", or "our last launch fell flat".
 ---
 
 # Product launch

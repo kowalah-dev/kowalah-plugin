@@ -1,6 +1,6 @@
 ---
 name: pipeline-review
-description: Where are we against plan, and what do we do about it? Set up, improve or run the team's regular pipeline review, from the numbers against target to the decisions that close the gap. Use for "are we on track for the quarter", "prep my pipeline review", "where's the gap", "which channels are working", "what should we do to hit the number", "build our weekly marketing report", "why is pipeline down", "what do I tell the CMO on Monday", "prep our QBR", or "write the board update for marketing".
+description: Where are we against plan, and what do we do about it? Set up, improve or run the team's regular pipeline review, from the numbers against target to the decisions that close the gap. Not for building next quarter's plan (`marketing-plan`) or testing new tactics (`growth-experiments`). Use for "are we on track for the quarter", "prep my pipeline review", "where's the gap", "which channels are working", "what should we do to hit the number", "build our weekly marketing report", "why is pipeline down", "what do I tell the CMO on Monday", "prep our QBR", or "write the board update for marketing".
 ---
 
 # Pipeline review

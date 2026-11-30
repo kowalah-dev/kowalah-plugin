@@ -1,6 +1,6 @@
 ---
 name: raise-opportunity
-description: Raise an idea for where AI could help your team, properly. Check what already exists, say what it would move, score it, and put it on your organisation's backlog for triage. Use for "I've got an idea", "we should look into", "can we get help with", "raise this with Kowalah", "log this for later", or when a process review turns up a gap someone wants to act on.
+description: Raise an idea for where AI could help your team, properly. Check what already exists, say what it would move, score it, and put it on your organisation's backlog for triage. Not for testing a growth idea yourself (`growth-experiments`). Use for "I've got an idea", "we should look into", "can we get help with", "raise this with Kowalah", "log this for later", or when a process review turns up a gap someone wants to act on.
 ---
 
 # Raise an opportunity

@@ -1,6 +1,6 @@
 ---
 name: nurture
-description: What do we do with leads who aren't ready? Set up, improve or run nurture for people who fit but aren't buying yet, from who goes in and what they receive to what brings them back to sales. Use for "what do we do with leads that aren't ready", "our nurture emails don't work", "build a nurture programme", "what should we send this lead", "how do we re-engage old leads", "when should a nurtured lead go back to sales", or "our database is full of people we never talk to".
+description: What do we do with leads who aren't ready? Set up, improve or run nurture for people who fit but aren't buying yet, from who goes in and what they receive to what brings them back to sales. Not for the first reply to a new lead (`inbound-response`) or what counts as an MQL (`lead-handoff`). Use for "what do we do with leads that aren't ready", "our nurture emails don't work", "build a nurture programme", "what should we send this lead", "how do we re-engage old leads", "when should a nurtured lead go back to sales", or "our database is full of people we never talk to".
 ---
 
 # Nurture

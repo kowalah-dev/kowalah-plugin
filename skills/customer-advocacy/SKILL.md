@@ -1,6 +1,6 @@
 ---
 name: customer-advocacy
-description: We need case studies, references and reviews. Who's asking customers? Set up, improve or run how your team finds happy customers, asks them at the right moment, gets their approval, produces the story, and looks after the reference pool so the same customers aren't asked every time, alongside customer success and sales. Use for "we need more case studies", "sales keeps asking for references", "how do we get reviews", "which customers would speak for us", "write up this customer story", "we keep asking the same three customers", "set up a customer advocacy programme", or "find proof for this launch".
+description: We need case studies, references and reviews. Who's asking customers? Set up, improve or run how your team finds happy customers, asks them at the right moment, gets their approval, produces the story, and looks after the reference pool so the same customers aren't asked every time, alongside customer success and sales. Not for referrals (`referrals`) or research interviews (`customer-interviews`). Use for "we need more case studies", "sales keeps asking for references", "how do we get reviews", "which customers would speak for us", "write up this customer story", "we keep asking the same three customers", "set up a customer advocacy programme", "find proof for this launch", "where do our buyers talk to each other", "our review-site page is out of date", or "get customers talking about us in their communities".
 ---
 
 # Customer advocacy
@@ -131,6 +131,21 @@ is published.
 From the deal's segment, size, use case and competitor: suggest customers from the pool who
 match and haven't been asked recently, with why each fits. The relationship owner decides
 and asks.
+
+## Where buyers talk to each other
+
+Much of what buyers learn happens where you can't see it: peer communities, review sites,
+podcasts and events run by people in their role. Treat it as part of the programme.
+
+1. **Find each persona's communities** through someone in the team, or a customer, who
+   does that job. Ask where they go for advice, not where marketing thinks they go.
+2. **Note the questions buyers ask there,** in their words. They feed content,
+   positioning and the stories you ask customers for.
+3. **Claim and keep the review-site pages current:** the right categories, current
+   screenshots, and a steady flow of reviews asked for at good moments.
+4. **Give customers the platform,** not the company. A customer speaking on a podcast, at
+   an event or in a video review carries more weight than a vendor answering in a
+   community. Help them do it well, and never post as a customer or script their words.
 
 ## Keep it in Kowalah
 

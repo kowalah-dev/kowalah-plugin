@@ -1,6 +1,6 @@
 ---
 name: marketing-requests
-description: Everyone wants something from marketing. How do we say yes or no? Set up, improve or run how requests from sales, product and leadership reach the team, get triaged against the number, and get a clear answer. Use for "sales keeps asking for one-pagers", "we can't say no to anything", "set up a marketing request form", "how do we prioritise requests", "too many ad hoc asks", "triage this week's requests", "help me turn this request down", or "my team is drowning in favours".
+description: Everyone wants something from marketing. How do we say yes or no? Set up, improve or run how requests from sales, product and leadership reach the team, get triaged against the number, and get a clear answer. Not for running a campaign (`campaign-planning`) or the content workflow (`content-production`). Use for "sales keeps asking for one-pagers", "we can't say no to anything", "set up a marketing request form", "how do we prioritise requests", "too many ad hoc asks", "triage this week's requests", "help me turn this request down", or "my team is drowning in favours".
 ---
 
 # Marketing requests

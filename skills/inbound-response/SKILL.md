@@ -1,6 +1,6 @@
 ---
 name: inbound-response
-description: How fast should we follow up leads, and who does it? Set up, improve or run your team's inbound response and signal follow-up, from the demo request or pricing-page visit to a meeting handed to sales. Use for "our leads go cold", "how quickly should we respond", "who should own inbound", "set up a lead response SLA", "sales say we're slow", "what do we do with intent signals", "reply to this lead", "follow up these webinar attendees", "triage this week's inbound", or "how good is our speed to lead".
+description: How fast should we follow up leads, and who does it? Set up, improve or run your team's inbound response and signal follow-up, from the demo request or pricing-page visit to a meeting handed to sales. Not for lead scoring or the agreement with sales (`lead-handoff`), or leads who aren't ready yet (`nurture`). Use for "our leads go cold", "how quickly should we respond", "who should own inbound", "set up a lead response SLA", "sales say we're slow", "what do we do with intent signals", "reply to this lead", "follow up these webinar attendees", "triage this week's inbound", or "how good is our speed to lead".
 ---
 
 # Inbound response and signal follow-up

@@ -1,6 +1,6 @@
 ---
 name: lead-handoff
-description: Sales says our leads are rubbish. What do we do? Set up, improve or run the handoff between marketing and sales, from how leads are scored and what counts as an MQL or SQL to the agreement both teams sign up to and the feedback that comes back. Use for "sales won't follow up our leads", "what should count as an MQL", "fix our lead scoring", "we need an SLA with sales", "why are so many leads rejected", "what happens to leads sales doesn't want", or "prep me for the marketing and sales alignment meeting".
+description: Sales says our leads are rubbish. What do we do? Set up, improve or run the handoff between marketing and sales, from how leads are scored and what counts as an MQL or SQL to the agreement both teams sign up to and the feedback that comes back. Not for replying to a single lead (`inbound-response`) or leads who aren't ready yet (`nurture`). Use for "sales won't follow up our leads", "what should count as an MQL", "fix our lead scoring", "we need an SLA with sales", "why are so many leads rejected", "what happens to leads sales doesn't want", or "prep me for the marketing and sales alignment meeting".
 ---
 
 # Lead handoff

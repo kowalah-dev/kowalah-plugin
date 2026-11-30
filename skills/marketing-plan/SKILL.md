@@ -1,6 +1,6 @@
 ---
 name: marketing-plan
-description: How do we build next quarter's plan so finance will back it? Set up, improve or run the team's marketing plan, from the number you're asked to deliver to the channels, budget and people that get you there, and the assumptions finance will test. Use for "build our Q1 plan", "how much pipeline can we deliver with this budget", "finance wants a plan by Friday", "where should we spend next quarter", "we've been given a bigger number", "work back from the target", "defend our budget", "where are we on budget", "what's unspent", or "re-plan because we're behind".
+description: How do we build next quarter's plan so finance will back it? Set up, improve or run the team's marketing plan, from the number you're asked to deliver to the channels, budget and people that get you there, and the assumptions finance will test. Not for the regular read of where you are against the plan (`pipeline-review`). Use for "build our Q1 plan", "how much pipeline can we deliver with this budget", "finance wants a plan by Friday", "where should we spend next quarter", "we've been given a bigger number", "work back from the target", "defend our budget", "where are we on budget", "what's unspent", or "re-plan because we're behind".
 ---
 
 # Marketing plan

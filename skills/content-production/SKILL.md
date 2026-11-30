@@ -1,6 +1,6 @@
 ---
 name: content-production
-description: How do we get more good content out without it all going through me? Set up, improve or run how your team takes content from brief to draft, review, approval, publishing, reuse and measurement, with owners, approval gates and reviewer response times. Use for "everything waits for my sign-off", "set up our content process", "write the brief for this piece", "review this draft against our voice", "turn this webinar into three pieces", "our content calendar keeps slipping", "who approves what", or "which content actually helps pipeline".
+description: How do we get more good content out without it all going through me? Set up, improve or run how your team takes content from brief to draft, review, approval, publishing, reuse and measurement, with owners, approval gates and reviewer response times. Not for running the website (`website`) or deciding what the messaging is (`positioning-and-messaging`). Use for "everything waits for my sign-off", "set up our content process", "write the brief for this piece", "review this draft against our voice", "turn this webinar into three pieces", "our content calendar keeps slipping", "who approves what", or "which content actually helps pipeline".
 ---
 
 # Content production
