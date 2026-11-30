@@ -15,30 +15,16 @@ nobody agrees what happens to the leads. This skill fixes that at the plan.
 
 This skill is the method: how to run the conversation, what to produce and where the
 numbers come from. **The process itself (its steps, who or what runs each one, its KPIs,
-benchmarks and checks) lives in Kowalah's reference map** when there is one, so it stays
-current. Never present steps, KPIs or benchmarks from memory as Kowalah's or as sourced.
+benchmarks and checks) lives in Kowalah:** the team's own version if they
+have one, with the reference map behind it, so it stays current. Never present steps, KPIs or benchmarks from memory as Kowalah's or as sourced.
 
 ## Before you start
 
-**1. Read the reference process.** Call `kowalah_get_reference_map` with
-`campaign-planning`.
-
-- **If it returns a map,** use it as it returns it: `steps` and `transitions` are the
-  process, each step's `recommended_disposition` and `redesign_pattern` say how AI takes
-  it, its `kpis` and `checks` say what to measure and what good looks like, and `agents`
-  are the templates. Say which version you're using.
-- **If there's no published map,** say plainly that Kowalah has no reference process for
-  campaign planning yet. Build the process with them from how they plan today and good
-  practice, and label it as theirs, not a Kowalah reference. Quote no benchmark you can't
-  source.
-- **If Kowalah isn't connected,** say that connecting lets the team keep its campaign
-  process, KPIs and results in one place, and carry on with the principles at the end.
-
-**2. Read the team context.** `kowalah_get_context`, or `marketing-team-context.md`. You
+**1. Read the team context.** `kowalah_get_context`, or `marketing-team-context.md`. You
 need what they sell, the ICP tiers, the team's number, who owns what, their channels and
 tools, and the handoff to sales. Ask only for what's missing and this task needs.
 
-**3. See what's connected.**
+**2. See what's connected.**
 
 | Kind | Examples | What it gives this process |
 |---|---|---|
@@ -52,9 +38,32 @@ tools, and the handoff to sales. Ask only for what's missing and this task needs
 Say which you'll use and what a missing one would add. Never require one. Never launch,
 publish or spend from here.
 
-**4. Check for their own version.** In their team's unit
-(`kowalah_get_operating_model_unit`), look for a campaign planning process and read it
-with `kowalah_get_process`. Their version comes first wherever it differs.
+**3. Find the process to run from.** In this order:
+
+1. **Their own process.** The team's version comes first, whether they adopted it from a
+   reference map or mapped it themselves: it's the one they've agreed. Look for it in the
+   `playbooks` section of the team context, then among the processes in their team's unit
+   (`kowalah_get_operating_model_unit`). If you can't tell which process is the one for
+   this work, ask. Read it with `kowalah_get_process`: its steps, owners, KPIs, baselines
+   and targets are what you run from. If the team context doesn't link it yet, offer to
+   add the link through `marketing-team-context`.
+2. **The reference map:** `kowalah_get_reference_map` with `campaign-planning`. When they have their
+   own process, use the map only to compare: where theirs differs, benchmarks their KPIs
+   don't have, and anything the map has added since they set theirs up. Theirs wins
+   wherever the two differ: offer changes, never make them. When they have no process of
+   their own, the map is the starting point. Use it as it returns it (`why_it_matters`,
+   `steps` and `transitions`, and each step's `recommended_disposition`,
+   `redesign_pattern`, `escalation_trigger`, `kpis` and `checks`), say which version, and
+   offer to adopt it.
+3. **Neither:** say plainly that Kowalah has no reference process for this yet, and build
+   the process with them from how they work today and good practice. Label it as theirs,
+   not a Kowalah reference, and quote no benchmark you can't source. Offer to keep it in
+   Kowalah as the team's own.
+
+Say which one you're running from. In the rest of this skill, "the process" means that one.
+
+**If Kowalah isn't connected,** say that connecting lets the team keep its campaign
+process, KPIs and results in one place, and carry on with the principles at the end.
 
 ## Pick the mode
 
@@ -69,7 +78,7 @@ Writing a **campaign brief** also runs on its own when someone just asks.
 The output is a **campaign planning standard**: the steps every campaign goes through, the
 owner of each, and the KPIs every campaign reports. Frame in `references/outputs.md`.
 
-1. **Walk the process** (the map's steps, or theirs) and agree an owner and a KPI for
+1. **Walk the process** (theirs, or the reference map's) and agree an owner and a KPI for
    each step.
 2. **Agree the brief** every campaign starts from (below), and who signs it off.
 3. **Agree what success means** before launch: the primary measure is pipeline or
@@ -123,6 +132,10 @@ Show it; never send or publish it without a yes.
 
 ## Keep it in Kowalah
 
+- **They already have their own process:** it's already kept. Changes they agree go back
+  into it: owners and how each step is done today with `kowalah_save_process_step`, KPI
+  readings with `kowalah_save_process` `kpis`. If they can't edit it, propose the change
+  to its owner with `kowalah_propose_process_change`.
 - **With a map,** admins and core team adopt it with `kowalah_adopt_reference_map`
   (`campaign-planning`, the team's `org_unit_id`), then capture how each step is done
   today with `kowalah_save_process_step` (`current_disposition`). Members can ask through

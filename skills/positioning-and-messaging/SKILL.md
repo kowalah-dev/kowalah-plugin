@@ -15,39 +15,23 @@ organisation's context, so every other skill drafts from it and checks against i
 
 This skill is the method: how to run the conversation, what to produce and where the
 evidence comes from. **The process itself (its steps, who or what runs each one, its
-KPIs, benchmarks and checks) lives in Kowalah's reference map** when there is one, so it
-stays current. Never write steps, KPIs or benchmarks from memory and present them as
+KPIs, benchmarks and checks) lives in Kowalah:** the team's own version if they
+have one, with the reference map behind it, so it stays current. Never write steps, KPIs or benchmarks from memory and present them as
 Kowalah's. **The messaging itself lives in the organisation's context**, not in this skill.
 
 ## Before you start
 
-**1. Read the reference process.** Call `kowalah_get_reference_map` with
-`positioning-and-messaging`.
-
-- **If it returns,** use it as it returns it: `why_it_matters` opens the conversation,
-  `steps` and `transitions` are the process, each step's `recommended_disposition`,
-  `redesign_pattern` and `escalation_trigger` say how AI takes it and when a person
-  decides, and its `kpis` and `checks` are what to measure and what good looks like. Say
-  which version you're using.
-- **If there's no published map,** say plainly that Kowalah has no reference process for
-  this yet. Build the process with them, from how they work today and good practice, and
-  label it as theirs, not a Kowalah reference. Quote no benchmark you can't source.
-- **If Kowalah isn't connected,** say that connecting keeps the messaging in one place the
-  whole team and every skill reads, and offer to connect it (`marketing-team-context` has
-  the steps). Meanwhile, keep it in the Organisation section of
-  `marketing-team-context.md`, and carry on with the principles at the end of this skill.
-
-**2. Read what's stored.** `kowalah_get_context` with no arguments. The organisation layer
+**1. Read what's stored.** `kowalah_get_context` with no arguments. The organisation layer
 holds `what_we_do`, `customers_and_icp`, `positioning`, `voice`, `claims_we_dont_make` and
 `competitors`; the team layer may hold `team_voice` and `icp_focus`. Note what's
 **stated**, what's still a **draft**, and what's missing. Play it back before asking
 anything.
 
-**3. Check who can change it.** The organisation layer can be changed by admins and core
+**2. Check who can change it.** The organisation layer can be changed by admins and core
 team only. If the person is a member, they draft here and send the draft to whoever owns
 it; don't try the write. A team leader can change their own team's voice.
 
-**4. See what's connected.**
+**3. See what's connected.**
 
 | Kind | Examples | What it gives this process |
 |---|---|---|
@@ -59,9 +43,34 @@ it; don't try the write. A team leader can change their own team's voice.
 
 Say which you'll use and what's missing. Pasted copy and links work too.
 
-**5. Check for their own version.** Look in the team's unit
-(`kowalah_get_operating_model_unit`) for a messaging or brand process, and read it with
-`kowalah_get_process`. Where theirs and the reference differ, theirs comes first.
+**4. Find the process to run from.** In this order:
+
+1. **Their own process.** The team's version comes first, whether they adopted it from a
+   reference map or mapped it themselves: it's the one they've agreed. Look for it in the
+   `playbooks` section of the team context, then among the processes in their team's unit
+   (`kowalah_get_operating_model_unit`). If you can't tell which process is the one for
+   this work, ask. Read it with `kowalah_get_process`: its steps, owners, KPIs, baselines
+   and targets are what you run from. If the team context doesn't link it yet, offer to
+   add the link through `marketing-team-context`.
+2. **The reference map:** `kowalah_get_reference_map` with `positioning-and-messaging`. When they have their
+   own process, use the map only to compare: where theirs differs, benchmarks their KPIs
+   don't have, and anything the map has added since they set theirs up. Theirs wins
+   wherever the two differ: offer changes, never make them. When they have no process of
+   their own, the map is the starting point. Use it as it returns it (`why_it_matters`,
+   `steps` and `transitions`, and each step's `recommended_disposition`,
+   `redesign_pattern`, `escalation_trigger`, `kpis` and `checks`), say which version, and
+   offer to adopt it.
+3. **Neither:** say plainly that Kowalah has no reference process for this yet, and build
+   the process with them from how they work today and good practice. Label it as theirs,
+   not a Kowalah reference, and quote no benchmark you can't source. Offer to keep it in
+   Kowalah as the team's own.
+
+Say which one you're running from. In the rest of this skill, "the process" means that one.
+
+**If Kowalah isn't connected,** say that connecting keeps the messaging in one place the
+whole team and every skill reads, and offer to connect it (`marketing-team-context` has
+the steps). Meanwhile, keep it in the Organisation section of `marketing-team-context.md`,
+and carry on with the principles at the end of this skill.
 
 ## Pick the mode
 
@@ -115,6 +124,10 @@ The output is a **check** on what they bring: a draft, a deck, a page.
 
 ## Keep it in Kowalah
 
+- **They already have their own process:** it's already kept. Changes they agree go back
+  into it: owners and how each step is done today with `kowalah_save_process_step`, KPI
+  readings with `kowalah_save_process` `kpis`. If they can't edit it, propose the change
+  to its owner with `kowalah_propose_process_change`.
 - **The messaging:** save with `kowalah_update_context`, `scope: "organization"`, section
   by section (`positioning`, `voice`, `claims_we_dont_make`, `competitors`,
   `customers_and_icp`, `what_we_do`), or `scope: "org_unit"` for `team_voice`. Save as

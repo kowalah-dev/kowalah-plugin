@@ -16,25 +16,12 @@ as good as what's been kept. That's worth saying out loud.
 
 This skill is the method: how to run the conversation, what to produce and where the
 content comes from. **The process itself (its steps, who or what runs each one, its KPIs,
-benchmarks and checks) lives in Kowalah's reference map** when there is one, so it stays
-current. Never write steps, KPIs or benchmarks from memory and present them as Kowalah's.
+benchmarks and checks) lives in Kowalah:** the team's own version if they
+have one, with the reference map behind it, so it stays current. Never write steps, KPIs or benchmarks from memory and present them as Kowalah's.
 
 ## Before you start
 
-**1. Read the reference process.** Call `kowalah_get_reference_map` with
-`new-marketer-onboarding`.
-
-- **If it returns,** use it as it returns it: `why_it_matters`, `steps` and
-  `transitions`, each step's `recommended_disposition`, `redesign_pattern`,
-  `escalation_trigger`, `kpis` and `checks`. Say which version you're using.
-- **If there's no published map,** say plainly that Kowalah has no reference process for
-  onboarding yet. Build the plan with them from how the team works and good practice, and
-  label it as theirs, not a Kowalah reference. Quote no benchmark you can't source.
-- **If Kowalah isn't connected,** build the plan from `marketing-team-context.md` and what
-  they tell you. Say that connecting lets a new hire read the team's context and processes
-  for themselves, and offer to connect it (`marketing-team-context` has the steps).
-
-**2. Work out who you're talking to.**
+**1. Work out who you're talking to.**
 
 - **The leader preparing the plan:** they know the role, the starter's name and start date,
   and who the starter will work with.
@@ -42,7 +29,7 @@ current. Never write steps, KPIs or benchmarks from memory and present them as K
   and the team's processes, and set up their own person layer. Their person layer is
   private to them, and only they set it.
 
-**3. Read what the team has kept.** With Kowalah:
+**2. Read what the team has kept.** With Kowalah:
 
 - the organisation and team context: `kowalah_get_context` (what we sell and to whom,
   positioning, voice, claims we don't make, competitors, the team's scope and number,
@@ -55,10 +42,38 @@ current. Never write steps, KPIs or benchmarks from memory and present them as K
 
 Without Kowalah, read `marketing-team-context.md`.
 
-**4. Say what's missing.** List the gaps plainly: no positioning written down, a process
+**3. Say what's missing.** List the gaps plainly: no positioning written down, a process
 with no owner, a KPI with no baseline, nobody named for the sales handoff. A gap is a
 finding, not a reason to guess. Suggest which gaps the new hire could fill as part of their
 onboarding, with the owner's sign-off.
+
+**4. Find the process to run from.** In this order:
+
+1. **Their own process.** The team's version comes first, whether they adopted it from a
+   reference map or mapped it themselves: it's the one they've agreed. Look for it in the
+   `playbooks` section of the team context, then among the processes in their team's unit
+   (`kowalah_get_operating_model_unit`). If you can't tell which process is the one for
+   this work, ask. Read it with `kowalah_get_process`: its steps, owners, KPIs, baselines
+   and targets are what you run from. If the team context doesn't link it yet, offer to
+   add the link through `marketing-team-context`.
+2. **The reference map:** `kowalah_get_reference_map` with `new-marketer-onboarding`. When they have their
+   own process, use the map only to compare: where theirs differs, benchmarks their KPIs
+   don't have, and anything the map has added since they set theirs up. Theirs wins
+   wherever the two differ: offer changes, never make them. When they have no process of
+   their own, the map is the starting point. Use it as it returns it (`why_it_matters`,
+   `steps` and `transitions`, and each step's `recommended_disposition`,
+   `redesign_pattern`, `escalation_trigger`, `kpis` and `checks`), say which version, and
+   offer to adopt it.
+3. **Neither:** say plainly that Kowalah has no reference process for this yet, and build
+   the process with them from how they work today and good practice. Label it as theirs,
+   not a Kowalah reference, and quote no benchmark you can't source. Offer to keep it in
+   Kowalah as the team's own.
+
+Say which one you're running from. In the rest of this skill, "the process" means that one.
+
+**If Kowalah isn't connected,** build the plan from `marketing-team-context.md` and what
+they tell you. Say that connecting lets a new hire read the team's context and processes
+for themselves, and offer to connect it (`marketing-team-context` has the steps).
 
 ## Pick the mode
 
@@ -116,6 +131,10 @@ owner to confirm.
 
 ## Keep it in Kowalah
 
+- **They already have their own process:** it's already kept. Changes they agree go back
+  into it: owners and how each step is done today with `kowalah_save_process_step`, KPI
+  readings with `kowalah_save_process` `kpis`. If they can't edit it, propose the change
+  to its owner with `kowalah_propose_process_change`.
 - **With a map,** admins and core team adopt it with `kowalah_adopt_reference_map` and the
   team's `org_unit_id`. Members suggest it to their admin through `raise-opportunity`.
 - **Without a map,** offer to save the onboarding process itself with

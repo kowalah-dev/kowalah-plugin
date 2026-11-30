@@ -16,33 +16,20 @@ what buyers actually said, and keeps the competitor picture current for everyone
 
 This skill is the method: how to run the conversation, what to produce and where the
 numbers come from. **The process itself (its steps, who or what runs each one, its KPIs,
-benchmarks and checks) lives in Kowalah's reference map**, so it stays current. Never
+benchmarks and checks) lives in Kowalah:** the team's own version if they have one, with
+the reference map behind it. That way it stays current. Never
 write steps, KPIs or benchmarks from memory and present them as Kowalah's or as sourced.
 
 ## Before you start
 
-**1. Read the reference process.** Call `kowalah_get_reference_map` with
-`win-loss-and-competitors`.
-
-- **If it returns,** use it as it returns it: `why_it_matters` to open, `steps` and
-  `transitions` as the process, each step's `recommended_disposition`,
-  `redesign_pattern` and `escalation_trigger` for how AI takes it and when a person
-  decides, and each step's `kpis` and `checks`. Say which version you're using.
-- **If there's no published map,** say plainly that Kowalah has no reference process for
-  this yet. Build the process with them from how they work today and good practice, and
-  label it as theirs, not a Kowalah reference. Quote no benchmark you can't source.
-- **If Kowalah isn't connected,** say that connecting keeps the team's process, its KPIs
-  and the competitor picture in one place for everyone, and offer it
-  (`marketing-team-context` has the steps). Then carry on with the principles at the end.
-
-**2. Read the team context.** `kowalah_get_context`, or `marketing-team-context.md`. You
+**1. Read the team context.** `kowalah_get_context`, or `marketing-team-context.md`. You
 need what the organisation sells and to whom, its positioning, the competitors it already
 names, the claims it doesn't make, the team's number and who owns positioning. The
 organisation's `competitors` and `positioning` sections are what this process keeps
 current: read them first and treat them as the starting picture. Ask only for what's
 missing.
 
-**3. See what's connected.**
+**2. See what's connected.**
 
 | Kind | Examples | What it gives this process |
 |---|---|---|
@@ -56,9 +43,33 @@ Say which you'll use and what a missing one would add. Never require one: a past
 export, a call transcript or their own notes work. Never copy CRM or call data into
 Kowalah.
 
-**4. Check for their own version.** In their team's unit
-(`kowalah_get_operating_model_unit`), look for a win-loss or competitive process. If there
-is one, read it with `kowalah_get_process`. Their version comes first wherever it differs.
+**3. Find the process to run from.** In this order:
+
+1. **Their own process.** The team's version comes first, whether they adopted it from a
+   reference map or mapped it themselves: it's the one they've agreed. Look for it in the
+   `playbooks` section of the team context, then among the processes in their team's unit
+   (`kowalah_get_operating_model_unit`). If you can't tell which process is the one for
+   this work, ask. Read it with `kowalah_get_process`: its steps, owners, KPIs, baselines
+   and targets are what you run from. If the team context doesn't link it yet, offer to
+   add the link through `marketing-team-context`.
+2. **The reference map:** `kowalah_get_reference_map` with `win-loss-and-competitors`. When they have their
+   own process, use the map only to compare: where theirs differs, benchmarks their KPIs
+   don't have, and anything the map has added since they set theirs up. Theirs wins
+   wherever the two differ: offer changes, never make them. When they have no process of
+   their own, the map is the starting point. Use it as it returns it (`why_it_matters`,
+   `steps` and `transitions`, and each step's `recommended_disposition`,
+   `redesign_pattern`, `escalation_trigger`, `kpis` and `checks`), say which version, and
+   offer to adopt it.
+3. **Neither:** say plainly that Kowalah has no reference process for this yet, and build
+   the process with them from how they work today and good practice. Label it as theirs,
+   not a Kowalah reference, and quote no benchmark you can't source. Offer to keep it in
+   Kowalah as the team's own.
+
+Say which one you're running from. In the rest of this skill, "the process" means that one.
+
+**If Kowalah isn't connected,** say that connecting keeps the team's process, its KPIs and
+the competitor picture in one place for everyone, and offer it (`marketing-team-context`
+has the steps). Then carry on with the principles at the end.
 
 ## Pick the mode
 
@@ -132,6 +143,10 @@ Without Kowalah, update `marketing-team-context.md`.
 
 ## Keep it in Kowalah
 
+- **They already have their own process:** it's already kept. Changes they agree go back
+  into it: owners and how each step is done today with `kowalah_save_process_step`, KPI
+  readings with `kowalah_save_process` `kpis`. If they can't edit it, propose the change
+  to its owner with `kowalah_propose_process_change`.
 - **With a published map:** admins and core team adopt it with
   `kowalah_adopt_reference_map` and the team's `org_unit_id`, then capture how each step
   is done today with `kowalah_save_process_step` (`current_disposition`). Members can ask
