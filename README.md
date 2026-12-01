@@ -1,13 +1,14 @@
 # Kowalah plugin for Claude
 
-See how good marketing teams work, set it up for yours, and hit your number with the same
-team.
+Tell it the one thing you're working on, and it helps you get it done the way the best
+marketing teams do.
 
-For marketing team leaders, starting with demand generation. Set your team up once (what
-you sell, your number, who owns what, your tools), then run processes such as inbound lead
-response the way the best teams do: an owner and a KPI for every step, sourced benchmarks,
-and your real numbers from the tools you've connected. With Kowalah, your team keeps its
-version of each process, its goals and the results in one place, for everyone in the team.
+For marketing team leaders and their teams. Start with the top project on your list: a
+campaign, an event, leads going cold, next year's plan. You get a first draft that passes,
+built from what good teams do (the steps, KPIs and benchmarks with their source), your
+team's context and your real numbers from the tools you've connected. With Kowalah, the
+team keeps what worked: its context, its goals and results, and how it does the work, so
+whoever comes next starts from there.
 
 Kowalah is a UK Anthropic implementation specialist: we help organisations roll out Claude
 and get measurable value from it.
@@ -120,10 +121,12 @@ new empty one. Full guide: [docs.kowalah.com](https://docs.kowalah.com/integrati
 
 ## Who it's for
 
-**The marketing team leader**, usually someone who has recently taken on a function and
-wants it to run well with AI. Demand gen first: the processes closest to pipeline.
+**The marketing team leader** who wants to hit the number with the same team, and be the
+one the CMO points to. They don't have time to redesign how the team works, so the plugin
+starts from the project in front of them and brings what good looks like to it.
 
-**Their team**, who run the processes day to day. Everyone in the organisation can read
+**Their team**, who do the work day to day and want a first draft that passes, not a blank
+page. Everyone in the organisation can read
 the team's context and processes. What they can change depends on their role, and where
 they can't edit, they can propose a change instead.
 
@@ -131,7 +134,8 @@ they can't edit, they can propose a change instead.
 
 | Skill | What it does |
 |---|---|
-| `/kowalah:marketing-team-context` | Set your team up once: what you sell and to whom, your share of the number, who owns what, your tools and the processes you run today. Every other skill reads it first and asks only for what's missing. Also connects Kowalah and checks which organisation you landed in. |
+| `/kowalah:top-project` | What's the one thing I can help you with? Start here. Tell it the project at the top of your list and it gets to work, bringing in your team's context, what good teams do, benchmarks, templates and the right skill below. |
+| `/kowalah:marketing-team-context` | Three questions to start (your role, your number, your top project), then the rest of your team's context only as the work needs it: what you sell, who owns what, your tools. Every other skill reads it first. Also connects Kowalah and checks which organisation you landed in. |
 | `/kowalah:inbound-response` | How fast should we follow up leads, and who does it? Set up, improve or run inbound response and signal follow-up, from the form fill or buying signal to a meeting handed to sales. Replies to a lead and follow-ups on a signal are drafted for you to approve. |
 | `/kowalah:lead-handoff` | Sales says our leads are rubbish. Agree what a good lead is, scoring both teams trust, the handoff and the feedback that comes back. |
 | `/kowalah:pipeline-review` | Where are we against plan, and what do we do about it? A review that ends in decisions, built from your real pipeline, and the quarterly board update. |
@@ -159,20 +163,25 @@ they can't edit, they can propose a change instead.
 | `/kowalah:outcomes` | Record what your team's AI work has delivered, on the step it happened in and against the goal it counts towards, and report it honestly: verified apart from claimed, recurring apart from one-off. |
 | `/kowalah:raise-opportunity` | Raise an idea properly: check what exists, say what it would move, score it, and put it on your organisation's backlog. |
 
-Skills activate on their own when the context fits; the slash commands are there when you
-want to be explicit.
+You don't need to know which skill to use: say what you're working on and the right one
+picks it up. The slash commands are there when you want to be explicit.
 
 ## How the skills work
 
-**The skill holds the method; Kowalah holds the process.** Each process skill knows how to
-run the work with you: the questions to ask, three modes (set it up, improve what we have,
-run it this week), and something concrete at the end, such as an agreement with sales, a
-plan or this week's list. The process itself (its steps, an owner and a KPI for each,
-sourced benchmarks and checks) comes from Kowalah's reference map for that work, so it
-stays current. Where there's no reference map yet, the skill builds the process with you
-from how you work today, says it isn't a Kowalah reference, and offers to keep it as your
-team's own. With your other connectors (CRM, marketing automation, analytics, intent,
-enrichment), it reads your real numbers.
+**Start from the work, not the process.** Every skill opens with the job in front of you
+("run it this week"): the campaign plan, the reply to the lead, the event follow-up. Setting
+up how the team does it every time, or improving it, comes after, when you want it.
+
+**What good looks like comes with it.** Behind each skill is Kowalah's reference for that
+work: the steps good teams follow, a KPI for each, benchmarks with their source and the
+common ways it goes wrong. If your team already has its own way, that comes first. Where
+there's no reference yet, the skill says so and works from how you do it today. With your
+other connectors (CRM, marketing automation, analytics, intent, enrichment), it reads your
+real numbers.
+
+**What worked is kept.** After a win, the skill offers to keep how you did it and what it
+delivered, so next time is faster, the rest of the team does it the same way, and the next
+person to join starts from there. You never have to sit down and map a process.
 
 **Context first.** Every skill reads the team context before it asks anything, and asks
 only for what's missing.
@@ -196,7 +205,7 @@ a finding, not a zero.
   mcp.json             The same Kowalah server, in the shape Cursor reads
 assets/                Plugin icon for Cursor and Codex
 .mcp.json              Registers mcp.kowalah.com as an authenticated HTTP connector
-skills/                Twenty-seven skills, one directory each. `marketing-team-context` also
+skills/                Twenty-eight skills, one directory each. `marketing-team-context` also
                        covers connecting and troubleshooting
 ```
 

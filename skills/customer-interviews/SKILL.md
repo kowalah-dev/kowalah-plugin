@@ -1,6 +1,6 @@
 ---
 name: customer-interviews
-description: When did we last talk to customers about why they bought? Set up, improve or run a standing programme of customer interviews by persona, covering why people buy, expand, renew and leave, and turn what they say into messaging, content and decisions the whole team can use. Not for reviewing one lost deal (`win-loss-and-competitors`) or producing case studies (`customer-advocacy`). Use for "we don't talk to customers enough", "set up customer interviews", "write an interview guide", "why did this customer choose us", "what are customers telling us", "summarise these interview notes", or "what should we ask churned customers".
+description: When did we last talk to customers about why they bought? Run, improve or set up a standing programme of customer interviews by persona, covering why people buy, expand, renew and leave, and turn what they say into messaging, content and decisions the whole team can use. Not for reviewing one lost deal (`win-loss-and-competitors`) or producing case studies (`customer-advocacy`). Use for "we don't talk to customers enough", "set up customer interviews", "write an interview guide", "why did this customer choose us", "what are customers telling us", "summarise these interview notes", or "what should we ask churned customers".
 ---
 
 # Customer interviews
@@ -74,9 +74,23 @@ Carry on with the principles at the end of this skill.
 
 ## Pick the mode
 
+Start with **Run it this week**: the work in front of them. Setting up or improving how
+the team does it every time is an offer for after a win, unless they ask for it first.
+
+- **Run it this week:** pick this week's interviews, prepare them, and write them up.
+
 - **Set it up:** interviews happen now and then, or never.
 - **Improve what we have:** interviews happen, but nothing changes because of them.
-- **Run it this week:** pick this week's interviews, prepare them, and write them up.
+
+## Run it this week
+
+The output is **this week's interviews**: who, why them, who asks, and each guide tailored.
+
+1. Pull recent wins, expansions, renewals and churns from the CRM, and pick a mix by
+   moment and persona.
+2. Draft the invitation for the account owner to send. Never send it without a yes.
+3. Tailor the guide to each person's moment.
+4. After each interview, write it up from their notes or transcript (below).
 
 ## Set it up
 
@@ -112,16 +126,6 @@ because of it, and the two or three changes that matter most.
 5. **Recommend changes,** each with the owner, the KPI it should move and how they'll
    know.
 
-## Run it this week
-
-The output is **this week's interviews**: who, why them, who asks, and each guide tailored.
-
-1. Pull recent wins, expansions, renewals and churns from the CRM, and pick a mix by
-   moment and persona.
-2. Draft the invitation for the account owner to send. Never send it without a yes.
-3. Tailor the guide to each person's moment.
-4. After each interview, write it up from their notes or transcript (below).
-
 ## Write up an interview
 
 When someone shares notes or a transcript: summarise the switch (push, pull, anxiety,
@@ -131,6 +135,9 @@ customer agreed to about how their words can be used. Then say what it means for
 positioning, content or a process, and offer to hand it to the right skill.
 
 ## Keep it in Kowalah
+
+Offer this after a win, in their words ("keep this as how we run events"), never as a
+mapping exercise.
 
 - **They already have their own process:** it's already kept. Changes they agree go back
   into it: owners and how each step is done today with `kowalah_save_process_step`, KPI
@@ -181,3 +188,5 @@ and any value delivered through `outcomes`. Without Kowalah, add a dated line to
 - **No invented facts** about customers or what they said.
 - **No steps, KPIs or benchmarks from memory presented as Kowalah's or as sourced.**
 - **Name the work, not the tool:** why people buy, stay and leave.
+- **Talk about the work, not the process.** Don't say process, step or map to them
+  unless they do.

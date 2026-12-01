@@ -66,11 +66,24 @@ KPIs and results in one place, and carry on with the principles at the end.
 
 ## Pick the mode
 
+Start with **Run it this week**: the work in front of them. Setting up or improving how
+the team does it every time is an offer for after a win, unless they ask for it first.
+
+- **Run it this week:** plan, run or follow up the event in front of them.
 - **Set it up:** agree how the team runs every event.
 - **Improve what we have:** events happen but nobody can say what they produce.
-- **Run it this week:** plan, run or follow up the event in front of them.
 
 **Follow up these attendees** also runs on its own when someone just asks.
+
+## Run it this week
+
+The output is a **run sheet**: the timeline before, on the day and after, with owners.
+
+1. **Before:** target list (from the ICP and `target-accounts`), invites, reminders,
+   sales briefed on who's coming and what to ask.
+2. **On the day:** who captures what, how conversations are logged, how meetings are
+   booked on the spot.
+3. **After:** the follow-up by segment, ready to go the next working day.
 
 ## Set it up
 
@@ -99,16 +112,6 @@ two or three changes.
 3. Check how long follow-up took, and whether it was specific.
 4. Recommend two or three changes, each with step, owner and measure.
 
-## Run it this week
-
-The output is a **run sheet**: the timeline before, on the day and after, with owners.
-
-1. **Before:** target list (from the ICP and `target-accounts`), invites, reminders,
-   sales briefed on who's coming and what to ask.
-2. **On the day:** who captures what, how conversations are logged, how meetings are
-   booked on the spot.
-3. **After:** the follow-up by segment, ready to go the next working day.
-
 ## Follow up these attendees
 
 When someone has a list of attendees, scans or registrants:
@@ -124,6 +127,9 @@ When someone has a list of attendees, scans or registrants:
 4. Show the drafts. Nothing is sent without a yes.
 
 ## Keep it in Kowalah
+
+Offer this after a win, in their words ("keep this as how we run events"), never as a
+mapping exercise.
 
 - **They already have their own process:** it's already kept. Changes they agree go back
   into it: owners and how each step is done today with `kowalah_save_process_step`, KPI
@@ -174,3 +180,5 @@ source) and value delivered (`outcomes`). Without Kowalah, add a dated line to
 - **No steps, KPIs or benchmarks from memory presented as Kowalah's or as sourced.**
 - **Say before anything costs credits or spend.**
 - **Name the work, not the tool.**
+- **Talk about the work, not the process.** Don't say process, step or map to them
+  unless they do.

@@ -1,6 +1,6 @@
 ---
 name: marketing-plan
-description: How do we build next quarter's plan so finance will back it? Set up, improve or run the team's marketing plan, from the number you're asked to deliver to the channels, budget and people that get you there, and the assumptions finance will test. Not for the regular read of where you are against the plan (`pipeline-review`). Use for "build our Q1 plan", "how much pipeline can we deliver with this budget", "finance wants a plan by Friday", "where should we spend next quarter", "we've been given a bigger number", "work back from the target", "defend our budget", "where are we on budget", "what's unspent", or "re-plan because we're behind".
+description: How do we build next quarter's plan so finance will back it? Run, improve or set up the team's marketing plan, from the number you're asked to deliver to the channels, budget and people that get you there, and the assumptions finance will test. Not for the regular read of where you are against the plan (`pipeline-review`). Use for "build our Q1 plan", "how much pipeline can we deliver with this budget", "finance wants a plan by Friday", "where should we spend next quarter", "we've been given a bigger number", "work back from the target", "defend our budget", "where are we on budget", "what's unspent", or "re-plan because we're behind".
 ---
 
 # Marketing plan
@@ -68,10 +68,19 @@ the steps). Carry on with the principles at the end of this skill.
 
 ## Pick the mode
 
+Start with **Run it this week**: the work in front of them. Setting up or improving how
+the team does it every time is an offer for after a win, unless they ask for it first.
+
+- **Run it this week:** check the plan against actuals and decide what to change.
+
 - **Set it up:** build the plan for next quarter or next year.
 - **Improve what we have:** a plan exists, but finance doesn't trust it or it's off
   track.
-- **Run it this week:** check the plan against actuals and decide what to change.
+
+## Run it this week
+
+The output is a **plan check**: on track or not, against each assumption, and any move to
+make now. If it turns into a full review of pipeline, hand over to `pipeline-review`.
 
 ## Set it up
 
@@ -101,11 +110,6 @@ The output is a **plan review**: which assumptions held, which didn't, and what 
    the number.
 4. **Write the note to finance:** what changed, why, and what you're asking for.
 
-## Run it this week
-
-The output is a **plan check**: on track or not, against each assumption, and any move to
-make now. If it turns into a full review of pipeline, hand over to `pipeline-review`.
-
 ## Track spend against plan
 
 Monthly, or when they ask "where are we on budget": compare spend with the plan, line by
@@ -123,6 +127,9 @@ own past results, what happens to the number if it's cut, and where the evidence
 Honest about weak evidence wins more trust than confident guesses.
 
 ## Keep it in Kowalah
+
+Offer this after a win, in their words ("keep this as how we run events"), never as a
+mapping exercise.
 
 - **They already have their own process:** it's already kept. Changes they agree go back
   into it: owners and how each step is done today with `kowalah_save_process_step`, KPI
@@ -175,3 +182,5 @@ team's number in the context when the plan is agreed.
 - **No steps, KPIs or benchmarks from memory presented as Kowalah's or as sourced.**
 - **Say before anything costs credits** in their other tools.
 - **Name the work, not the tool:** the number, the funnel, the assumptions.
+- **Talk about the work, not the process.** Don't say process, step or map to them
+  unless they do.

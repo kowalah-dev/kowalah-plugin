@@ -66,11 +66,26 @@ KPIs and results in one place, and carry on with the principles at the end.
 
 ## Pick the mode
 
+Start with **Run it this week**: the work in front of them. Setting up or improving how
+the team does it every time is an offer for after a win, unless they ask for it first.
+
+- **Run it this week:** plan or run the launch in front of them.
 - **Set it up:** agree how the team runs every launch, and how launches are sized.
 - **Improve what we have:** launches happen, but they land quietly.
-- **Run it this week:** plan or run the launch in front of them.
 
 **Write the launch brief** and **write the announcement** also run on their own.
+
+## Run it this week
+
+The output is a **launch plan**: the brief, the timeline back from the date with owners,
+and the readiness checklist.
+
+1. Write or confirm the brief (below).
+2. Size it, and say why.
+3. Work back from the date: what must be ready by when, and who owns it.
+4. Readiness: sales knows what it is, who it's for and how to talk about it; support
+   knows what changes; customers who are affected hear first.
+5. Agree what you'll look at a week and a month after launch.
 
 ## Set it up
 
@@ -97,18 +112,6 @@ the two or three changes.
 3. Check readiness: did sales and support know before customers did?
 4. Recommend two or three changes, each with step, owner and measure.
 
-## Run it this week
-
-The output is a **launch plan**: the brief, the timeline back from the date with owners,
-and the readiness checklist.
-
-1. Write or confirm the brief (below).
-2. Size it, and say why.
-3. Work back from the date: what must be ready by when, and who owns it.
-4. Readiness: sales knows what it is, who it's for and how to talk about it; support
-   knows what changes; customers who are affected hear first.
-5. Agree what you'll look at a week and a month after launch.
-
 ## Write the launch brief
 
 - **What's launching,** in one sentence a customer would understand.
@@ -129,6 +132,9 @@ the context's voice, with only claims the brief supports. Show it; nothing is pu
 sent without a yes.
 
 ## Keep it in Kowalah
+
+Offer this after a win, in their words ("keep this as how we run events"), never as a
+mapping exercise.
 
 - **They already have their own process:** it's already kept. Changes they agree go back
   into it: owners and how each step is done today with `kowalah_save_process_step`, KPI
@@ -179,3 +185,5 @@ launch changed it.
 - **No steps, KPIs or benchmarks from memory presented as Kowalah's or as sourced.**
 - **Say before anything costs credits or spend.**
 - **Name the work, not the tool.**
+- **Talk about the work, not the process.** Don't say process, step or map to them
+  unless they do.

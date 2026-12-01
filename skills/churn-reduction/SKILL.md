@@ -1,6 +1,6 @@
 ---
 name: churn-reduction
-description: Which customers are at risk, and what do we do? Set up, improve or run how your team keeps and grows customers, alongside customer success. Spot the ones at risk of leaving and act in time, treat renewal as year-round work, and find who's ready to buy more. Not for a new customer's first weeks (`customer-onboarding`). Use for "who's at risk of churning", "why are customers leaving", "what do we send this at-risk customer", "set up a health score", "renewals are coming up", "build a save play", "marketing's role in retention", "what did churn cost us last quarter", "who should we upsell", "why don't customers buy more", "who owns expansion", or "plan a customer roundtable".
+description: Which customers are at risk, and what do we do? Run, improve or set up how your team keeps and grows customers, alongside customer success. Spot the ones at risk of leaving and act in time, treat renewal as year-round work, and find who's ready to buy more. Not for a new customer's first weeks (`customer-onboarding`). Use for "who's at risk of churning", "why are customers leaving", "what do we send this at-risk customer", "set up a health score", "renewals are coming up", "build a save play", "marketing's role in retention", "what did churn cost us last quarter", "who should we upsell", "why don't customers buy more", "who owns expansion", or "plan a customer roundtable".
 ---
 
 # Churn reduction, retention and expansion
@@ -72,12 +72,27 @@ has the steps). Then carry on with the principles at the end.
 
 ## Pick the mode
 
+Start with **Run it this week**: the work in front of them. Setting up or improving how
+the team does it every time is an offer for after a win, unless they ask for it first.
+
+- **Run it this week:** work the customers who look at risk now.
 - **Set it up:** risk is spotted by gut feel, or only at renewal.
 - **Improve what we have:** there's a health score, but customers still leave by surprise.
-- **Run it this week:** work the customers who look at risk now.
 
 Three tasks also run on their own: **what do we send this at-risk customer**, **why did
 this customer leave** and **spec an agent to watch for risk**.
+
+## Run it this week
+
+The output is an **at-risk list with plays**: who looks at risk, why, the play for each,
+the owner and the draft.
+
+1. Pull customers with renewals coming up and those showing risk signals.
+2. For each, give the signals with their source, and how sure you are.
+3. Pick the play and the owner. Draft marketing's touches. Never send them.
+4. Show one table, most urgent first.
+
+Offer to run it every Monday as a scheduled task, if their assistant can schedule.
 
 ## Set it up
 
@@ -106,18 +121,6 @@ labelled as such), what it costs, and two or three changes.
 4. Read the real numbers; say which are missing.
 5. Recommend two or three changes, each with step, owner, what it should move and how
    they'll know.
-
-## Run it this week
-
-The output is an **at-risk list with plays**: who looks at risk, why, the play for each,
-the owner and the draft.
-
-1. Pull customers with renewals coming up and those showing risk signals.
-2. For each, give the signals with their source, and how sure you are.
-3. Pick the play and the owner. Draft marketing's touches. Never send them.
-4. Show one table, most urgent first.
-
-Offer to run it every Monday as a scheduled task, if their assistant can schedule.
 
 ## What do we send this at-risk customer
 
@@ -157,6 +160,9 @@ from which tools, what it flags, to whom, and when a person decides. Check the s
 with `kowalah_find_accelerator`.
 
 ## Keep it in Kowalah
+
+Offer this after a win, in their words ("keep this as how we run events"), never as a
+mapping exercise.
 
 - **They already have their own process:** it's already kept. Changes they agree go back
   into it: owners and how each step is done today with `kowalah_save_process_step`, KPI
@@ -206,3 +212,5 @@ value delivered (a customer kept) through `outcomes`. Without Kowalah, add a dat
 - **Customer quotes are accurate** and attributed only as the customer allows.
 - **No steps, KPIs or benchmarks from memory** presented as Kowalah's or as sourced.
 - **Name the work, not the tool.**
+- **Talk about the work, not the process.** Don't say process, step or map to them
+  unless they do.

@@ -1,6 +1,6 @@
 ---
 name: marketing-requests
-description: Everyone wants something from marketing. How do we say yes or no? Set up, improve or run how requests from sales, product and leadership reach the team, get triaged against the number, and get a clear answer. Not for running a campaign (`campaign-planning`) or the content workflow (`content-production`). Use for "sales keeps asking for one-pagers", "we can't say no to anything", "set up a marketing request form", "how do we prioritise requests", "too many ad hoc asks", "triage this week's requests", "help me turn this request down", or "my team is drowning in favours".
+description: Everyone wants something from marketing. How do we say yes or no? Run, improve or set up how requests from sales, product and leadership reach the team, get triaged against the number, and get a clear answer. Not for running a campaign (`campaign-planning`) or the content workflow (`content-production`). Use for "sales keeps asking for one-pagers", "we can't say no to anything", "set up a marketing request form", "how do we prioritise requests", "too many ad hoc asks", "triage this week's requests", "help me turn this request down", or "my team is drowning in favours".
 ---
 
 # Marketing requests
@@ -66,9 +66,25 @@ the steps). Carry on with the principles at the end of this skill.
 
 ## Pick the mode
 
+Start with **Run it this week**: the work in front of them. Setting up or improving how
+the team does it every time is an offer for after a win, unless they ask for it first.
+
+- **Run it this week:** triage what's open now.
+
 - **Set it up:** requests arrive anywhere and nobody decides.
 - **Improve what we have:** there's a form or a queue, but it's ignored or bypassed.
-- **Run it this week:** triage what's open now.
+
+## Run it this week
+
+The output is **this week's triage**: every open request with a decision, an owner and a
+reply ready to send.
+
+1. Pull open requests from wherever they arrive, or ask for a paste.
+2. Check each one has what the agreement asks for. If not, draft the question back.
+3. Weigh each against the number and capacity, and propose a decision with a one-line
+   reason.
+4. Draft the replies. Never send them without a yes.
+5. Show one table, deadlines first.
 
 ## Set it up
 
@@ -101,18 +117,6 @@ or three changes that matter most.
    or an agent, not a request.
 5. **Recommend changes,** each with the owner, the KPI it should move and how they'll know.
 
-## Run it this week
-
-The output is **this week's triage**: every open request with a decision, an owner and a
-reply ready to send.
-
-1. Pull open requests from wherever they arrive, or ask for a paste.
-2. Check each one has what the agreement asks for. If not, draft the question back.
-3. Weigh each against the number and capacity, and propose a decision with a one-line
-   reason.
-4. Draft the replies. Never send them without a yes.
-5. Show one table, deadlines first.
-
 ## Say no well
 
 When they need to turn a request down, or push it back: draft a short reply that thanks
@@ -121,6 +125,9 @@ what it can (later, smaller, a template, someone else who owns it), and leaves t
 open. Firm, specific and friendly. Never send it without a yes.
 
 ## Keep it in Kowalah
+
+Offer this after a win, in their words ("keep this as how we run events"), never as a
+mapping exercise.
 
 - **They already have their own process:** it's already kept. Changes they agree go back
   into it: owners and how each step is done today with `kowalah_save_process_step`, KPI
@@ -176,3 +183,5 @@ update the context.
 - **Say before anything costs credits** in their other tools.
 - **Name the work, not the tool:** intake, triage, decisions, capacity.
 - **Stay fair to the requester.** The aim is a good decision, not a reason to refuse.
+- **Talk about the work, not the process.** Don't say process, step or map to them
+  unless they do.

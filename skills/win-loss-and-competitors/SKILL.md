@@ -1,6 +1,6 @@
 ---
 name: win-loss-and-competitors
-description: Why do we lose, and to whom? Set up, improve or run your team's win-loss reviews and competitive intelligence, from the closed deal to a sharper message and a battlecard sales actually uses. Not for setting the positioning itself (`positioning-and-messaging`) or a standing interview programme (`customer-interviews`). Use for "why did we lose this deal", "who are we losing to", "what do buyers say about us", "set up win-loss interviews", "write a battlecard for this competitor", "our positioning isn't landing", "a new competitor keeps coming up", "what did we learn from last quarter's losses", "update our competitor list", "sales keep hearing the same product gap", "is our pricing losing us deals", or "set up a product and pricing feedback loop".
+description: Why do we lose, and to whom? Run, improve or set up your team's win-loss reviews and competitive intelligence, from the closed deal to a sharper message and a battlecard sales actually uses. Not for setting the positioning itself (`positioning-and-messaging`) or a standing interview programme (`customer-interviews`). Use for "why did we lose this deal", "who are we losing to", "what do buyers say about us", "set up win-loss interviews", "write a battlecard for this competitor", "our positioning isn't landing", "a new competitor keeps coming up", "what did we learn from last quarter's losses", "update our competitor list", "sales keep hearing the same product gap", "is our pricing losing us deals", or "set up a product and pricing feedback loop".
 ---
 
 # Win-loss and competitors
@@ -73,13 +73,27 @@ has the steps). Then carry on with the principles at the end.
 
 ## Pick the mode
 
+Start with **Run it this week**: the work in front of them. Setting up or improving how
+the team does it every time is an offer for after a win, unless they ask for it first.
+
+- **Run it this week:** work the deals that closed recently.
 - **Set it up:** nobody talks to buyers after the decision, or loss reasons are a dropdown.
 - **Improve what we have:** reviews happen but nothing changes, or sales ignores the
   battlecards.
-- **Run it this week:** work the deals that closed recently.
 
 Three tasks also run on their own: **why did we lose this deal**, **write the battlecard**
 and **update the competitor picture**.
+
+## Run it this week
+
+The output is **this week's list**: recently closed deals worth a conversation, what the
+CRM and calls already say about each, and drafts of the interview requests.
+
+1. Pull deals closed in the period from the CRM, or ask for an export.
+2. For each, gather what's on record: stage reached, loss reason, competitor named,
+   mentions in calls.
+3. Draft the interview request for the ones to follow up. Never send it.
+4. Note any competitor that's new or showing up more often.
 
 ## Set it up
 
@@ -106,17 +120,6 @@ good practice, labelled as such), what it costs, and two or three changes.
 3. Read the real numbers where you can; say which are missing.
 4. Recommend two or three changes, each with the step, the owner, what it should move and
    how they'll know.
-
-## Run it this week
-
-The output is **this week's list**: recently closed deals worth a conversation, what the
-CRM and calls already say about each, and drafts of the interview requests.
-
-1. Pull deals closed in the period from the CRM, or ask for an export.
-2. For each, gather what's on record: stage reached, loss reason, competitor named,
-   mentions in calls.
-3. Draft the interview request for the ones to follow up. Never send it.
-4. Note any competitor that's new or showing up more often.
 
 ## Why did we lose this deal
 
@@ -162,6 +165,9 @@ Output: a one-page note of what was raised, where each item went and who owns it
 gaps that need help can go to `raise-opportunity`.
 
 ## Keep it in Kowalah
+
+Offer this after a win, in their words ("keep this as how we run events"), never as a
+mapping exercise.
 
 - **They already have their own process:** it's already kept. Changes they agree go back
   into it: owners and how each step is done today with `kowalah_save_process_step`, KPI
@@ -212,3 +218,5 @@ value delivered through `outcomes`. Without Kowalah, add a dated line to
   default.
 - **No steps, KPIs or benchmarks from memory** presented as Kowalah's or as sourced.
 - **Name the work, not the tool.**
+- **Talk about the work, not the process.** Don't say process, step or map to them
+  unless they do.

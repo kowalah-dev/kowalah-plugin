@@ -1,6 +1,6 @@
 ---
 name: customer-onboarding
-description: Why do new customers take so long to get value, and what do we do about it? Set up, improve or run how your team welcomes new customers and gets them to their first result, alongside customer success. Not for customers at risk, renewals or expansion (`churn-reduction`). Use for "new customers take too long to get going", "what should onboarding look like", "write our welcome sequence", "plan this customer's first 90 days", "who owns onboarding, marketing or CS", "customers sign and go quiet", "what's our time to value", or "which new customers are stuck".
+description: Why do new customers take so long to get value, and what do we do about it? Run, improve or set up how your team welcomes new customers and gets them to their first result, alongside customer success. Not for customers at risk, renewals or expansion (`churn-reduction`). Use for "new customers take too long to get going", "what should onboarding look like", "write our welcome sequence", "plan this customer's first 90 days", "who owns onboarding, marketing or CS", "customers sign and go quiet", "what's our time to value", or "which new customers are stuck".
 ---
 
 # Customer onboarding
@@ -70,12 +70,25 @@ has the steps). Then carry on with the principles at the end.
 
 ## Pick the mode
 
+Start with **Run it this week**: the work in front of them. Setting up or improving how
+the team does it every time is an offer for after a win, unless they ask for it first.
+
+- **Run it this week:** work the customers who started recently.
 - **Set it up:** onboarding depends on who the customer happens to get.
 - **Improve what we have:** customers still take too long, or go quiet after the welcome.
-- **Run it this week:** work the customers who started recently.
 
 Two tasks also run on their own: **plan this customer's first weeks** and **write the
 welcome**.
+
+## Run it this week
+
+The output is **this week's list**: customers who started recently, where each one is,
+who's stuck and the next touch for each.
+
+1. Pull customers who started in the period from the CRM or customer success platform.
+2. For each, say whether they've reached the first result, and what's in the way.
+3. Draft the next touch for those who need one. Never send it.
+4. Flag anyone stuck past the agreed point to their owner.
 
 ## Set it up
 
@@ -105,16 +118,6 @@ labelled as such), what it costs, and two or three changes.
 4. Recommend two or three changes, each with step, owner, what it should move and how
    they'll know.
 
-## Run it this week
-
-The output is **this week's list**: customers who started recently, where each one is,
-who's stuck and the next touch for each.
-
-1. Pull customers who started in the period from the CRM or customer success platform.
-2. For each, say whether they've reached the first result, and what's in the way.
-3. Draft the next touch for those who need one. Never send it.
-4. Flag anyone stuck past the agreed point to their owner.
-
 ## Plan this customer's first weeks
 
 From the deal and what was promised: the first result, the people involved, the steps,
@@ -126,6 +129,9 @@ In the team's voice: why they bought, the first result to aim for, the one next 
 and where to get help. Make no claim on the context's "claims we don't make" list.
 
 ## Keep it in Kowalah
+
+Offer this after a win, in their words ("keep this as how we run events"), never as a
+mapping exercise.
 
 - **They already have their own process:** it's already kept. Changes they agree go back
   into it: owners and how each step is done today with `kowalah_save_process_step`, KPI
@@ -175,3 +181,5 @@ value delivered through `outcomes`. Without Kowalah, add a dated line to
 - **Customer quotes are accurate** and attributed only as the customer allows.
 - **No steps, KPIs or benchmarks from memory** presented as Kowalah's or as sourced.
 - **Name the work, not the tool.**
+- **Talk about the work, not the process.** Don't say process, step or map to them
+  unless they do.

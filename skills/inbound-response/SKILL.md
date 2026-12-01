@@ -1,6 +1,6 @@
 ---
 name: inbound-response
-description: How fast should we follow up leads, and who does it? Set up, improve or run your team's inbound response and signal follow-up, from the demo request or pricing-page visit to a meeting handed to sales. Not for lead scoring or the agreement with sales (`lead-handoff`), or leads who aren't ready yet (`nurture`). Use for "our leads go cold", "how quickly should we respond", "who should own inbound", "set up a lead response SLA", "sales say we're slow", "what do we do with intent signals", "reply to this lead", "follow up these webinar attendees", "triage this week's inbound", or "how good is our speed to lead".
+description: How fast should we follow up leads, and who does it? Run, improve or set up your team's inbound response and signal follow-up, from the demo request or pricing-page visit to a meeting handed to sales. Not for lead scoring or the agreement with sales (`lead-handoff`), or leads who aren't ready yet (`nurture`). Use for "our leads go cold", "how quickly should we respond", "who should own inbound", "set up a lead response SLA", "sales say we're slow", "what do we do with intent signals", "reply to this lead", "follow up these webinar attendees", "triage this week's inbound", or "how good is our speed to lead".
 ---
 
 # Inbound response and signal follow-up
@@ -69,15 +69,32 @@ below using the principles at the end of this skill, and say that's what you're 
 
 ## Pick the mode
 
-Ask which they want, unless it's obvious.
+Start with **Run it this week**: the work in front of them. Setting up or improving how
+the team does it every time is an offer for after a win, unless they ask for it first.
 
+- **Run it this week:** work the actual leads and signals in front of them.
 - **Set it up:** there's no agreed process, or it lives in one person's head.
 - **Improve what we have:** it exists, but leads go cold, sales complain or the numbers
   are off.
-- **Run it this week:** work the actual leads and signals in front of them.
 
 Two tasks also run on their own when someone just asks: **respond to a lead** and
 **follow up a signal**.
+
+## Run it this week
+
+The output is **this week's list**: every open lead and signal, what to do with each, and
+drafts ready to approve.
+
+1. **Pull what's open:** leads from the last seven days with no reply or next step, and
+   accounts showing signals. Or ask for a paste or export.
+2. **Take each through the process's steps** to one of its ways out: routed, disqualified,
+   nurture, follow up now or book.
+3. **Draft the first touches** for those to follow up now.
+4. **Flag what's late** against their agreed response times, and any sequence still
+   running after a reply.
+5. **Show one table,** most urgent first.
+
+Offer to run it every Monday as a scheduled task, if their assistant can schedule.
 
 ## Set it up
 
@@ -133,22 +150,6 @@ words for the work. The reference map's `agents` are the templates to start from
 offer `raise-opportunity`. Before a step goes to an agent, agree its check with the step's
 owner, starting from the process's checks, or the reference map's; with Kowalah, save it with
 `kowalah_save_process_step_eval`.
-
-## Run it this week
-
-The output is **this week's list**: every open lead and signal, what to do with each, and
-drafts ready to approve.
-
-1. **Pull what's open:** leads from the last seven days with no reply or next step, and
-   accounts showing signals. Or ask for a paste or export.
-2. **Take each through the process's steps** to one of its ways out: routed, disqualified,
-   nurture, follow up now or book.
-3. **Draft the first touches** for those to follow up now.
-4. **Flag what's late** against their agreed response times, and any sequence still
-   running after a reply.
-5. **Show one table,** most urgent first.
-
-Offer to run it every Monday as a scheduled task, if their assistant can schedule.
 
 ## Respond to a lead
 
@@ -229,3 +230,5 @@ Use these to judge anything, and on their own when no process is available.
   dates.
 - **Say before anything costs credits** in their other tools, such as enrichment lookups.
 - **Name the work, not the tool:** speed to lead, routing, handoffs.
+- **Talk about the work, not the process.** Don't say process, step or map to them
+  unless they do.

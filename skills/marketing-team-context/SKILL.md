@@ -1,17 +1,18 @@
 ---
 name: marketing-team-context
-description: Set your marketing team up once, so every other skill starts from what you've already said. What the organisation sells and to whom, the team's share of the number, who's in the team and what they own, the tools you use and the processes you run today. Not for the organisation's positioning and messaging (`positioning-and-messaging`). Use for "set up my team", "here's what we do", "what do you know about my team", "update our context", "we've hired someone", "we've changed CRM", "our target changed", or when Kowalah has just been connected. Other skills read it first and ask only for what's missing.
+description: What Kowalah knows about you and your team, so nobody has to explain it twice. Starts with three questions (your role, the number you're measured on, your top project) and fills in the rest only as the work needs it: what you sell and to whom, who owns what, your tools. Not for getting the top project done (`top-project`) or for positioning and messaging (`positioning-and-messaging`). Use for "set up my team", "here's what we do", "what do you know about my team", "update our context", "we've hired someone", "we've changed CRM", "our target changed", or when Kowalah has just been connected.
 ---
 
 # Marketing team context
 
-For the marketing team leader. Every other skill in this plugin reads this context before
-it asks anything, so the leader says once what the business sells, what the team is on
-the hook for and who does what, and never has to say it again.
+For the marketing team leader and anyone in their team. Every other skill reads this
+context before it asks anything, so they say once what the business sells, what the team is
+on the hook for and who does what, and never have to say it again.
 
-Set up well, it takes ten minutes. Don't turn it into a questionnaire: ask for what's
-missing, in the order below, and stop when the leader wants to get on with real work. A
-half-filled context that's true beats a full one that's guessed.
+**The point is the work, not the set-up.** Three questions, then straight on to the project
+at the top of their list. Everything else is asked when a task needs it, one or two things
+at a time, and kept. Never a questionnaire. A half-filled context that's true beats a full
+one that's guessed.
 
 ## Where it's kept
 
@@ -66,11 +67,25 @@ which team they lead, find it with `kowalah_get_operating_model`, and tell them 
 sets their home team on the People page. Meanwhile, read and write that team's layer with
 `scope: "org_unit"` and its id.
 
-## 2. Ask for what's missing, in this order
+## 2. Three questions to start
 
-The order runs from what changes least to what changes most. Ask one or two things at a
-time, in plain words. Offer to read it from somewhere rather than make them type it: their
-website, a positioning doc, a plan, a board pack.
+When their own layer is empty, ask these, one at a time, and nothing else:
+
+1. **Your role, and which team?** (`role`; their team from `kowalah_get_operating_model`)
+2. **The number you're measured on?** (`my_number`; offer to link the team's goal, see
+   "The number" below; never require it)
+3. **The one thing on your list right now?** (`working_on`)
+
+Save them to their person layer once they've seen the wording, then go straight to that
+project with `top-project`. Don't ask anything else first.
+
+## 3. The rest, when the work needs it
+
+A task that needs something missing asks for it then, and offers to keep the answer here.
+When someone asks to set the team up properly, go through it in this order, from what
+changes least to what changes most. Ask one or two things at a time, in plain words. Offer
+to read it from somewhere rather than make them type it: their website, a positioning doc,
+a plan, a board pack.
 
 **The organisation** (organisation layer; skip any section that's already stated).
 
@@ -97,10 +112,9 @@ layer. Draft it in the conversation and suggest who to send it to; don't try the
 
 **The person** (person layer, private to them).
 
-11. What are you working on right now, and how do you like help? (`working_on`,
-    `how_i_like_help`) Short is fine.
+11. How do you like help? (`how_i_like_help`) Short is fine.
 
-## 3. The details that matter
+## 4. The details that matter
 
 **The number.** It's the most useful thing in the context and the easiest to get wrong.
 
@@ -133,7 +147,7 @@ their team's unit in `kowalah_get_operating_model_unit` first: a process already
 there is the record, so link it (`ref: { kind: "process", id }`) rather than redescribing
 it. Don't map processes here. Each process skill offers to set up or map its own process.
 
-## 4. Save it
+## 5. Save it
 
 **Nothing is saved until they've seen it.** Show the wording you'll save, layer by layer,
 then:
@@ -147,9 +161,8 @@ then:
 - Never store Kowalah's own labels for a person or their attitude to AI.
 - Without the connector, write or update `marketing-team-context.md` and say where it is.
 
-Finish with what's now known, what's still missing, and one next step that fits what they
-told you. If they mentioned leads going cold, slow follow-up or a gap in pipeline, that's
-`inbound-response`.
+Finish with what's now known and get on with their top project (`top-project`). Don't list
+what's still missing: it gets asked when a task needs it.
 
 ## Keeping it current
 

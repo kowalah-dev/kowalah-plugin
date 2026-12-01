@@ -1,6 +1,6 @@
 ---
 name: growth-experiments
-description: What should we test next to grow pipeline? Set up, improve or run a small growth team that turns ideas into tested experiments, scores them, runs the best, rolls out the winners and stops the losers. Not for planning a full campaign (`campaign-planning`) or next quarter's plan (`marketing-plan`). Use for "what should we try next", "we keep doing the same things", "set up a growth team", "how do we test ideas properly", "score these ideas", "which experiments are working", "review this month's tests", or "we've got a list of ideas and no time".
+description: What should we test next to grow pipeline? Run, improve or set up a small growth team that turns ideas into tested experiments, scores them, runs the best, rolls out the winners and stops the losers. Not for planning a full campaign (`campaign-planning`) or next quarter's plan (`marketing-plan`). Use for "what should we try next", "we keep doing the same things", "set up a growth team", "how do we test ideas properly", "score these ideas", "which experiments are working", "review this month's tests", or "we've got a list of ideas and no time".
 ---
 
 # Growth experiments
@@ -69,10 +69,25 @@ with the principles at the end of this skill.
 
 ## Pick the mode
 
+Start with **Run it this week**: the work in front of them. Setting up or improving how
+the team does it every time is an offer for after a win, unless they ask for it first.
+
+- **Run it this week:** score the new ideas, check the live tests, decide what stops.
+
 - **Set it up:** ideas come and go with no way of choosing or testing them.
 - **Improve what we have:** there's a list or a team, but tests drag on, nothing gets
   decided, or results aren't written down.
-- **Run it this week:** score the new ideas, check the live tests, decide what stops.
+
+## Run it this week
+
+The output is **this week's growth sheet**: new ideas scored, live tests and their status,
+and the decisions to make.
+
+1. **Score the new ideas** with the team's ICE scale and a reason for each score.
+2. **Check live tests** against their measure and end date. Read the numbers from the
+   connected tools.
+3. **Propose decisions:** roll out, stop, or extend with a reason. The team decides.
+4. **Write up finished tests** in the log: hypothesis, result, decision, what was learned.
 
 ## Set it up
 
@@ -105,17 +120,6 @@ habit breaks down.
 4. **Recommend two or three changes** to how the team works, each with an owner and how
    they'll know it's better.
 
-## Run it this week
-
-The output is **this week's growth sheet**: new ideas scored, live tests and their status,
-and the decisions to make.
-
-1. **Score the new ideas** with the team's ICE scale and a reason for each score.
-2. **Check live tests** against their measure and end date. Read the numbers from the
-   connected tools.
-3. **Propose decisions:** roll out, stop, or extend with a reason. The team decides.
-4. **Write up finished tests** in the log: hypothesis, result, decision, what was learned.
-
 ## Turn an idea into a test
 
 When someone brings one idea: write the hypothesis, the measure, the smallest version that
@@ -124,6 +128,9 @@ it with ICE, with a reason for each score. If it needs ad spend or paid tool cre
 so and get a yes before anything is spent.
 
 ## Keep it in Kowalah
+
+Offer this after a win, in their words ("keep this as how we run events"), never as a
+mapping exercise.
 
 - **They already have their own process:** it's already kept. Changes they agree go back
   into it: owners and how each step is done today with `kowalah_save_process_step`, KPI
@@ -175,3 +182,5 @@ reading with `kowalah_save_process` `kpis` (`current_value`), and progress on th
 - **No invented results.** A test that wasn't measured didn't win.
 - **No steps, KPIs or benchmarks from memory presented as Kowalah's or as sourced.**
 - **Name the work, not the tool:** hypotheses, tests, decisions.
+- **Talk about the work, not the process.** Don't say process, step or map to them
+  unless they do.

@@ -77,10 +77,22 @@ for themselves, and offer to connect it (`marketing-team-context` has the steps)
 
 ## Pick the mode
 
+Start with **Run it this week**: the work in front of them. Setting up or improving how
+the team does it every time is an offer for after a win, unless they ask for it first.
+
+- **Run it this week:** the new hire's week, day by day.
+
 - **Set it up:** a plan for one new starter, or a standard plan for the team.
 - **Improve what we have:** there's a plan, but new starters still take too long to get
   going.
-- **Run it this week:** the new hire's week, day by day.
+
+## Run it this week
+
+The output is **the new hire's week**: what to read, who to meet and what to do each day,
+built from the plan. When the new hire runs it themselves, offer to set up their own
+person layer as they go (their role, what they're working on, how they like help), with
+`kowalah_update_context` at `scope: "person"`. Only they can set it, and only with their
+yes.
 
 ## Set it up
 
@@ -114,14 +126,6 @@ changes that matter most.
 3. Recommend changes: usually filling a gap in the context, writing down a process, or
    naming an owner. Each with who does it and how they'll know it worked.
 
-## Run it this week
-
-The output is **the new hire's week**: what to read, who to meet and what to do each day,
-built from the plan. When the new hire runs it themselves, offer to set up their own
-person layer as they go (their role, what they're working on, how they like help), with
-`kowalah_update_context` at `scope: "person"`. Only they can set it, and only with their
-yes.
-
 ## Answer "how do we do this here?"
 
 When the new hire asks about any part of the team's work, answer from what the team has
@@ -130,6 +134,9 @@ If it isn't kept anywhere, say so, point them to the owner, and offer to draft i
 owner to confirm.
 
 ## Keep it in Kowalah
+
+Offer this after a win, in their words ("keep this as how we run events"), never as a
+mapping exercise.
 
 - **They already have their own process:** it's already kept. Changes they agree go back
   into it: owners and how each step is done today with `kowalah_save_process_step`, KPI
@@ -179,3 +186,5 @@ Without Kowalah, add a dated line to `marketing-team-context.md` and the new hir
 - **No invented facts** about the team, its processes or its people.
 - **No steps, KPIs or benchmarks from memory presented as Kowalah's or as sourced.**
 - **Name the work, not the tool:** how we work here, who owns what, what good looks like.
+- **Talk about the work, not the process.** Don't say process, step or map to them
+  unless they do.

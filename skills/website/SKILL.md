@@ -1,6 +1,6 @@
 ---
 name: website
-description: Who owns the website, and is it doing its job? Set up, improve or run how your team owns and changes the website, from who owns which pages and how change requests come in to a monthly review of what converts, what's stale and what no longer matches your positioning. Not for writing the content (`content-production`) or deciding the messaging (`positioning-and-messaging`). Use for "who owns the website", "everyone wants changes to the site", "our website's out of date", "set up how we handle website requests", "review the website this month", "does our site match our messaging", or "where should our case studies and tools live on the site".
+description: Who owns the website, and is it doing its job? Run, improve or set up how your team owns and changes the website, from who owns which pages and how change requests come in to a monthly review of what converts, what's stale and what no longer matches your positioning. Not for writing the content (`content-production`) or deciding the messaging (`positioning-and-messaging`). Use for "who owns the website", "everyone wants changes to the site", "our website's out of date", "set up how we handle website requests", "review the website this month", "does our site match our messaging", or "where should our case studies and tools live on the site".
 ---
 
 # Website
@@ -72,10 +72,25 @@ skill.
 
 ## Pick the mode
 
+Start with **Run it this week**: the work in front of them. Setting up or improving how
+the team does it every time is an offer for after a win, unless they ask for it first.
+
+- **Run it this week:** triage this week's requests and do the monthly review.
+
 - **Set it up:** nobody clearly owns the site, or changes arrive by email and chat.
 - **Improve what we have:** there's a process, but the backlog grows, pages go stale, or
   the site says things the team no longer says.
-- **Run it this week:** triage this week's requests and do the monthly review.
+
+## Run it this week
+
+The output is **this week's website list**: requests triaged, pages flagged, and changes
+ready for sign-off.
+
+1. **Triage new requests** against the agreement: do now, schedule, or say no with a
+   reason.
+2. **Flag stale or off-message pages** from the monthly review.
+3. **Draft copy changes** in the team's voice, within the claims they make and the ones
+   they don't. Show them for sign-off. Nothing is published without an explicit yes.
 
 ## Set it up
 
@@ -110,17 +125,6 @@ the two or three changes that matter most.
 5. **Recommend changes,** each with an owner and how they'll know. If a change needs
    specialist search or conversion work, say so rather than attempt it.
 
-## Run it this week
-
-The output is **this week's website list**: requests triaged, pages flagged, and changes
-ready for sign-off.
-
-1. **Triage new requests** against the agreement: do now, schedule, or say no with a
-   reason.
-2. **Flag stale or off-message pages** from the monthly review.
-3. **Draft copy changes** in the team's voice, within the claims they make and the ones
-   they don't. Show them for sign-off. Nothing is published without an explicit yes.
-
 ## Check a page
 
 When someone pastes or links one page: say what it's for and who it's for, check it
@@ -128,6 +132,9 @@ against the stored positioning, voice and claims we don't make, note anything ou
 and suggest the few changes that matter most. Say if it needs specialist work.
 
 ## Keep it in Kowalah
+
+Offer this after a win, in their words ("keep this as how we run events"), never as a
+mapping exercise.
 
 - **They already have their own process:** it's already kept. Changes they agree go back
   into it: owners and how each step is done today with `kowalah_save_process_step`, KPI
@@ -178,3 +185,5 @@ and value delivered through `outcomes`. Without Kowalah, add a dated line to
 - **No steps, KPIs or benchmarks from memory presented as Kowalah's or as sourced.**
 - **Stay out of specialist search and conversion work;** say when a request needs it.
 - **Name the work, not the tool:** owners, requests, reviews.
+- **Talk about the work, not the process.** Don't say process, step or map to them
+  unless they do.

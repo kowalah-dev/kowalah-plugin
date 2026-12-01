@@ -1,6 +1,6 @@
 ---
 name: customer-advocacy
-description: We need case studies, references and reviews. Who's asking customers? Set up, improve or run how your team finds happy customers, asks them at the right moment, gets their approval, produces the story, and looks after the reference pool so the same customers aren't asked every time, alongside customer success and sales. Not for referrals (`referrals`) or research interviews (`customer-interviews`). Use for "we need more case studies", "sales keeps asking for references", "how do we get reviews", "which customers would speak for us", "write up this customer story", "we keep asking the same three customers", "set up a customer advocacy programme", "find proof for this launch", "where do our buyers talk to each other", "our review-site page is out of date", or "get customers talking about us in their communities".
+description: We need case studies, references and reviews. Who's asking customers? Run, improve or set up how your team finds happy customers, asks them at the right moment, gets their approval, produces the story, and looks after the reference pool so the same customers aren't asked every time, alongside customer success and sales. Not for referrals (`referrals`) or research interviews (`customer-interviews`). Use for "we need more case studies", "sales keeps asking for references", "how do we get reviews", "which customers would speak for us", "write up this customer story", "we keep asking the same three customers", "set up a customer advocacy programme", "find proof for this launch", "where do our buyers talk to each other", "our review-site page is out of date", or "get customers talking about us in their communities".
 ---
 
 # Customer advocacy
@@ -73,10 +73,25 @@ skill.
 
 ## Pick the mode
 
+Start with **Run it this week**: the work in front of them. Setting up or improving how
+the team does it every time is an offer for after a win, unless they ask for it first.
+
+- **Run it this week:** work this week's asks, approvals and reference requests.
+
 - **Set it up:** there's no programme, and proof is gathered when someone panics.
 - **Improve what we have:** it exists, but the same customers are asked every time, or
   stories take months to approve.
-- **Run it this week:** work this week's asks, approvals and reference requests.
+
+## Run it this week
+
+The output is **this week's advocacy list**: customers ready to ask, approvals waiting,
+and reference requests to fill.
+
+1. Pull customers who hit a moment to ask, from customer success or survey tools.
+2. Check each against recent support issues and the pool rules.
+3. Draft the ask for the relationship owner to send. Never contact a customer without an
+   explicit yes.
+4. List approvals waiting with the customer, and reference requests from sales.
 
 ## Set it up
 
@@ -106,17 +121,6 @@ and the two or three changes that matter most.
 3. **Trace recent stories** from ask to published. Where did each wait?
 4. **Recommend changes,** each with the step, the owner, the KPI it should move and how
    they'll know.
-
-## Run it this week
-
-The output is **this week's advocacy list**: customers ready to ask, approvals waiting,
-and reference requests to fill.
-
-1. Pull customers who hit a moment to ask, from customer success or survey tools.
-2. Check each against recent support issues and the pool rules.
-3. Draft the ask for the relationship owner to send. Never contact a customer without an
-   explicit yes.
-4. List approvals waiting with the customer, and reference requests from sales.
 
 ## Write up this customer story
 
@@ -148,6 +152,9 @@ podcasts and events run by people in their role. Treat it as part of the program
    community. Help them do it well, and never post as a customer or script their words.
 
 ## Keep it in Kowalah
+
+Offer this after a win, in their words ("keep this as how we run events"), never as a
+mapping exercise.
 
 - **They already have their own process:** it's already kept. Changes they agree go back
   into it: owners and how each step is done today with `kowalah_save_process_step`, KPI
@@ -203,3 +210,5 @@ and value delivered through `outcomes`. Without Kowalah, add a dated line to
 - **No invented customers, quotes or results,** and no rounding up a figure.
 - **No steps, KPIs or benchmarks from memory presented as Kowalah's or as sourced.**
 - **Name the work, not the tool:** the ask, the approval, the pool.
+- **Talk about the work, not the process.** Don't say process, step or map to them
+  unless they do.

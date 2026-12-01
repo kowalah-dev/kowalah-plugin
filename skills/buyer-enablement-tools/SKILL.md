@@ -1,6 +1,6 @@
 ---
 name: buyer-enablement-tools
-description: What can we give buyers so they can make the case internally? Set up, improve or run how your team builds diagnostics, calculators and business-case tools that help a buyer work out their problem and sell it to their colleagues, with customer success, sales and product. Not for plays and assets for sellers (`sales-plays`) or case studies (`customer-advocacy`). Use for "buyers can't get budget signed off", "build an ROI calculator", "we need a diagnostic or assessment", "help our champion make the business case", "what should our calculator measure", "nobody uses our ROI tool", or "is our business case tool working".
+description: What can we give buyers so they can make the case internally? Run, improve or set up how your team builds diagnostics, calculators and business-case tools that help a buyer work out their problem and sell it to their colleagues, with customer success, sales and product. Not for plays and assets for sellers (`sales-plays`) or case studies (`customer-advocacy`). Use for "buyers can't get budget signed off", "build an ROI calculator", "we need a diagnostic or assessment", "help our champion make the business case", "what should our calculator measure", "nobody uses our ROI tool", or "is our business case tool working".
 ---
 
 # Buyer enablement tools
@@ -70,9 +70,19 @@ Carry on with the principles at the end of this skill.
 
 ## Pick the mode
 
+Start with **Run it this week**: the work in front of them. Setting up or improving how
+the team does it every time is an offer for after a win, unless they ask for it first.
+
+- **Run it this week:** build or update one tool, step by step.
+
 - **Set it up:** there are no tools, or there's a calculator nobody trusts.
 - **Improve what we have:** tools exist, but buyers don't use them or deals still stall.
-- **Run it this week:** build or update one tool, step by step.
+
+## Run it this week
+
+The output is **one step of one tool done**: a draft spec, a mocked-up spreadsheet, a
+seller review, or a launch plan. Pick the step the process says is next, do it with them,
+and say what's needed for the step after.
 
 ## Set it up
 
@@ -107,12 +117,6 @@ three changes that matter most.
 5. **Recommend changes,** each with the owner, the KPI it should move and how they'll
    know.
 
-## Run it this week
-
-The output is **one step of one tool done**: a draft spec, a mocked-up spreadsheet, a
-seller review, or a launch plan. Pick the step the process says is next, do it with them,
-and say what's needed for the step after.
-
 ## Build a business case for one deal
 
 When someone brings one deal: read the deal and the buyer's own words, use the team's tool
@@ -121,6 +125,9 @@ business case the champion can take to their colleagues. Every figure is the buy
 or a sourced customer result; nothing is invented.
 
 ## Keep it in Kowalah
+
+Offer this after a win, in their words ("keep this as how we run events"), never as a
+mapping exercise.
 
 - **They already have their own process:** it's already kept. Changes they agree go back
   into it: owners and how each step is done today with `kowalah_save_process_step`, KPI
@@ -172,3 +179,5 @@ and any value delivered through `outcomes`. Without Kowalah, add a dated line to
 - **Nothing is published or sent to a buyer without an explicit yes.**
 - **No steps, KPIs or benchmarks from memory presented as Kowalah's or as sourced.**
 - **Name the work, not the tool:** helping the buyer make the case.
+- **Talk about the work, not the process.** Don't say process, step or map to them
+  unless they do.

@@ -1,7 +1,7 @@
 {
   "name": "kowalah",
   "version": "1.1.0",
-  "description": "See how good marketing teams work, set it up for yours, and hit your number with the same team. For marketing leaders: set your team up once (what you sell, your number, who owns what, your tools), then run demand gen processes such as inbound lead response the way the best teams do, with an owner and a KPI for every step, sourced benchmarks and your real numbers from the tools you've connected. With Kowalah, your team keeps its version, its goals and the results.",
+  "description": "Tell it the one thing you're working on, and it helps you get it done the way the best marketing teams do. For marketing leaders and their teams: start with the top project on your list, such as a campaign, an event or leads going cold, and get a first draft that passes, built from proven processes, KPIs, benchmarks with sources, your team's context and your real numbers from the tools you've connected. With Kowalah, the team keeps what worked: its context, goals, results and how it does the work, ready for whoever comes next.",
   "author": {
     "name": "Kowalah",
     "url": "https://www.kowalah.com"
@@ -21,25 +21,25 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Kowalah",
-    "shortDescription": "Run your marketing team's processes well",
-    "longDescription": "See how good marketing teams work, set it up for yours, and hit your number with the same team. For marketing leaders: set your team up once (what you sell, your number, who owns what, your tools), then run demand gen processes such as inbound lead response the way the best teams do, with an owner and a KPI for every step, sourced benchmarks and your real numbers from the tools you've connected. With Kowalah, your team keeps its version, its goals and the results.\n\nSet your team up once and every skill starts from it: what the organisation sells and to whom, the team's share of the number, who's in the team and what they own, the tools you use and the processes you run today. Each process skill carries the steps good teams run, with an owner and a KPI for each step, sourced benchmarks and the common ways it goes wrong, and gives you something concrete: an SLA, a sequence, a brief, an agent spec. Set a process up, improve the one you have, or run it this week. If your CRM, marketing automation or analytics tools are connected, it reads the real numbers from them.\n\nWith a Kowalah account, your team adopts a published reference process or maps its own, keeps it in one place for the whole team, finds agents on the shelf for weak steps, and logs the outcomes against its goals. You can also raise an idea for where AI could help onto your organisation's backlog.\n\nWho it's for: marketing team leaders, starting with demand generation.\n\nLimitations: the Kowalah features need a Kowalah account. Signing in with a work email creates one, and the email domain places you in your company's organisation; a domain Kowalah doesn't recognise starts a new, empty organisation. Without the connector the skills still work, and keep your team's context in a local file.",
+    "shortDescription": "Get your top marketing project done",
+    "longDescription": "Tell it the one thing you're working on, and it helps you get it done the way the best marketing teams do. For marketing leaders and their teams: start with the top project on your list, such as a campaign, an event or leads going cold, and get a first draft that passes, built from proven processes, KPIs, benchmarks with sources, your team's context and your real numbers from the tools you've connected. With Kowalah, the team keeps what worked: its context, goals, results and how it does the work, ready for whoever comes next.\n\nStart with what's on your list today. Tell it the project (\"we've got a customer event in March\", \"pipeline's behind for Q1\", \"write the launch brief\") and it gets to work: it reads what it already knows about your team, asks only for what's missing, and brings the right help to the job. That means the steps good teams follow and the common ways it goes wrong, KPIs and benchmarks with their source, and templates and agents your organisation has already proven. You get something you can use straight away: a plan, a brief, a sequence, a reply, a review.\n\nThere are skills for campaigns, events, launches, inbound leads, nurture, target accounts, content, positioning, the website, referrals, customer stories, onboarding and retention, the plan and the pipeline review. You don't need to know which one: say what you're doing and the right one picks it up. If your CRM, marketing automation or analytics tools are connected, it reads the real numbers from them.\n\nWith a Kowalah account, every win is kept for the team: the context nobody has to explain twice, the team's goals and the results against them, and the way the work was done, so the next person starts from what worked. You can also ask Kowalah for help with anything bigger.\n\nWho it's for: marketing team leaders and the people in their teams.\n\nLimitations: the Kowalah features need a Kowalah account. Signing in with a work email creates one, and the email domain places you in your company's organisation; a domain Kowalah doesn't recognise starts a new, empty organisation. Without the connector the skills still work, and keep your team's context in a local file.",
     "developerName": "Kowalah",
     "category": "Productivity",
     "capabilities": [
-      "Set up your marketing team's context once",
-      "Run inbound lead response the way good teams do",
+      "Start from the top project on your list",
+      "Get a first draft built the way good teams work",
+      "KPIs and benchmarks with their source",
       "Read real numbers from your connected tools",
-      "Keep your team's processes, goals and results in Kowalah",
-      "Raise ideas for where AI could help"
+      "Keep your team's context, goals and wins in Kowalah"
     ],
     "websiteURL": "https://www.kowalah.com",
     "supportURL": "https://www.kowalah.com/contact",
     "privacyPolicyURL": "https://www.kowalah.com/privacy-policy",
     "termsOfServiceURL": "https://www.kowalah.com/terms-and-conditions",
     "defaultPrompt": [
-      "How fast should we follow up inbound leads, and who should do it?",
-      "Set my marketing team up: what we sell, our number and who owns what.",
-      "We're missing pipeline this quarter. Where are our inbound leads going wrong?"
+      "What's the one thing I'm working on that you can help with today?",
+      "We've got a customer event in March. Help me make it pay off.",
+      "Pipeline's behind for Q1. What should we do first?"
     ],
     "brandColor": "#FA26A0",
     "composerIcon": "./assets/icon.png",
@@ -47,7 +47,7 @@
   },
   "extensions": {
     "com.openai": {
-      "onboardingSkill": "./skills/marketing-team-context/SKILL.md"
+      "onboardingSkill": "./skills/top-project/SKILL.md"
     }
   }
 }

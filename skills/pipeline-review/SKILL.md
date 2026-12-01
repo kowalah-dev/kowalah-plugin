@@ -1,6 +1,6 @@
 ---
 name: pipeline-review
-description: Where are we against plan, and what do we do about it? Set up, improve or run the team's regular pipeline review, from the numbers against target to the decisions that close the gap. Not for building next quarter's plan (`marketing-plan`) or testing new tactics (`growth-experiments`). Use for "are we on track for the quarter", "prep my pipeline review", "where's the gap", "which channels are working", "what should we do to hit the number", "build our weekly marketing report", "why is pipeline down", "what do I tell the CMO on Monday", "prep our QBR", or "write the board update for marketing".
+description: Where are we against plan, and what do we do about it? Run, improve or set up the team's regular pipeline review, from the numbers against target to the decisions that close the gap. Not for building next quarter's plan (`marketing-plan`) or testing new tactics (`growth-experiments`). Use for "are we on track for the quarter", "prep my pipeline review", "where's the gap", "which channels are working", "what should we do to hit the number", "build our weekly marketing report", "why is pipeline down", "what do I tell the CMO on Monday", "prep our QBR", or "write the board update for marketing".
 ---
 
 # Pipeline review
@@ -67,10 +67,27 @@ steps). Carry on with the principles at the end of this skill.
 
 ## Pick the mode
 
+Start with **Run it this week**: the work in front of them. Setting up or improving how
+the team does it every time is an offer for after a win, unless they ask for it first.
+
+- **Run it this week:** prepare this week's or this month's review.
+
 - **Set it up:** there's no regular review, or it's a report nobody acts on.
 - **Improve what we have:** it exists but doesn't lead to decisions, or nobody trusts the
   numbers.
-- **Run it this week:** prepare this week's or this month's review.
+
+## Run it this week
+
+The output is **this week's pipeline review**: one page, verdict first.
+
+1. **Read the goal** and its latest reading, and where a straight line to the target says
+   it should be now.
+2. **Read the drivers** from the connected tools, for this period and the last.
+3. **Find the gap and its cause:** which driver moved, in which channel or segment.
+4. **Propose one to three moves,** each with an owner, what it costs and what it should
+   change. If the gap is too big for this quarter's moves, say so and hand over to
+   `marketing-plan`.
+5. **Write it up:** verdict in one line, the moves, then the figures with their sources.
 
 ## Set it up
 
@@ -98,19 +115,6 @@ leads to decisions, and the two or three changes that matter most.
 3. **Cut what nobody uses.** A number that never changes a decision doesn't belong.
 4. **Recommend changes,** each with an owner and how they'll know it worked.
 
-## Run it this week
-
-The output is **this week's pipeline review**: one page, verdict first.
-
-1. **Read the goal** and its latest reading, and where a straight line to the target says
-   it should be now.
-2. **Read the drivers** from the connected tools, for this period and the last.
-3. **Find the gap and its cause:** which driver moved, in which channel or segment.
-4. **Propose one to three moves,** each with an owner, what it costs and what it should
-   change. If the gap is too big for this quarter's moves, say so and hand over to
-   `marketing-plan`.
-5. **Write it up:** verdict in one line, the moves, then the figures with their sources.
-
 ## Prep the CMO update
 
 When they need to brief their manager: the same review, shorter. One verdict line, the
@@ -131,6 +135,9 @@ reviews and the goal's readings (`kowalah_get_goals`), not from scratch:
 Verified results come first, claims after. Offer `outcomes` for what AI work delivered.
 
 ## Keep it in Kowalah
+
+Offer this after a win, in their words ("keep this as how we run events"), never as a
+mapping exercise.
 
 - **They already have their own process:** it's already kept. Changes they agree go back
   into it: owners and how each step is done today with `kowalah_save_process_step`, KPI
@@ -181,3 +188,5 @@ offer to update the context.
 - **No steps, KPIs or benchmarks from memory presented as Kowalah's or as sourced.**
 - **Say before anything costs credits** in their other tools.
 - **Name the work, not the tool:** the number, the drivers, the decisions.
+- **Talk about the work, not the process.** Don't say process, step or map to them
+  unless they do.

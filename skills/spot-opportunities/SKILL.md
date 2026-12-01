@@ -1,6 +1,6 @@
 ---
 name: spot-opportunities
-description: Talk through your team's work and find where AI would actually help you hit your number, starting from what you already run and what already exists, not generic advice. Not for work that has its own process skill, such as `inbound-response`. Use for "where could AI help my team", "what should we be using AI for", "my team's drowning, what can we take off them", "what should I automate first", "the CEO wants an AI plan for marketing", or when someone has been asked to find AI opportunities and doesn't know where to start.
+description: Talk through your team's work and find where AI would actually help you hit your number, starting from what you already run and what already exists, not generic advice. Not for getting your top project done (`top-project`), or work that has its own skill, such as `inbound-response`. Use for "where could AI help my team", "what should we be using AI for", "my team's drowning, what can we take off them", "what should I automate first", "the CEO wants an AI plan for marketing", or when someone has been asked to find AI opportunities and doesn't know where to start.
 ---
 
 # Spot opportunities in your team's work

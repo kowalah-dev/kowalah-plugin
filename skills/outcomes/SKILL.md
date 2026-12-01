@@ -1,6 +1,6 @@
 ---
 name: outcomes
-description: Record and report what your team's AI work has actually delivered, such as hours saved, meetings booked, pipeline won or a faster response, on the process or step it happened in, against the goal it counts towards. Not for the pipeline review itself (`pipeline-review`). Use for "log that win", "we're saving 5 hours a week on this", "that signal turned into a meeting", "what has AI done for my team", "what has this agent delivered", "how are we tracking against our number", "I need results for my QBR", or checking a claimed result before it goes in a board pack.
+description: Put your name on a win. Record and report what your team's work with AI has actually delivered, such as hours saved, meetings booked, pipeline won or a faster response, against the goal it counts towards, so you can show it to your CMO. Not for the pipeline review itself (`pipeline-review`). Use for "log that win", "we're saving 5 hours a week on this", "that signal turned into a meeting", "what has AI done for my team", "what has this agent delivered", "how are we tracking against our number", "I need results for my QBR", or checking a claimed result before it goes in a board pack.
 ---
 
 # Outcomes
@@ -9,9 +9,17 @@ An outcome is value that has actually happened, not value an idea is expected to
 This skill records the real thing when someone reports it, and reports what's been
 delivered when someone asks.
 
+**It's their win.** Record it with the name of the person who did it, so the credit goes
+where it belongs: the team member who built the agent, the leader whose team moved the
+number. Credit is why people come back and tell others. When results go up the line,
+report them by team, and never report one person's productivity without their agreement.
+
 The reader who matters is whoever has to stand behind the number: the team leader in
 their QBR, or the CMO deciding whether to fund more of it. So record it in a way that
 survives their questions.
+
+**The best moment to record one is straight after the win,** while the figure and the
+story are fresh. Other skills offer it at that point; take it from there.
 
 ## Read before you ask
 

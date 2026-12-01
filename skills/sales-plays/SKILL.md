@@ -1,6 +1,6 @@
 ---
 name: sales-plays
-description: How do we get sales to actually use what marketing makes? Set up, improve or run small sales plays, each for a specific buyer and seller situation, delivered where sellers already work, with bite-sized assets, and measured by what sellers do differently rather than by downloads. Not for battlecards (`win-loss-and-competitors`) or tools buyers use themselves (`buyer-enablement-tools`). Use for "sales never uses our content", "build a play for this", "what should sellers say to a CFO", "enable sales on the launch", "turn this battlecard into something they'll use", "which plays are working", or "set up how we enable sales".
+description: How do we get sales to actually use what marketing makes? Run, improve or set up small sales plays, each for a specific buyer and seller situation, delivered where sellers already work, with bite-sized assets, and measured by what sellers do differently rather than by downloads. Not for battlecards (`win-loss-and-competitors`) or tools buyers use themselves (`buyer-enablement-tools`). Use for "sales never uses our content", "build a play for this", "what should sellers say to a CFO", "enable sales on the launch", "turn this battlecard into something they'll use", "which plays are working", or "set up how we enable sales".
 ---
 
 # Sales plays
@@ -68,10 +68,24 @@ skill.
 
 ## Pick the mode
 
+Start with **Run it this week**: the work in front of them. Setting up or improving how
+the team does it every time is an offer for after a win, unless they ask for it first.
+
+- **Run it this week:** build or refresh the plays sellers need now.
+
 - **Set it up:** enablement is a folder and an occasional training session.
 - **Improve what we have:** there are plays, but sellers don't use them, or nobody knows
   whether they do.
-- **Run it this week:** build or refresh the plays sellers need now.
+
+## Run it this week
+
+The output is **this week's plays**: new or refreshed plays, ready for a seller to check.
+
+1. Pick the situations that matter now: a launch (`product-launch`), a competitor push
+   (`win-loss-and-competitors`), a stalled stage in the pipeline.
+2. Draft each play in the team's voice, within the claims they make and the ones they
+   don't.
+3. Ask a seller to check it before it goes out. Nothing is posted to sellers without a yes.
 
 ## Set it up
 
@@ -102,16 +116,6 @@ and the two or three changes that matter most.
 4. **Retire what isn't used.** A smaller set people trust beats a big library.
 5. **Recommend changes,** each with an owner and how they'll know.
 
-## Run it this week
-
-The output is **this week's plays**: new or refreshed plays, ready for a seller to check.
-
-1. Pick the situations that matter now: a launch (`product-launch`), a competitor push
-   (`win-loss-and-competitors`), a stalled stage in the pipeline.
-2. Draft each play in the team's voice, within the claims they make and the ones they
-   don't.
-3. Ask a seller to check it before it goes out. Nothing is posted to sellers without a yes.
-
 ## Build a play
 
 When someone asks for one play: name the buyer and the situation, write what the seller
@@ -120,6 +124,9 @@ says (a few lines, in plain words), choose one or two assets (`content-productio
 needs a source. Make it short enough to read before a call.
 
 ## Keep it in Kowalah
+
+Offer this after a win, in their words ("keep this as how we run events"), never as a
+mapping exercise.
 
 - **They already have their own process:** it's already kept. Changes they agree go back
   into it: owners and how each step is done today with `kowalah_save_process_step`, KPI
@@ -165,3 +172,5 @@ and value delivered through `outcomes`. Without Kowalah, add a dated line to
 - **No invented facts** about customers, results or competitors. Every claim has a source.
 - **No steps, KPIs or benchmarks from memory presented as Kowalah's or as sourced.**
 - **Name the work, not the tool:** plays, situations, behaviour.
+- **Talk about the work, not the process.** Don't say process, step or map to them
+  unless they do.

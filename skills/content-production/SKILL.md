@@ -1,6 +1,6 @@
 ---
 name: content-production
-description: How do we get more good content out without it all going through me? Set up, improve or run how your team takes content from brief to draft, review, approval, publishing, reuse and measurement, with owners, approval gates and reviewer response times. Not for running the website (`website`) or deciding what the messaging is (`positioning-and-messaging`). Use for "everything waits for my sign-off", "set up our content process", "write the brief for this piece", "review this draft against our voice", "turn this webinar into three pieces", "our content calendar keeps slipping", "who approves what", or "which content actually helps pipeline".
+description: How do we get more good content out without it all going through me? Run, improve or set up how your team takes content from brief to draft, review, approval, publishing, reuse and measurement, with owners, approval gates and reviewer response times. Not for running the website (`website`) or deciding what the messaging is (`positioning-and-messaging`). Use for "everything waits for my sign-off", "set up our content process", "write the brief for this piece", "review this draft against our voice", "turn this webinar into three pieces", "our content calendar keeps slipping", "who approves what", or "which content actually helps pipeline".
 ---
 
 # Content production
@@ -71,10 +71,23 @@ Carry on with the principles at the end of this skill.
 
 ## Pick the mode
 
+Start with **Run it this week**: the work in front of them. Setting up or improving how
+the team does it every time is an offer for after a win, unless they ask for it first.
+
+- **Run it this week:** work the pieces in flight.
+
 - **Set it up:** there's no agreed process, or everything routes through the leader.
 - **Improve what we have:** it exists, but pieces slip, quality varies or nothing gets
   reused.
-- **Run it this week:** work the pieces in flight.
+
+## Run it this week
+
+The output is **this week's content list**: every piece in flight, its stage, who it's
+waiting on, and what's late.
+
+1. Pull pieces from the project tool, or ask for the list.
+2. For each, name the next action and who owns it.
+3. Draft nudges to late reviewers. Never send without a yes.
 
 ## Set it up
 
@@ -106,15 +119,6 @@ that matter most.
 5. **Recommend changes,** each with the stage, the owner, the KPI it should move and how
    they'll know.
 
-## Run it this week
-
-The output is **this week's content list**: every piece in flight, its stage, who it's
-waiting on, and what's late.
-
-1. Pull pieces from the project tool, or ask for the list.
-2. For each, name the next action and who owns it.
-3. Draft nudges to late reviewers. Never send without a yes.
-
 ## Write the brief
 
 From the topic and the context: who it's for, the one thing they should take away, which
@@ -134,6 +138,9 @@ become, for which channel and audience, each with its angle. Draft them in the t
 voice. Each draft goes through the same review as any other piece.
 
 ## Keep it in Kowalah
+
+Offer this after a win, in their words ("keep this as how we run events"), never as a
+mapping exercise.
 
 - **They already have their own process:** it's already kept. Changes they agree go back
   into it: owners and how each step is done today with `kowalah_save_process_step`, KPI
@@ -184,3 +191,5 @@ and time saved or output gained through `outcomes`. Without Kowalah, add a dated
 - **No steps, KPIs or benchmarks from memory presented as Kowalah's or as sourced.**
 - **Say before anything costs credits or spend** in their other tools.
 - **Name the work, not the tool:** briefs, review, approval, reuse.
+- **Talk about the work, not the process.** Don't say process, step or map to them
+  unless they do.

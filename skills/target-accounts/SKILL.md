@@ -68,11 +68,25 @@ process, KPIs and results in one place, and carry on with the principles at the 
 
 ## Pick the mode
 
+Start with **Run it this week**: the work in front of them. Setting up or improving how
+the team does it every time is an offer for after a win, unless they ask for it first.
+
+- **Run it this week:** what's moving in the target accounts, and what to do about it.
 - **Set it up:** choose the accounts and agree how marketing and sales work them.
 - **Improve what we have:** there's a list, but nothing much happens to it.
-- **Run it this week:** what's moving in the target accounts, and what to do about it.
 
 **Build the account plan** for one account also runs on its own.
+
+## Run it this week
+
+The output is **this week's account sheet**: what moved in each target account and the
+next action, owner and draft for each.
+
+1. Pull signals for the target accounts: intent, visits, engagement, job changes, news.
+2. Check each against the CRM: open deals go to their owner.
+3. For each account worth a touch, use `inbound-response`'s follow-up-a-signal task for
+   the outreach, including its lawful basis check.
+4. Show one table, most active first, ready for the weekly review with sales.
 
 ## Set it up
 
@@ -99,17 +113,6 @@ and the two or three changes.
 3. Check the joint work: do marketing and sales keep the same list, and meet on it?
 4. Recommend two or three changes, each with step, owner and measure.
 
-## Run it this week
-
-The output is **this week's account sheet**: what moved in each target account and the
-next action, owner and draft for each.
-
-1. Pull signals for the target accounts: intent, visits, engagement, job changes, news.
-2. Check each against the CRM: open deals go to their owner.
-3. For each account worth a touch, use `inbound-response`'s follow-up-a-signal task for
-   the outreach, including its lawful basis check.
-4. Show one table, most active first, ready for the weekly review with sales.
-
 ## Build the account plan
 
 For one account: who they are, what they're trying to do, the buying group, your history
@@ -117,6 +120,9 @@ with them, the reason to talk now, the plays and the owners. Every claim has a s
 Mark what's unknown.
 
 ## Keep it in Kowalah
+
+Offer this after a win, in their words ("keep this as how we run events"), never as a
+mapping exercise.
 
 - **They already have their own process:** it's already kept. Changes they agree go back
   into it: owners and how each step is done today with `kowalah_save_process_step`, KPI
@@ -167,3 +173,5 @@ source) and value delivered (`outcomes`). Without Kowalah, add a dated line to
 - **No steps, KPIs or benchmarks from memory presented as Kowalah's or as sourced.**
 - **Say before anything costs credits or ad spend.**
 - **Name the work, not the tool.**
+- **Talk about the work, not the process.** Don't say process, step or map to them
+  unless they do.

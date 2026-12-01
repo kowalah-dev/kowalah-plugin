@@ -67,11 +67,26 @@ process, KPIs and results in one place, and carry on with the principles at the 
 
 ## Pick the mode
 
+Start with **Run it this week**: the work in front of them. Setting up or improving how
+the team does it every time is an offer for after a win, unless they ask for it first.
+
+- **Run it this week:** plan or run the campaign in front of them.
 - **Set it up:** agree how the team plans every campaign.
 - **Improve what we have:** campaigns run, but results disappoint or nobody can say why.
-- **Run it this week:** plan or run the campaign in front of them.
 
 Writing a **campaign brief** also runs on its own when someone just asks.
+
+## Run it this week
+
+The output is a **campaign plan** for one campaign: the brief, the channel plan, the
+asset list, the timeline with owners, the budget and the measures.
+
+1. Write the brief (below) with them.
+2. Choose channels from where the audience is, not habit. Say why for each.
+3. List every asset, its owner and its date. Flag anything with no owner.
+4. Set the budget by channel, and say what it should buy.
+5. Set up tracking before launch: campaign codes, sources, how leads are tagged.
+6. Agree the follow-up for every response type before anything goes live.
 
 ## Set it up
 
@@ -101,18 +116,6 @@ briefs, where they lost people, and the two or three changes for the next one.
    follow-up speed, sales involvement.
 4. **Recommend two or three changes,** each with the step, the owner and the measure.
 
-## Run it this week
-
-The output is a **campaign plan** for one campaign: the brief, the channel plan, the
-asset list, the timeline with owners, the budget and the measures.
-
-1. Write the brief (below) with them.
-2. Choose channels from where the audience is, not habit. Say why for each.
-3. List every asset, its owner and its date. Flag anything with no owner.
-4. Set the budget by channel, and say what it should buy.
-5. Set up tracking before launch: campaign codes, sources, how leads are tagged.
-6. Agree the follow-up for every response type before anything goes live.
-
 ## Write the campaign brief
 
 When someone asks for a brief:
@@ -131,6 +134,9 @@ When someone asks for a brief:
 Show it; never send or publish it without a yes.
 
 ## Keep it in Kowalah
+
+Offer this after a win, in their words ("keep this as how we run events"), never as a
+mapping exercise.
 
 - **They already have their own process:** it's already kept. Changes they agree go back
   into it: owners and how each step is done today with `kowalah_save_process_step`, KPI
@@ -184,3 +190,5 @@ the context.
 - **No steps, KPIs or benchmarks from memory presented as Kowalah's or as sourced.**
 - **Say before anything costs credits or ad spend.**
 - **Name the work, not the tool.**
+- **Talk about the work, not the process.** Don't say process, step or map to them
+  unless they do.

@@ -1,6 +1,6 @@
 ---
 name: lead-handoff
-description: Sales says our leads are rubbish. What do we do? Set up, improve or run the handoff between marketing and sales, from how leads are scored and what counts as an MQL or SQL to the agreement both teams sign up to and the feedback that comes back. Not for replying to a single lead (`inbound-response`) or leads who aren't ready yet (`nurture`). Use for "sales won't follow up our leads", "what should count as an MQL", "fix our lead scoring", "we need an SLA with sales", "why are so many leads rejected", "what happens to leads sales doesn't want", or "prep me for the marketing and sales alignment meeting".
+description: Sales says our leads are rubbish. What do we do? Run, improve or set up the handoff between marketing and sales, from how leads are scored and what counts as an MQL or SQL to the agreement both teams sign up to and the feedback that comes back. Not for replying to a single lead (`inbound-response`) or leads who aren't ready yet (`nurture`). Use for "sales won't follow up our leads", "what should count as an MQL", "fix our lead scoring", "we need an SLA with sales", "why are so many leads rejected", "what happens to leads sales doesn't want", or "prep me for the marketing and sales alignment meeting".
 ---
 
 # Lead handoff
@@ -68,9 +68,25 @@ end of this skill.
 
 ## Pick the mode
 
+Start with **Run it this week**: the work in front of them. Setting up or improving how
+the team does it every time is an offer for after a win, unless they ask for it first.
+
+- **Run it this week:** work this week's handoffs and rejections.
+
 - **Set it up:** there's no written definition or agreement with sales.
 - **Improve what we have:** there is one, but sales rejects or ignores the leads.
-- **Run it this week:** work this week's handoffs and rejections.
+
+## Run it this week
+
+The output is **this week's handoff list**: leads handed over and not yet worked, leads
+rejected and why, and anything to raise with sales.
+
+1. Pull leads handed over in the last seven days with no sales activity, and those
+   rejected.
+2. For each rejection, check the reason against the agreement. Unclear reasons go back to
+   the seller.
+3. Draft the note to the sales leader: what's waiting, what's late, and the pattern in the
+   rejections. Never send it without a yes.
 
 ## Set it up
 
@@ -106,18 +122,6 @@ that matter most.
 5. **Recommend changes,** each with the step, the owner on each side, the KPI it should
    move and how they'll know.
 
-## Run it this week
-
-The output is **this week's handoff list**: leads handed over and not yet worked, leads
-rejected and why, and anything to raise with sales.
-
-1. Pull leads handed over in the last seven days with no sales activity, and those
-   rejected.
-2. For each rejection, check the reason against the agreement. Unclear reasons go back to
-   the seller.
-3. Draft the note to the sales leader: what's waiting, what's late, and the pattern in the
-   rejections. Never send it without a yes.
-
 ## Prep the alignment meeting
 
 When they ask to prepare a marketing and sales meeting: read the agreement, pull the
@@ -126,6 +130,9 @@ acceptance by source, rejection reasons, speed of follow-up, and one or two deci
 ask for.
 
 ## Keep it in Kowalah
+
+Offer this after a win, in their words ("keep this as how we run events"), never as a
+mapping exercise.
 
 - **They already have their own process:** it's already kept. Changes they agree go back
   into it: owners and how each step is done today with `kowalah_save_process_step`, KPI
@@ -178,3 +185,5 @@ team's `handoffs` context.
 - **Say before anything costs credits** in their other tools.
 - **Name the work, not the tool:** definitions, scoring, handoff, feedback.
 - **Stay neutral between the teams.** The aim is an agreement, not a verdict on sales.
+- **Talk about the work, not the process.** Don't say process, step or map to them
+  unless they do.

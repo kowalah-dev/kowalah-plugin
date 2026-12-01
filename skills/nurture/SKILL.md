@@ -1,6 +1,6 @@
 ---
 name: nurture
-description: What do we do with leads who aren't ready? Set up, improve or run nurture for people who fit but aren't buying yet, from who goes in and what they receive to what brings them back to sales. Not for the first reply to a new lead (`inbound-response`) or what counts as an MQL (`lead-handoff`). Use for "what do we do with leads that aren't ready", "our nurture emails don't work", "build a nurture programme", "what should we send this lead", "how do we re-engage old leads", "when should a nurtured lead go back to sales", or "our database is full of people we never talk to".
+description: What do we do with leads who aren't ready? Run, improve or set up nurture for people who fit but aren't buying yet, from who goes in and what they receive to what brings them back to sales. Not for the first reply to a new lead (`inbound-response`) or what counts as an MQL (`lead-handoff`). Use for "what do we do with leads that aren't ready", "our nurture emails don't work", "build a nurture programme", "what should we send this lead", "how do we re-engage old leads", "when should a nurtured lead go back to sales", or "our database is full of people we never talk to".
 ---
 
 # Nurture
@@ -68,9 +68,23 @@ the sequence"). If they run `inbound-response`, those exits are the main way in.
 
 ## Pick the mode
 
+Start with **Run it this week**: the work in front of them. Setting up or improving how
+the team does it every time is an offer for after a win, unless they ask for it first.
+
+- **Run it this week:** decide what to send, and who's ready to go back to sales.
+
 - **Set it up:** there's no nurture, or it's one newsletter to everyone.
 - **Improve what we have:** it exists, but nobody comes back, or unsubscribes are high.
-- **Run it this week:** decide what to send, and who's ready to go back to sales.
+
+## Run it this week
+
+The output is **this week's nurture list**: who's showing signs of being ready, what to
+send next by track, and anything to stop.
+
+1. Pull nurtured contacts with new activity or intent since last week.
+2. For each, say whether it meets the agreed way out, and draft the note to the owner if
+   it does.
+3. Check next sends by track and flag anything stale or off-voice.
 
 ## Set it up
 
@@ -99,16 +113,6 @@ three changes that matter most.
 3. **Read the content** against the team's voice and what each track needs.
 4. **Recommend changes,** each with an owner, the KPI it should move and how they'll know.
 
-## Run it this week
-
-The output is **this week's nurture list**: who's showing signs of being ready, what to
-send next by track, and anything to stop.
-
-1. Pull nurtured contacts with new activity or intent since last week.
-2. For each, say whether it meets the agreed way out, and draft the note to the owner if
-   it does.
-3. Check next sends by track and flag anything stale or off-voice.
-
 ## What should we send this lead
 
 When someone asks about one person: read what's known (why they're in nurture, what
@@ -116,6 +120,9 @@ they've engaged with), suggest the next piece and why, and draft the message in 
 team's voice. Never send it without a yes.
 
 ## Keep it in Kowalah
+
+Offer this after a win, in their words ("keep this as how we run events"), never as a
+mapping exercise.
 
 - **They already have their own process:** it's already kept. Changes they agree go back
   into it: owners and how each step is done today with `kowalah_save_process_step`, KPI
@@ -164,3 +171,5 @@ add a dated line to `marketing-team-context.md`.
 - **No steps, KPIs or benchmarks from memory presented as Kowalah's or as sourced.**
 - **Say before anything costs credits** in their other tools.
 - **Name the work, not the tool:** ways in, tracks, ways out.
+- **Talk about the work, not the process.** Don't say process, step or map to them
+  unless they do.

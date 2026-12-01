@@ -1,6 +1,6 @@
 ---
 name: referrals
-description: How do we get more referrals from happy customers? Set up, improve or run a referral programme across marketing, customer success and sales, from spotting who to ask and who they could introduce, to the ask itself, the thank-you and the report. Not for case studies, references or reviews (`customer-advocacy`). Use for "we never ask for referrals", "who should we ask for an introduction", "set up a referral programme", "what should we give customers who refer us", "draft a referral ask for this customer", "how many referrals did we get this quarter", or "nobody owns referrals".
+description: How do we get more referrals from happy customers? Run, improve or set up a referral programme across marketing, customer success and sales, from spotting who to ask and who they could introduce, to the ask itself, the thank-you and the report. Not for case studies, references or reviews (`customer-advocacy`). Use for "we never ask for referrals", "who should we ask for an introduction", "set up a referral programme", "what should we give customers who refer us", "draft a referral ask for this customer", "how many referrals did we get this quarter", or "nobody owns referrals".
 ---
 
 # Referrals
@@ -70,10 +70,27 @@ the steps). Carry on with the principles at the end of this skill.
 
 ## Pick the mode
 
+Start with **Run it this week**: the work in front of them. Setting up or improving how
+the team does it every time is an offer for after a win, unless they ask for it first.
+
+- **Run it this week:** decide who to ask this week, and draft the asks.
+
 - **Set it up:** referrals happen by luck and nobody owns them.
 - **Improve what we have:** there's a programme, but few asks are made or few turn into
   meetings.
-- **Run it this week:** decide who to ask this week, and draft the asks.
+
+## Run it this week
+
+The output is **this week's ask list**: who to ask, who for, who asks, and a draft.
+
+1. Pull customers who've hit a recent milestone, renewed, or said they'd recommend you,
+   and who haven't been asked recently.
+2. For each, find who they might introduce: their former companies, peers in your ICP,
+   people they're connected to. Every suggestion needs a source; never guess at a
+   relationship.
+3. Name who should ask, from the account owners in the CRM or the team context.
+4. Draft the ask and the forwardable introduction in the team's voice. Show them; never
+   send.
 
 ## Set it up
 
@@ -109,19 +126,6 @@ that matter most.
 5. **Recommend changes,** each with the step, the owner, the KPI it should move and how
    they'll know.
 
-## Run it this week
-
-The output is **this week's ask list**: who to ask, who for, who asks, and a draft.
-
-1. Pull customers who've hit a recent milestone, renewed, or said they'd recommend you,
-   and who haven't been asked recently.
-2. For each, find who they might introduce: their former companies, peers in your ICP,
-   people they're connected to. Every suggestion needs a source; never guess at a
-   relationship.
-3. Name who should ask, from the account owners in the CRM or the team context.
-4. Draft the ask and the forwardable introduction in the team's voice. Show them; never
-   send.
-
 ## Draft a referral ask
 
 When someone names one customer: check the relationship is in good shape (open issues,
@@ -130,6 +134,9 @@ things: the short ask from the person closest to the customer, and the introduct
 customer can forward. Never contact a customer without an explicit yes.
 
 ## Keep it in Kowalah
+
+Offer this after a win, in their words ("keep this as how we run events"), never as a
+mapping exercise.
 
 - **They already have their own process:** it's already kept. Changes they agree go back
   into it: owners and how each step is done today with `kowalah_save_process_step`, KPI
@@ -181,3 +188,5 @@ and any value delivered through `outcomes`. Without Kowalah, add a dated line to
 - **No steps, KPIs or benchmarks from memory presented as Kowalah's or as sourced.**
 - **Say before anything costs credits** in their other tools, such as enrichment lookups.
 - **Name the work, not the tool:** who to ask, when, and what came of it.
+- **Talk about the work, not the process.** Don't say process, step or map to them
+  unless they do.

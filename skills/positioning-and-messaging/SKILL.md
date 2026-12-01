@@ -1,6 +1,6 @@
 ---
 name: positioning-and-messaging
-description: Is everyone saying the same thing about us? Set up, improve or run your positioning and messaging, from the one line that says what you do and for whom to the pillars, proof points, voice and claims you never make, kept in one place the whole team and every skill reads. Not for why deals are lost (`win-loss-and-competitors`) or a customer interview programme (`customer-interviews`). Use for "write our positioning", "build a messaging house", "our website, sales deck and ads all say different things", "what's our tone of voice", "check this copy is on message", "what claims can we make", "a new competitor launched, do we need to change our messaging", or "update our positioning".
+description: Is everyone saying the same thing about us? Run, improve or set up your positioning and messaging, from the one line that says what you do and for whom to the pillars, proof points, voice and claims you never make, kept in one place the whole team and every skill reads. Not for why deals are lost (`win-loss-and-competitors`) or a customer interview programme (`customer-interviews`). Use for "write our positioning", "build a messaging house", "our website, sales deck and ads all say different things", "what's our tone of voice", "check this copy is on message", "what claims can we make", "a new competitor launched, do we need to change our messaging", or "update our positioning".
 ---
 
 # Positioning and messaging
@@ -74,10 +74,23 @@ and carry on with the principles at the end of this skill.
 
 ## Pick the mode
 
+Start with **Run it this week**: the work in front of them. Setting up or improving how
+the team does it every time is an offer for after a win, unless they ask for it first.
+
+- **Run it this week:** check a draft, a deck or a page against the messaging.
+
 - **Set it up:** there's no agreed positioning, or it lives in one person's head.
 - **Improve what we have:** it exists, but the copy doesn't match it, or the market has
   moved.
-- **Run it this week:** check a draft, a deck or a page against the messaging.
+
+## Run it this week
+
+The output is a **check** on what they bring: a draft, a deck, a page.
+
+1. Read the draft against the stored positioning, voice and claims we don't make.
+2. Mark each issue with the line, the rule it breaks and a suggested rewrite.
+3. Flag any claim without a source, and any customer named without their approval.
+4. Lead with a one-line verdict: on message, nearly, or off.
 
 ## Set it up
 
@@ -113,16 +126,10 @@ it drifts, and the two or three fixes that matter most.
    messaging, not the copy.
 4. **Recommend changes,** each with the page or asset, the owner, and the wording to use.
 
-## Run it this week
-
-The output is a **check** on what they bring: a draft, a deck, a page.
-
-1. Read the draft against the stored positioning, voice and claims we don't make.
-2. Mark each issue with the line, the rule it breaks and a suggested rewrite.
-3. Flag any claim without a source, and any customer named without their approval.
-4. Lead with a one-line verdict: on message, nearly, or off.
-
 ## Keep it in Kowalah
+
+Offer this after a win, in their words ("keep this as how we run events"), never as a
+mapping exercise.
 
 - **They already have their own process:** it's already kept. Changes they agree go back
   into it: owners and how each step is done today with `kowalah_save_process_step`, KPI
@@ -178,3 +185,5 @@ Organisation section of `marketing-team-context.md`.
 - **Only admins and core team change the organisation layer.** Members draft and send.
 - **Never store Kowalah's own labels for a person** in the context.
 - **Name the work, not the tool:** positioning, proof, voice.
+- **Talk about the work, not the process.** Don't say process, step or map to them
+  unless they do.
