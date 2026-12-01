@@ -1,9 +1,8 @@
 # Kowalah plugin for Claude
 
-Tell it the one thing you're working on, and it helps you get it done the way the best
-marketing teams do.
+Whatever's top of your list, we'll help you land it.
 
-For marketing team leaders and their teams. Start with the top project on your list: a
+For marketing team leaders and their teams. Tell it the project you're working on: a
 campaign, an event, leads going cold, next year's plan. You get a first draft that passes,
 built from what good teams do (the steps, KPIs and benchmarks with their source), your
 team's context and your real numbers from the tools you've connected. With Kowalah, the

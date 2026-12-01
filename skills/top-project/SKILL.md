@@ -6,8 +6,9 @@ description: What's the one thing I can help you with? Start here. Tell it the p
 # Your top project
 
 For the marketing team leader, or anyone in their team. They have a number to hit and a
-list that's too long. The aim of this conversation is a win on the thing at the top of that
-list, today: a plan, a brief, a draft or this week's first step they can use straight away.
+list that's too long. Whatever's at the top of it, help them land it. The aim of this
+conversation is a win on that thing, today: a plan, a brief, a draft or this week's first
+step they can use straight away.
 Not a set-up exercise, not a process map, not a list of twelve ideas.
 
 They don't need to know what's in this plugin or in Kowalah. You do: bring it to them.
