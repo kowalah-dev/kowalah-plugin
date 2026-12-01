@@ -66,16 +66,17 @@ KPIs and results in one place, and carry on with the principles at the end.
 
 ## Pick the mode
 
-Start with **Run it this week**: the work in front of them. Setting up or improving how
-the team does it every time is an offer for after a win, unless they ask for it first.
+Start with **Help with this one**: the work in front of them, whenever it's due. Setting
+up or improving how the team does it every time is an offer for after a win, unless they
+ask for it first.
 
-- **Run it this week:** plan, run or follow up the event in front of them.
+- **Help with this one:** plan, run or follow up the event in front of them.
 - **Set it up:** agree how the team runs every event.
 - **Improve what we have:** events happen but nobody can say what they produce.
 
 **Follow up these attendees** also runs on its own when someone just asks.
 
-## Run it this week
+## Help with this one
 
 The output is a **run sheet**: the timeline before, on the day and after, with owners.
 

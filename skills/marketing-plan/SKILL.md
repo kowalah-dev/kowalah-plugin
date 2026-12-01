@@ -68,16 +68,17 @@ the steps). Carry on with the principles at the end of this skill.
 
 ## Pick the mode
 
-Start with **Run it this week**: the work in front of them. Setting up or improving how
-the team does it every time is an offer for after a win, unless they ask for it first.
+Start with **Help with this one**: the work in front of them, whenever it's due. Setting
+up or improving how the team does it every time is an offer for after a win, unless they
+ask for it first.
 
-- **Run it this week:** check the plan against actuals and decide what to change.
+- **Help with this one:** check the plan against actuals and decide what to change.
 
 - **Set it up:** build the plan for next quarter or next year.
 - **Improve what we have:** a plan exists, but finance doesn't trust it or it's off
   track.
 
-## Run it this week
+## Help with this one
 
 The output is a **plan check**: on track or not, against each assumption, and any move to
 make now. If it turns into a full review of pipeline, hand over to `pipeline-review`.

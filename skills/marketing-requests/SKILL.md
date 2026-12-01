@@ -66,15 +66,16 @@ the steps). Carry on with the principles at the end of this skill.
 
 ## Pick the mode
 
-Start with **Run it this week**: the work in front of them. Setting up or improving how
-the team does it every time is an offer for after a win, unless they ask for it first.
+Start with **Help with this one**: the work in front of them, whenever it's due. Setting
+up or improving how the team does it every time is an offer for after a win, unless they
+ask for it first.
 
-- **Run it this week:** triage what's open now.
+- **Help with this one:** triage what's open now.
 
 - **Set it up:** requests arrive anywhere and nobody decides.
 - **Improve what we have:** there's a form or a queue, but it's ignored or bypassed.
 
-## Run it this week
+## Help with this one
 
 The output is **this week's triage**: every open request with a decision, an owner and a
 reply ready to send.

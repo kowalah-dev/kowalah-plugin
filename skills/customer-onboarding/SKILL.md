@@ -70,17 +70,18 @@ has the steps). Then carry on with the principles at the end.
 
 ## Pick the mode
 
-Start with **Run it this week**: the work in front of them. Setting up or improving how
-the team does it every time is an offer for after a win, unless they ask for it first.
+Start with **Help with this one**: the work in front of them, whenever it's due. Setting
+up or improving how the team does it every time is an offer for after a win, unless they
+ask for it first.
 
-- **Run it this week:** work the customers who started recently.
+- **Help with this one:** work the customers who started recently.
 - **Set it up:** onboarding depends on who the customer happens to get.
 - **Improve what we have:** customers still take too long, or go quiet after the welcome.
 
 Two tasks also run on their own: **plan this customer's first weeks** and **write the
 welcome**.
 
-## Run it this week
+## Help with this one
 
 The output is **this week's list**: customers who started recently, where each one is,
 who's stuck and the next touch for each.

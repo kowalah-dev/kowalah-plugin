@@ -26,7 +26,7 @@ Hand-raisers: <owner, response time>. Not ready: <nurture>. Qualified means: <de
 <when>, by <who>, against the brief.
 ```
 
-## Campaign plan (run it this week)
+## Campaign plan (help with this one)
 
 ```markdown
 # <Campaign name>

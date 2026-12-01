@@ -68,15 +68,16 @@ end of this skill.
 
 ## Pick the mode
 
-Start with **Run it this week**: the work in front of them. Setting up or improving how
-the team does it every time is an offer for after a win, unless they ask for it first.
+Start with **Help with this one**: the work in front of them, whenever it's due. Setting
+up or improving how the team does it every time is an offer for after a win, unless they
+ask for it first.
 
-- **Run it this week:** work this week's handoffs and rejections.
+- **Help with this one:** work this week's handoffs and rejections.
 
 - **Set it up:** there's no written definition or agreement with sales.
 - **Improve what we have:** there is one, but sales rejects or ignores the leads.
 
-## Run it this week
+## Help with this one
 
 The output is **this week's handoff list**: leads handed over and not yet worked, leads
 rejected and why, and anything to raise with sales.

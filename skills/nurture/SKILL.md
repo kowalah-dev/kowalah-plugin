@@ -68,15 +68,16 @@ the sequence"). If they run `inbound-response`, those exits are the main way in.
 
 ## Pick the mode
 
-Start with **Run it this week**: the work in front of them. Setting up or improving how
-the team does it every time is an offer for after a win, unless they ask for it first.
+Start with **Help with this one**: the work in front of them, whenever it's due. Setting
+up or improving how the team does it every time is an offer for after a win, unless they
+ask for it first.
 
-- **Run it this week:** decide what to send, and who's ready to go back to sales.
+- **Help with this one:** decide what to send, and who's ready to go back to sales.
 
 - **Set it up:** there's no nurture, or it's one newsletter to everyone.
 - **Improve what we have:** it exists, but nobody comes back, or unsubscribes are high.
 
-## Run it this week
+## Help with this one
 
 The output is **this week's nurture list**: who's showing signs of being ready, what to
 send next by track, and anything to stop.

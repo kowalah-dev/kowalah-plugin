@@ -74,15 +74,16 @@ Carry on with the principles at the end of this skill.
 
 ## Pick the mode
 
-Start with **Run it this week**: the work in front of them. Setting up or improving how
-the team does it every time is an offer for after a win, unless they ask for it first.
+Start with **Help with this one**: the work in front of them, whenever it's due. Setting
+up or improving how the team does it every time is an offer for after a win, unless they
+ask for it first.
 
-- **Run it this week:** pick this week's interviews, prepare them, and write them up.
+- **Help with this one:** pick this week's interviews, prepare them, and write them up.
 
 - **Set it up:** interviews happen now and then, or never.
 - **Improve what we have:** interviews happen, but nothing changes because of them.
 
-## Run it this week
+## Help with this one
 
 The output is **this week's interviews**: who, why them, who asks, and each guide tailored.
 

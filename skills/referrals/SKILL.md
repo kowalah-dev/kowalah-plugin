@@ -70,16 +70,17 @@ the steps). Carry on with the principles at the end of this skill.
 
 ## Pick the mode
 
-Start with **Run it this week**: the work in front of them. Setting up or improving how
-the team does it every time is an offer for after a win, unless they ask for it first.
+Start with **Help with this one**: the work in front of them, whenever it's due. Setting
+up or improving how the team does it every time is an offer for after a win, unless they
+ask for it first.
 
-- **Run it this week:** decide who to ask this week, and draft the asks.
+- **Help with this one:** decide who to ask this week, and draft the asks.
 
 - **Set it up:** referrals happen by luck and nobody owns them.
 - **Improve what we have:** there's a programme, but few asks are made or few turn into
   meetings.
 
-## Run it this week
+## Help with this one
 
 The output is **this week's ask list**: who to ask, who for, who asks, and a draft.
 

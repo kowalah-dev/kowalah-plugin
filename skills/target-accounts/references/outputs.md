@@ -26,7 +26,7 @@ Agreed by <marketing owner> and <sales owner>, <date>. Review on <date>.
 <day>, <who attends>, looking at this week's account sheet.
 ```
 
-## This week's account sheet (run it this week)
+## This week's account sheet (help with this one)
 
 | Account | What moved (with source) | Next action | Owner | Draft |
 |---|---|---|---|---|

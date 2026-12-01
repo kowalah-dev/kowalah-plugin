@@ -73,10 +73,11 @@ has the steps). Then carry on with the principles at the end.
 
 ## Pick the mode
 
-Start with **Run it this week**: the work in front of them. Setting up or improving how
-the team does it every time is an offer for after a win, unless they ask for it first.
+Start with **Help with this one**: the work in front of them, whenever it's due. Setting
+up or improving how the team does it every time is an offer for after a win, unless they
+ask for it first.
 
-- **Run it this week:** work the deals that closed recently.
+- **Help with this one:** work the deals that closed recently.
 - **Set it up:** nobody talks to buyers after the decision, or loss reasons are a dropdown.
 - **Improve what we have:** reviews happen but nothing changes, or sales ignores the
   battlecards.
@@ -84,7 +85,7 @@ the team does it every time is an offer for after a win, unless they ask for it 
 Three tasks also run on their own: **why did we lose this deal**, **write the battlecard**
 and **update the competitor picture**.
 
-## Run it this week
+## Help with this one
 
 The output is **this week's list**: recently closed deals worth a conversation, what the
 CRM and calls already say about each, and drafts of the interview requests.

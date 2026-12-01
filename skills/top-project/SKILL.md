@@ -44,8 +44,8 @@ positioning and your CRM").
 1. **Their team's own way of doing it,** if they have one: the `playbooks` in the team
    context, or a process in their team's unit (`kowalah_get_operating_model_unit`, then
    `kowalah_get_process`). Their way comes first.
-2. **A skill in this plugin for the job.** If one fits, follow it from its "Run it this
-   week" part. Don't send them off to it, and don't ask them to pick.
+2. **A skill in this plugin for the job.** If one fits, follow it from its "Help with this
+   one" part. Don't send them off to it, and don't ask them to pick.
 3. **Kowalah's reference for the work:** `kowalah_find_reference_map` with plain words
    ("event", "lead follow-up"). Use its steps, KPIs, benchmarks with their source and the
    common ways it goes wrong.

@@ -71,16 +71,17 @@ Carry on with the principles at the end of this skill.
 
 ## Pick the mode
 
-Start with **Run it this week**: the work in front of them. Setting up or improving how
-the team does it every time is an offer for after a win, unless they ask for it first.
+Start with **Help with this one**: the work in front of them, whenever it's due. Setting
+up or improving how the team does it every time is an offer for after a win, unless they
+ask for it first.
 
-- **Run it this week:** work the pieces in flight.
+- **Help with this one:** work the pieces in flight.
 
 - **Set it up:** there's no agreed process, or everything routes through the leader.
 - **Improve what we have:** it exists, but pieces slip, quality varies or nothing gets
   reused.
 
-## Run it this week
+## Help with this one
 
 The output is **this week's content list**: every piece in flight, its stage, who it's
 waiting on, and what's late.

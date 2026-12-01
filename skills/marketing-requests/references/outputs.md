@@ -45,7 +45,7 @@ requests wait or something else stops.
 repeats should become templates or agents.
 ```
 
-## This week's triage (run it this week)
+## This week's triage (help with this one)
 
 | Request | From | Deadline | Has what it needs? | Decision | Reason | Owner | Reply drafted |
 |---|---|---|---|---|---|---|---|

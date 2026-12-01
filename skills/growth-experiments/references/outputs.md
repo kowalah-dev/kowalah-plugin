@@ -44,7 +44,7 @@ Kept in <place>. Every test, its result and the decision.
 - Result: / Decision: / What we learned:
 ```
 
-## This week's growth sheet (run it this week)
+## This week's growth sheet (help with this one)
 
 | Idea or test | Status | ICE | Measure so far | Proposed decision | Owner |
 |---|---|---|---|---|---|

@@ -45,7 +45,7 @@ Lead with one verdict line, then:
 Then the request backlog (oldest first), the two or three changes that matter most, and
 anything that needs a specialist.
 
-## This week's website list (run it this week)
+## This week's website list (help with this one)
 
 | Request or page | From | Decision | Owner | Due | Draft ready |
 |---|---|---|---|---|---|

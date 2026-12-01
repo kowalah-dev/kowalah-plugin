@@ -55,7 +55,7 @@ Approved by <name, role> on <date>.
 Lead with a one-line verdict, then the proof map against pillars and segments, the
 over-asked customers, where stories waited, and the two or three changes.
 
-## This week's advocacy list (run it this week)
+## This week's advocacy list (help with this one)
 
 | Customer | Moment | Kind of ask | Relationship owner | Status | Next action |
 |---|---|---|---|---|---|

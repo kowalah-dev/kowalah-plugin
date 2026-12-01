@@ -168,9 +168,10 @@ picks it up. The slash commands are there when you want to be explicit.
 
 ## How the skills work
 
-**Start from the work, not the process.** Every skill opens with the job in front of you
-("run it this week"): the campaign plan, the reply to the lead, the event follow-up. Setting
-up how the team does it every time, or improving it, comes after, when you want it.
+**Start from the work, not the process.** Every skill opens with the job in front of you,
+whenever it's due ("help with this one"): the campaign plan, the reply to the lead, the
+January event. Setting up how the team does it every time, or improving it, comes after,
+when you want it.
 
 **What good looks like comes with it.** Behind each skill is Kowalah's reference for that
 work: the steps good teams follow, a KPI for each, benchmarks with their source and the

@@ -77,16 +77,17 @@ for themselves, and offer to connect it (`marketing-team-context` has the steps)
 
 ## Pick the mode
 
-Start with **Run it this week**: the work in front of them. Setting up or improving how
-the team does it every time is an offer for after a win, unless they ask for it first.
+Start with **Help with this one**: the work in front of them, whenever it's due. Setting
+up or improving how the team does it every time is an offer for after a win, unless they
+ask for it first.
 
-- **Run it this week:** the new hire's week, day by day.
+- **Help with this one:** the new hire's week, day by day.
 
 - **Set it up:** a plan for one new starter, or a standard plan for the team.
 - **Improve what we have:** there's a plan, but new starters still take too long to get
   going.
 
-## Run it this week
+## Help with this one
 
 The output is **the new hire's week**: what to read, who to meet and what to do each day,
 built from the plan. When the new hire runs it themselves, offer to set up their own

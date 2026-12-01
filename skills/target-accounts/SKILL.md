@@ -68,16 +68,17 @@ process, KPIs and results in one place, and carry on with the principles at the 
 
 ## Pick the mode
 
-Start with **Run it this week**: the work in front of them. Setting up or improving how
-the team does it every time is an offer for after a win, unless they ask for it first.
+Start with **Help with this one**: the work in front of them, whenever it's due. Setting
+up or improving how the team does it every time is an offer for after a win, unless they
+ask for it first.
 
-- **Run it this week:** what's moving in the target accounts, and what to do about it.
+- **Help with this one:** what's moving in the target accounts, and what to do about it.
 - **Set it up:** choose the accounts and agree how marketing and sales work them.
 - **Improve what we have:** there's a list, but nothing much happens to it.
 
 **Build the account plan** for one account also runs on its own.
 
-## Run it this week
+## Help with this one
 
 The output is **this week's account sheet**: what moved in each target account and the
 next action, owner and draft for each.

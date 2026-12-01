@@ -69,10 +69,11 @@ below using the principles at the end of this skill, and say that's what you're 
 
 ## Pick the mode
 
-Start with **Run it this week**: the work in front of them. Setting up or improving how
-the team does it every time is an offer for after a win, unless they ask for it first.
+Start with **Help with this one**: the work in front of them, whenever it's due. Setting
+up or improving how the team does it every time is an offer for after a win, unless they
+ask for it first.
 
-- **Run it this week:** work the actual leads and signals in front of them.
+- **Help with this one:** work the actual leads and signals in front of them.
 - **Set it up:** there's no agreed process, or it lives in one person's head.
 - **Improve what we have:** it exists, but leads go cold, sales complain or the numbers
   are off.
@@ -80,7 +81,7 @@ the team does it every time is an offer for after a win, unless they ask for it 
 Two tasks also run on their own when someone just asks: **respond to a lead** and
 **follow up a signal**.
 
-## Run it this week
+## Help with this one
 
 The output is **this week's list**: every open lead and signal, what to do with each, and
 drafts ready to approve.

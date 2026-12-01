@@ -69,16 +69,17 @@ with the principles at the end of this skill.
 
 ## Pick the mode
 
-Start with **Run it this week**: the work in front of them. Setting up or improving how
-the team does it every time is an offer for after a win, unless they ask for it first.
+Start with **Help with this one**: the work in front of them, whenever it's due. Setting
+up or improving how the team does it every time is an offer for after a win, unless they
+ask for it first.
 
-- **Run it this week:** score the new ideas, check the live tests, decide what stops.
+- **Help with this one:** score the new ideas, check the live tests, decide what stops.
 
 - **Set it up:** ideas come and go with no way of choosing or testing them.
 - **Improve what we have:** there's a list or a team, but tests drag on, nothing gets
   decided, or results aren't written down.
 
-## Run it this week
+## Help with this one
 
 The output is **this week's growth sheet**: new ideas scored, live tests and their status,
 and the decisions to make.

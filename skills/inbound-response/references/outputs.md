@@ -70,7 +70,7 @@ Lead with the verdict in one line, then:
 Then the two or three changes, each with the step, the owner, the KPI it should move,
 and how you'll know. Then what couldn't be measured, and what would measure it.
 
-## This week's list (run it this week)
+## This week's list (help with this one)
 
 | Who | Why now | Do | Owner | Due | Draft |
 |---|---|---|---|---|---|

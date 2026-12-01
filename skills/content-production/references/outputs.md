@@ -56,7 +56,7 @@ Lead with a one-line verdict, then:
 Then the two or three changes, each with the stage, the owner, the KPI it should move and
 how they'll know.
 
-## This week's content list (run it this week)
+## This week's content list (help with this one)
 
 | Piece | Stage | Next action | Owner | Due | Late? |
 |---|---|---|---|---|---|

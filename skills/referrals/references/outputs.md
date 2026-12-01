@@ -68,7 +68,7 @@ Lead with the verdict in one line, then:
 Then the two or three changes, each with the step, the owner, the KPI it should move,
 and how you'll know.
 
-## This week's ask list (run it this week)
+## This week's ask list (help with this one)
 
 | Customer | Why now | Who they might introduce (and source) | Who asks | Draft |
 |---|---|---|---|---|

@@ -74,16 +74,17 @@ and carry on with the principles at the end of this skill.
 
 ## Pick the mode
 
-Start with **Run it this week**: the work in front of them. Setting up or improving how
-the team does it every time is an offer for after a win, unless they ask for it first.
+Start with **Help with this one**: the work in front of them, whenever it's due. Setting
+up or improving how the team does it every time is an offer for after a win, unless they
+ask for it first.
 
-- **Run it this week:** check a draft, a deck or a page against the messaging.
+- **Help with this one:** check a draft, a deck or a page against the messaging.
 
 - **Set it up:** there's no agreed positioning, or it lives in one person's head.
 - **Improve what we have:** it exists, but the copy doesn't match it, or the market has
   moved.
 
-## Run it this week
+## Help with this one
 
 The output is a **check** on what they bring: a draft, a deck, a page.
 

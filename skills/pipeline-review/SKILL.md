@@ -67,16 +67,17 @@ steps). Carry on with the principles at the end of this skill.
 
 ## Pick the mode
 
-Start with **Run it this week**: the work in front of them. Setting up or improving how
-the team does it every time is an offer for after a win, unless they ask for it first.
+Start with **Help with this one**: the work in front of them, whenever it's due. Setting
+up or improving how the team does it every time is an offer for after a win, unless they
+ask for it first.
 
-- **Run it this week:** prepare this week's or this month's review.
+- **Help with this one:** prepare this week's or this month's review.
 
 - **Set it up:** there's no regular review, or it's a report nobody acts on.
 - **Improve what we have:** it exists but doesn't lead to decisions, or nobody trusts the
   numbers.
 
-## Run it this week
+## Help with this one
 
 The output is **this week's pipeline review**: one page, verdict first.
 

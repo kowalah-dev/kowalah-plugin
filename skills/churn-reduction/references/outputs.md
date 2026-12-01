@@ -26,7 +26,7 @@ Agreed by <marketing owner> and <customer success owner>, <date>.
 Recorded by <owner> in <field>, using these reasons: <list>.
 ```
 
-## At-risk list (run it this week)
+## At-risk list (help with this one)
 
 | Customer | Renewal | Signals (with source) | How sure | Play | Owner | Draft |
 |---|---|---|---|---|---|---|

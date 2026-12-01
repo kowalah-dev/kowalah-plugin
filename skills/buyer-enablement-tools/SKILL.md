@@ -70,15 +70,16 @@ Carry on with the principles at the end of this skill.
 
 ## Pick the mode
 
-Start with **Run it this week**: the work in front of them. Setting up or improving how
-the team does it every time is an offer for after a win, unless they ask for it first.
+Start with **Help with this one**: the work in front of them, whenever it's due. Setting
+up or improving how the team does it every time is an offer for after a win, unless they
+ask for it first.
 
-- **Run it this week:** build or update one tool, step by step.
+- **Help with this one:** build or update one tool, step by step.
 
 - **Set it up:** there are no tools, or there's a calculator nobody trusts.
 - **Improve what we have:** tools exist, but buyers don't use them or deals still stall.
 
-## Run it this week
+## Help with this one
 
 The output is **one step of one tool done**: a draft spec, a mocked-up spreadsheet, a
 seller review, or a launch plan. Pick the step the process says is next, do it with them,

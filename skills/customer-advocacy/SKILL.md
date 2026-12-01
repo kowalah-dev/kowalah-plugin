@@ -73,16 +73,17 @@ skill.
 
 ## Pick the mode
 
-Start with **Run it this week**: the work in front of them. Setting up or improving how
-the team does it every time is an offer for after a win, unless they ask for it first.
+Start with **Help with this one**: the work in front of them, whenever it's due. Setting
+up or improving how the team does it every time is an offer for after a win, unless they
+ask for it first.
 
-- **Run it this week:** work this week's asks, approvals and reference requests.
+- **Help with this one:** work this week's asks, approvals and reference requests.
 
 - **Set it up:** there's no programme, and proof is gathered when someone panics.
 - **Improve what we have:** it exists, but the same customers are asked every time, or
   stories take months to approve.
 
-## Run it this week
+## Help with this one
 
 The output is **this week's advocacy list**: customers ready to ask, approvals waiting,
 and reference requests to fill.

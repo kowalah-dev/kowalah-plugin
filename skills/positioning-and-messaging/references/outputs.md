@@ -45,7 +45,7 @@ Lead with a one-line verdict, then:
 Then the two or three fixes that matter most, and whether the messaging itself needs to
 change because the market has moved.
 
-## The check (run it this week)
+## The check (help with this one)
 
 ```markdown
 Verdict: <on message / nearly / off>

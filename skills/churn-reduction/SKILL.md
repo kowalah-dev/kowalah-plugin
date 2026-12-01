@@ -72,17 +72,18 @@ has the steps). Then carry on with the principles at the end.
 
 ## Pick the mode
 
-Start with **Run it this week**: the work in front of them. Setting up or improving how
-the team does it every time is an offer for after a win, unless they ask for it first.
+Start with **Help with this one**: the work in front of them, whenever it's due. Setting
+up or improving how the team does it every time is an offer for after a win, unless they
+ask for it first.
 
-- **Run it this week:** work the customers who look at risk now.
+- **Help with this one:** work the customers who look at risk now.
 - **Set it up:** risk is spotted by gut feel, or only at renewal.
 - **Improve what we have:** there's a health score, but customers still leave by surprise.
 
 Three tasks also run on their own: **what do we send this at-risk customer**, **why did
 this customer leave** and **spec an agent to watch for risk**.
 
-## Run it this week
+## Help with this one
 
 The output is an **at-risk list with plays**: who looks at risk, why, the play for each,
 the owner and the draft.

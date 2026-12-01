@@ -22,7 +22,7 @@ Agreed by <owner> with <product owner> and <sales owner>, <date>.
 <adoption, pipeline, what sales and customers say>
 ```
 
-## Launch plan (run it this week)
+## Launch plan (help with this one)
 
 ```markdown
 # <Launch>, <date>, size: <size>

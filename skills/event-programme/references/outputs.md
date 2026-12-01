@@ -28,7 +28,7 @@ Audience: <segment, accounts>. Worth repeating if: <what it must produce>.
 <when>, by <who>, against the event's goal.
 ```
 
-## Run sheet (run it this week)
+## Run sheet (help with this one)
 
 ```markdown
 # <Event>, <date>

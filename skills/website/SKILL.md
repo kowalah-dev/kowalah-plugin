@@ -72,16 +72,17 @@ skill.
 
 ## Pick the mode
 
-Start with **Run it this week**: the work in front of them. Setting up or improving how
-the team does it every time is an offer for after a win, unless they ask for it first.
+Start with **Help with this one**: the work in front of them, whenever it's due. Setting
+up or improving how the team does it every time is an offer for after a win, unless they
+ask for it first.
 
-- **Run it this week:** triage this week's requests and do the monthly review.
+- **Help with this one:** triage this week's requests and do the monthly review.
 
 - **Set it up:** nobody clearly owns the site, or changes arrive by email and chat.
 - **Improve what we have:** there's a process, but the backlog grows, pages go stale, or
   the site says things the team no longer says.
 
-## Run it this week
+## Help with this one
 
 The output is **this week's website list**: requests triaged, pages flagged, and changes
 ready for sign-off.

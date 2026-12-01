@@ -25,7 +25,7 @@ Owner: <name>. Every <week / month>, <length>, with <attendees>.
 Decisions, each with an owner and a date, checked at the next review.
 ```
 
-## This week's review (run it this week)
+## This week's review (help with this one)
 
 ```markdown
 # Pipeline review, <date>

@@ -66,16 +66,17 @@ KPIs and results in one place, and carry on with the principles at the end.
 
 ## Pick the mode
 
-Start with **Run it this week**: the work in front of them. Setting up or improving how
-the team does it every time is an offer for after a win, unless they ask for it first.
+Start with **Help with this one**: the work in front of them, whenever it's due. Setting
+up or improving how the team does it every time is an offer for after a win, unless they
+ask for it first.
 
-- **Run it this week:** plan or run the launch in front of them.
+- **Help with this one:** plan or run the launch in front of them.
 - **Set it up:** agree how the team runs every launch, and how launches are sized.
 - **Improve what we have:** launches happen, but they land quietly.
 
 **Write the launch brief** and **write the announcement** also run on their own.
 
-## Run it this week
+## Help with this one
 
 The output is a **launch plan**: the brief, the timeline back from the date with owners,
 and the readiness checklist.

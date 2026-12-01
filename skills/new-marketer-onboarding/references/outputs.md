@@ -43,7 +43,7 @@ By <date>: <in terms of the processes and KPIs above, agreed with the manager>
 | Where starters got stuck | What they had to ask | Kept anywhere? | Fix | Owner |
 |---|---|---|---|---|
 
-## The new hire's week (run it this week)
+## The new hire's week (help with this one)
 
 | Day | Read | Meet | Do |
 |---|---|---|---|
