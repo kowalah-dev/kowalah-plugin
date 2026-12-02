@@ -1,12 +1,19 @@
 # Kowalah plugin for Claude
 
-Run an AI operating model programme from inside Claude.
+Whatever's top of your list, we'll help you land it.
+
+For marketing team leaders and their teams. Tell it the project you're working on: a
+campaign, an event, leads going cold, next year's plan. You get a first draft that passes,
+built from what good teams do (the steps, KPIs and benchmarks with their source), your
+team's context and your real numbers from the tools you've connected. With Kowalah, the
+team keeps what worked: its context, its goals and results, and how it does the work, so
+whoever comes next starts from there.
 
 Kowalah is a UK Anthropic implementation specialist: we help organisations roll out Claude
-and get measurable value from it. Our clients map their business as an
-**AI Operating Model** — an org tree of real processes, broken into steps, each with an
-owner, a quality bar, and a decision about whether a human or an AI runs it. This plugin
-puts that model into Claude, along with the judgement needed to read it honestly.
+and get measurable value from it.
+
+The skills work without an account. Connecting Kowalah is what lets the team keep and share
+what it sets up.
 
 > **Sign up with your work email address.** Signing in creates an account if you don't have
 > one — no invitation needed — and places you in an organisation, because every Kowalah
@@ -76,7 +83,7 @@ To install from the command line instead:
 ```
 
 The marketplace is named `kowalah`, not `kowalah-plugin`. In Claude Code the skills are
-namespaced: `/kowalah:kowalah-setup`, `/kowalah:programme-review` and so on.
+namespaced: `/kowalah:marketing-team-context`, `/kowalah:inbound-response` and so on.
 
 ### Cursor
 
@@ -94,78 +101,97 @@ address.
 
 ### Microsoft 365 Copilot
 
-Kowalah also has a Microsoft 365 Copilot plugin: a Copilot Chat agent, plus these same
+Kowalah is in the Microsoft 365 Copilot marketplace: a Copilot Chat agent, plus these same
 skills and the same connector for Copilot Cowork. It is built from this repository's skills
-but packaged separately. It isn't in the Microsoft marketplace yet; until it is, ask
-Kowalah for the package, and your Microsoft 365 admin uploads it under **Settings →
-Integrated apps → Upload custom apps**.
+but packaged separately.
+
+- **Copilot Cowork:** [open Kowalah in Cowork](https://m365.cloud.microsoft/cowork#/extensions/plugins/P_596775ef-11f6-ea88-839c-aadf2015efdb),
+  or find it under **Customize → Plugins**, and turn it on.
+- **Copilot Chat:** add the Kowalah agent from the agent store.
+- **If your organisation restricts apps,** your Microsoft 365 admin makes Kowalah
+  available under **Settings → Integrated apps** in the Microsoft 365 admin centre.
 
 ### Then, whichever route
 
 Connect with your work email address, since the domain is what places you in your
-company's organisation. Run `/kowalah-setup` to check which organisation you landed in,
-what your role can see, and whether it's your company's real organisation or a new empty
-one. Full guide: [docs.kowalah.com](https://docs.kowalah.com/integrations/plugins/kowalah-plugin).
+company's organisation. Run `/marketing-team-context` to set your team up. It also checks
+which organisation you landed in, and whether it's your company's real organisation or a
+new empty one. Full guide: [docs.kowalah.com](https://docs.kowalah.com/integrations/plugins/kowalah-plugin).
 
 ## Who it's for
 
-**AI programme leads and core teams** — the people accountable for AI across an
-organisation or a division. Where is the business actually constrained, is the work in
-flight aimed there, and what should happen next.
+**The marketing team leader** who wants to hit the number with the same team, and be the
+one the CMO points to. They don't have time to redesign how the team works, so the plugin
+starts from the project in front of them and brings what good looks like to it.
 
-**Process owners** — the people who own a real business process and have to decide what AI
-changes about it. Where does the cycle time go, does this need redesigning or just
-automating, and how do we know the AI is doing it right.
-
-**Everyone else** — the people with default access who have no formal role in the model.
-An AI lead can roll the plugin out company-wide and tell people to talk through their own
-work and log what's worth doing. Members can read the whole operating model and vision, and
-can propose against any process they can see.
+**Their team**, who do the work day to day and want a first draft that passes, not a blank
+page. Everyone in the organisation can read
+the team's context and processes. What they can change depends on their role, and where
+they can't edit, they can propose a change instead.
 
 ## Skills
 
 | Skill | What it does |
 |---|---|
-| `/kowalah:programme-review` | Coverage, where constraints concentrate, and whether in-flight work is aimed at the actual gaps. Tests everything against the organisation's AI vision map. |
-| `/kowalah:process-diagnostic` | Reads one process honestly — where cycle time really goes, how many handoffs, and what has never been measured. Treats a missing measurement as a finding, not a zero. |
-| `/kowalah:process-redesign` | As-is to to-be. Mark up what gets eliminated, merged or kept, then generate the redesign beside the original so the two can be compared. |
-| `/kowalah:ai-estate` | What AI the organisation actually has, how each tool is held, what's been built in them, what's unsanctioned or risky, what renews soon, and where each is used. |
-| `/kowalah:my-ai-tools` | For anyone: see which AI tools your Claude uses, fix what's half set up, and choose what to share with your organisation's AI register. Nothing is shared until you've seen the list. |
-| `/kowalah:outcomes` | Record the value AI has actually delivered, on the work it happened in and the tool that produced it, and report it honestly: verified apart from claimed, recurring apart from one-off, every unit on its own line. |
-| `/kowalah:quality-bar` | Acceptance criteria, gates and monitors, target scores — what "good" means for a step, set by the business owner rather than the builder. |
-| `/kowalah:kowalah-setup` | Connect the MCP server and work out what your account can actually see — including whether you landed in your company's organisation or a new empty one. |
-| `/kowalah:spot-opportunities` | For anyone: talk through your own work, find the real friction, check what already exists, and route it. Grounded in your organisation's vision, not generic AI advice. |
-| `/kowalah:raise-opportunity` | Check the accelerator library first, test against the vision, score it, submit it. |
-| `/kowalah:programme-views` | Design and build something to share about the programme — a dashboard, a deck, a doc, a one-page visual or a short animated walkthrough — for whoever needs to read it. Built from your operating model plus any other sources you choose, leading with where the business is constrained. |
-| `/kowalah:scheduled-tasks` | Set up a scheduled task in your assistant that brings you something useful from Kowalah each week or month — what's new in your library, the week in your area, progress against the vision, or a draft of your programme update. You choose what runs; nothing is shared on its own. |
+| `/kowalah:top-project` | What's the one thing I can help you with? Start here. Tell it the project at the top of your list and it gets to work, bringing in your team's context, what good teams do, benchmarks, templates and the right skill below. |
+| `/kowalah:marketing-team-context` | Three questions to start (your role, your number, your top project), then the rest of your team's context only as the work needs it: what you sell, who owns what, your tools. Every other skill reads it first. Also connects Kowalah and checks which organisation you landed in. |
+| `/kowalah:inbound-response` | How fast should we follow up leads, and who does it? Set up, improve or run inbound response and signal follow-up, from the form fill or buying signal to a meeting handed to sales. Replies to a lead and follow-ups on a signal are drafted for you to approve. |
+| `/kowalah:lead-handoff` | Sales says our leads are rubbish. Agree what a good lead is, scoring both teams trust, the handoff and the feedback that comes back. |
+| `/kowalah:pipeline-review` | Where are we against plan, and what do we do about it? A review that ends in decisions, built from your real pipeline, and the quarterly board update. |
+| `/kowalah:marketing-plan` | Build next quarter's plan that finance will back: work back from the number to channels, budget and people, with the assumptions written down. Track spend against it each month. |
+| `/kowalah:campaign-planning` | Plan a campaign that moves pipeline: who it's for, what it says, channels, cost, owners and how you'll know it worked. |
+| `/kowalah:nurture` | What do we do with leads who aren't ready? Who goes in, what they get, and what brings them back to sales. |
+| `/kowalah:event-programme` | Before, on the day and after: run an event that turns into pipeline, including the follow-up. |
+| `/kowalah:target-accounts` | Run a programme for your top accounts with sales: which accounts, who in each, what you say. |
+| `/kowalah:product-launch` | Launching something next month: the plan, the owners, and making sure sales and customers actually use it. |
+| `/kowalah:win-loss-and-competitors` | Why do we lose, and to whom? Win-loss interviews, the readout and battlecards that stay current. |
+| `/kowalah:customer-onboarding` | New customers take too long to get value: marketing's part in getting them to a first result, alongside customer success. |
+| `/kowalah:churn-reduction` | Which customers are at risk, and who's ready to buy more? Spot risk early, treat renewal as year-round work, and grow the customers who stay, with customer success. |
+| `/kowalah:positioning-and-messaging` | Is everyone saying the same thing about us? Set the positioning, pillars, proof points, voice and claims you don't make once, keep them current, and check work against them. Every other skill writes from what it stores. |
+| `/kowalah:content-production` | Get more good content out without it all going through you: brief, draft, review, approval, publish, repurpose and measure, with owners and approval gates. |
+| `/kowalah:customer-advocacy` | Case studies, references and reviews: find happy customers, ask at the right moment, get their approval and don't over-ask the same ones. |
+| `/kowalah:marketing-requests` | Everyone wants something from marketing: intake, triage against the team's number, response times and a reasoned no. |
+| `/kowalah:new-marketer-onboarding` | A new hire's first weeks, built from what the team keeps in Kowalah: what you sell, the number, who owns what and how each process runs. |
+| `/kowalah:referrals` | How do we get more referrals? One owner across teams, the right contact named before anyone asks, the closest person makes the ask, and results reported in one place. |
+| `/kowalah:customer-interviews` | When did we last talk to customers about why they bought? A standing interview programme by persona, covering buying, expanding, renewing and leaving, feeding positioning, win-loss and content. |
+| `/kowalah:buyer-enablement-tools` | What can we give buyers so they can make the case internally? Diagnostics and business-case tools built with sales, customer success and product, tested with real users. |
+| `/kowalah:growth-experiments` | What should we test next to grow pipeline? A small rotating team that scores ideas, runs tests, keeps the winners and stops the rest. |
+| `/kowalah:sales-plays` | How do we get sales to actually use what marketing makes? Small plays for specific buyer and seller situations, in the flow of work, measured by what changes. |
+| `/kowalah:website` | Who owns the website, and is it doing its job? Page owners, how changes get in and published, a monthly review, and copy that matches your positioning. Not SEO or conversion craft. |
+| `/kowalah:spot-opportunities` | Talk through your team's work and find where AI would help you hit your number, starting from what you already run and what already exists. |
+| `/kowalah:outcomes` | Record what your team's AI work has delivered, on the step it happened in and against the goal it counts towards, and report it honestly: verified apart from claimed, recurring apart from one-off. |
+| `/kowalah:raise-opportunity` | Raise an idea properly: check what exists, say what it would move, score it, and put it on your organisation's backlog. |
 
-Skills activate on their own when the context fits; the slash commands are there when you
-want to be explicit.
+You don't need to know which skill to use: say what you're working on and the right one
+picks it up. The slash commands are there when you want to be explicit.
 
-## Two ideas worth knowing before you start
+## How the skills work
 
-**The model is the context layer — the skills read it before they ask you anything.** Your
-operating model already holds the owners, steps, timings, constraints and quality bars, so
-the skills are written to look there first and only ask for what's genuinely missing. Where
-something isn't recorded, they say so rather than filling the gap from conversation, and
-they check how old the vision and the quality readings are before leaning on them.
+**Start from the work, not the process.** Every skill opens with the job in front of you,
+whenever it's due ("help with this one"): the campaign plan, the reply to the lead, the
+January event. Setting up how the team does it every time, or improving it, comes after,
+when you want it.
 
-**You can see more than you can change.** Reads are scoped to your organisation, not your
-role — anyone can look at the whole operating model and the vision map. Writes are
-permission-checked, and where you can't edit something the tools route you to a proposal
-instead of refusing. So the always-open path for everyone is: see anything, propose
-anything.
+**What good looks like comes with it.** Behind each skill is Kowalah's reference for that
+work: the steps good teams follow, a KPI for each, benchmarks with their source and the
+common ways it goes wrong. If your team already has its own way, that comes first. Where
+there's no reference yet, the skill says so and works from how you do it today. With your
+other connectors (CRM, marketing automation, analytics, intent, enrichment), it reads your
+real numbers.
 
-**A null is "can't say", never "none".** Process diagnostics return nulls where the data is
-incomplete — handoff counts when a step has no owner, cycle ratios when a step has never
-been timed. The skills are written to surface those absences rather than round them to
-zero, because an unmeasured process reading as a clean one is the failure mode that costs
-the most.
+**What worked is kept.** After a win, the skill offers to keep how you did it and what it
+delivered, so next time is faster, the rest of the team does it the same way, and the next
+person to join starts from there. You never have to sit down and map a process.
 
-**Work is measured in minutes. Processes are measured in days.** A process that is 0.4%
-work and 99.6% waiting cannot be fixed by making the work faster. The diagnostic leads with
-that ratio wherever the data supports it, because it usually reframes the whole
-conversation.
+**Context first.** Every skill reads the team context before it asks anything, and asks
+only for what's missing.
+
+**Nothing goes out without a yes.** Drafts are shown, never sent. Nothing is written to
+your CRM or saved in Kowalah until you've seen it.
+
+**Benchmarks are reference points, not targets.** Each comes with its source and the date
+it was checked. Where there's no reliable benchmark, the skills say so. A missing number is
+a finding, not a zero.
 
 ## What's in here
 
@@ -179,8 +205,8 @@ conversation.
   mcp.json             The same Kowalah server, in the shape Cursor reads
 assets/                Plugin icon for Cursor and Codex
 .mcp.json              Registers mcp.kowalah.com as an authenticated HTTP connector
-skills/                Twelve skills, one directory each — including `kowalah-setup`,
-                       which covers connecting and troubleshooting
+skills/                Twenty-eight skills, one directory each. `marketing-team-context` also
+                       covers connecting and troubleshooting
 ```
 
 The MCP server itself is not in this repo — it's a remote HTTP connector at
@@ -190,17 +216,21 @@ server.
 
 ## Tools this plugin connects to
 
-Read: `kowalah_get_vision`, `kowalah_get_systems`, `kowalah_get_ai_estate`, `kowalah_get_operating_model`,
-`kowalah_get_operating_model_unit`, `kowalah_get_process`, `kowalah_get_update`,
-`kowalah_get_my_training`, `kowalah_find_accelerator`
+Read: `kowalah_get_context`, `kowalah_find_reference_map`, `kowalah_get_reference_map`,
+`kowalah_get_operating_model`, `kowalah_get_operating_model_unit`, `kowalah_get_process`,
+`kowalah_get_goals`, `kowalah_get_systems`, `kowalah_get_ai_estate`, `kowalah_get_vision`,
+`kowalah_get_update`, `kowalah_find_person`, `kowalah_find_accelerator`,
+`kowalah_list_opportunities`
 
-Write: `kowalah_save_system`, `kowalah_record_ai_assets`, `kowalah_save_process`, `kowalah_save_process_step`,
-`kowalah_save_process_step_eval`, `kowalah_save_org_unit`, `kowalah_propose_redesign`,
-`kowalah_propose_process_change`, `kowalah_create_opportunity`
+Write: `kowalah_update_context`, `kowalah_adopt_reference_map`, `kowalah_save_process`,
+`kowalah_save_process_step`, `kowalah_save_process_step_eval`, `kowalah_propose_redesign`,
+`kowalah_propose_process_change`, `kowalah_save_goal`, `kowalah_record_goal_reading`,
+`kowalah_save_outcome`, `kowalah_save_person`, `kowalah_create_opportunity`
 
-All writes are permission-checked against the caller's role and position in the org tree.
-Where a user can't edit something directly, the tools route them to a proposal instead of
-refusing.
+All writes are permission-checked against the caller's role and position in the
+organisation. Where someone can't edit something directly, the tools route them to a
+proposal instead of refusing. The skills read your CRM and other tools through their own
+connectors; they never copy that data into Kowalah.
 
 ## Data and privacy
 
@@ -212,6 +242,6 @@ internal fields are stripped before anything reaches Claude. See
 ## Support
 
 Issues with the plugin: open an issue on this repo.
-Anything about your Kowalah programme: your Kowalah team.
+Anything about your Kowalah account: your Kowalah team.
 
 MIT licensed.

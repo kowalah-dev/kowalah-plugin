@@ -1,127 +1,103 @@
 ---
 name: raise-opportunity
-description: Take an idea or an ask to the Kowalah team properly — check what already exists, test it against the AI vision, score it, and submit it. Use for "I need help with", "raise this with Kowalah", "we should look into", "I've got an idea about", or when a review turns up a gap somebody wants to act on.
+description: Raise an idea for where AI could help your team, properly. Check what already exists, say what it would move, score it, and put it on your organisation's backlog for triage. Not for testing a growth idea yourself (`growth-experiments`). Use for "I've got an idea", "we should look into", "can we get help with", "raise this with Kowalah", "log this for later", or when a process review turns up a gap someone wants to act on.
 ---
 
 # Raise an opportunity
 
-`kowalah_create_opportunity` is the single entry point for everything a client might want
-help with — a quick question, a piece of work for the Kowalah team, a new initiative, a
-project to scope. **The user does not need to decide in advance which it is.** They
-describe what they are trying to do; Kowalah triages from there. Anyone in the organisation
-can raise one, at any role.
+`kowalah_create_opportunity` is the single way in for anything a team might want help
+with: a quick question, a piece of work, a new agent, a project to scope. **They don't
+need to decide in advance which it is.** They describe what they're trying to do. Anyone in
+the organisation can raise one.
 
-This skill is the four things to do before submitting. Skipping them is how thin,
-unscoreable opportunities end up in the queue.
+**The organisation triages its own backlog.** Its admins and core team review what's
+raised, shortlist and score it, and decide where each idea goes: the team itself, a
+partner, or Kowalah. Kowalah is one place an idea can go, not the gate.
 
-## Read the model before you ask
+This skill is the four things to do before raising it. Skipping them is how thin ideas
+that nobody can score end up on the backlog.
 
-The operating model already holds the owners, the steps, the timings, the constraints, the
-quality bars and the work in flight. **Ask the user only for what it doesn't have.**
-Questioning someone about a process the model already describes wastes their time and
-tells them you didn't look.
+## Read before you ask
 
-Where the model is missing something, that absence is usually the finding — say what isn't
-recorded rather than quietly filling the gap from conversation.
+Read the team context (`kowalah_get_context`, or `marketing-team-context.md`): the team's
+number, who owns what, its tools and processes. If the idea is about a process the team
+has in Kowalah, read it with `kowalah_get_process`. Ask only for what isn't there.
 
-## 1. Check the library first
+## 1. Check what already exists
 
-**`kowalah_find_accelerator`** before anything else. The library holds proven skills,
-plugins, prompts, guides and templates: the organisation's own accelerators plus Kowalah's
-library, each result tagged with a `scope` of `organization` or `kowalah`.
+`kowalah_find_accelerator` before anything else. The shelf holds proven skills, plugins,
+prompts, guides and templates: the organisation's own and Kowalah's, each tagged
+`organization` or `kowalah`. Each result says how to get it for their assistant, how to
+use it, and links to its page in the Kowalah app. For a step of a mapped process, pass its
+`process_step_id`. A result with `access: "preview"` is one their plan shows only in
+outline: say what it does and pass on the note, rather than guess at its contents.
 
-Each result lists an edition per AI platform, with how to get it (download, read or
-watch, open a link, copy a prompt), how to use it, and a `url` to its page in the Kowalah
-app, where files are downloaded. If the ask is about a step in their operating model, pass
-its `process_step_id` to find what fits that step. A result with `access: "preview"` is
-one their plan shows only in outline: say what it does and pass on the note about the
-full library, rather than guessing at its contents. **If there is a
-match, the right outcome is the user using it today — not an opportunity raised for
-something that already exists.** Say what you found, offer it, and only continue if it
-genuinely does not fit.
+Also check `kowalah_find_reference_map`: if there's a published map for this work, the
+right move may be to set it up rather than raise an idea (for inbound, that's
+`inbound-response`).
 
-Search on the problem, not the solution. Someone asking for "an AI tool to summarise
-supplier contracts" should be searched as "contract review" and "supplier" separately —
-the useful match is rarely phrased the way the ask is.
+**If something fits, the right outcome is them using it today**, not an idea raised for
+something that exists. Offer it, and carry on only if it doesn't fit.
 
-## 2. Get the description to something real
+Search the problem, not the solution: "event follow-up" and "lead routing", not "an AI to
+handle our webinar leads".
 
-The server enforces a minimum length, but the bar that matters is higher than the one it
-checks. A one-line opportunity wastes everyone's time and is slower to triage.
+## 2. Make the description real
 
-If the first message is thin, ask:
+A one-line idea is slow to triage and easy to park. If the first message is thin, ask:
 
-- What is the goal — what changes if this works?
+- What changes for the team if this works?
 - What would good look like?
-- What context should Kowalah know that isn't obvious? Systems, constraints, who is
-  involved, what has already been tried.
+- What should the reviewer know that isn't obvious: tools, constraints, who's involved,
+  what's been tried?
 
-Write it up as a paragraph or more. Keep the user's own words for the goal; they are
-usually more precise than a tidied-up version.
+Write it as a paragraph or more, keeping their words for the goal.
 
-## 3. Test it against the vision
+## 3. Say what it would move
 
-If the organisation has a vision map — the `vision` block on
-`kowalah_get_operating_model`, or `kowalah_get_vision` — **name in the `content` which
-guiding principle this serves and which KPI it moves.**
+Name the team goal it counts towards and roughly by how much. Read `kowalah_get_goals`;
+the team's number is usually there or linked from the context. "Speeds up first reply to
+inbound from hours to minutes, towards the Q1 meetings target" is something a reviewer can
+weigh.
 
-Several clients make this their own programme success measure: *every use case names the
-KPI it moves before it starts.* This tool is where that gets enforced, so do it properly.
-
-Each principle carries its defining attributes as an assertion plus a counter-clause — *"It
-moves a business KPI." / "Not a good idea in search of one."* **Apply both halves.** The
-counter-clause is the useful one; it is what lets you tell the user their idea is a good
-idea in search of a problem without it being your opinion.
-
-**If it does not obviously serve any principle, say so to the user before submitting. That
-is a real signal, not a blocker.** Plenty of worthwhile work sits outside the current
-vision, and surfacing the mismatch is more useful than quietly forcing a fit.
-
-If `lastUpdatedAt` shows the vision map is well over a year old, note that alongside the
-mismatch. "This doesn't fit the vision, but the vision hasn't been revisited since last
-March" is a fairer thing to put in front of a triage team than either half alone.
-
-Skip this step entirely when no vision map exists.
+If the organisation has an AI vision (`kowalah_get_vision`), also name the principle it
+serves, applying both halves of it (the assertion and its counter-clause, "not a good
+idea in search of one"). If it serves none, say so before raising it: that's a signal,
+not a blocker. If the vision is more than a year old, say that too. Skip this when there's
+no vision.
 
 ## 4. Score it
 
-ICE — impact, confidence, ease, each 1–10, with a short rationale for each. Technically
-optional in the schema; **expected in practice.** Unscored opportunities are slower to
-triage and give the team nothing to weigh them against. Skip only if the user explicitly
-declines.
+ICE: impact, confidence and ease, each 1 to 10, with a short reason for each. Optional in
+the tool, expected in practice: unscored ideas are slower to triage. Skip it only if they
+decline.
 
-For `impact`, use the slot that fits — the point is a number the business recognises:
+For impact, use the slot that fits, as a number the business recognises:
 
-- **business** — *"£2M annual cost reduction in supplier spend"*
-- **productivity** — *"200 hours/week saved across support"*
-- **adoption** — *"drive ChatGPT login rate from 15% to 60%"*
+- **business:** "£400k more pipeline a quarter from inbound";
+- **productivity:** "15 hours a week back for the two SDRs";
+- **adoption:** "every inbound lead answered by the agent within five minutes".
 
-The composite is computed server-side. Partial scores are accepted, but push for all three
-numbers plus a rationale each. Do not invent the numbers — ask. "What would this be worth
-if it worked?" is a question the user can usually answer, and their answer is better than
-your estimate.
+The total is worked out by the server. Don't invent the numbers; ask. "What would this be
+worth if it worked?" is a question a team leader can usually answer.
 
 ## Before you call the tool
 
-- **Which organisation?** `organization_id` is required. If the user belongs to more than
-  one, ask — do not guess. `kowalah_get_update` with no query lists their organisations.
-- **Is this a response to a Kowalah discovery?** Check `pending_discoveries` in the
-  `kowalah_get_update` home view. If it is, pass that `discovery_id` — it links the
-  response to the brief, stamps the opportunity with the discovery and its project, and
-  marks the audience invite responded. Anchor the impact rationale to the discovery's
+- **Which organisation?** If they belong to more than one, ask. `kowalah_get_update` with
+  no query lists them.
+- **Answering a discovery?** Check `pending_discoveries` in the `kowalah_get_update` home
+  view. If it is, pass its `discovery_id`, and anchor the impact to the discovery's
   `business_value_context`.
-- **Is it about a process the user cannot edit?** Then the right tool is
-  `kowalah_propose_process_change`, not this one — it files the opportunity against the
-  process (optionally pinned to one step) so the owner can pick it up.
-- **Optional but useful:** `department`, `source_note` (*"raised at yesterday's leadership
-  meeting"*), `requested_project_id`.
-- **`requested_target_type`** — `deliverable` or `expert_request` — only if the user has a
-  strong view on the form of help. **Omit it if they are unsure.** Guessing here pre-empts
-  a decision Kowalah makes together with the client, and a wrong guess is worse than no
-  guess.
+- **About a process they can't edit?** Use `kowalah_propose_process_change` instead: it
+  files the idea against the process, optionally one step, for its owner.
+- **Useful extras:** `department` ("Marketing"), `source_note` ("from Monday's pipeline
+  review"), `requested_project_id`.
+- **`requested_target_type`** (`deliverable` or `expert_request`) only if they have a
+  strong view on the kind of help. Leave it out if they're unsure; a wrong guess pre-empts
+  the triage.
 
 ## After
 
-**Tell the user the opportunity number.** It is how they refer back to it — `kowalah_get_update`
-with that number brings up its status. The response also returns their recent opportunities,
-so they can see their queue; worth showing if they have several in flight.
+Give them the opportunity number and say who looks at it next: their organisation's admins
+and core team. `kowalah_get_update` with that number shows its status later. The response
+also lists their recent opportunities; show them if there are several in flight.

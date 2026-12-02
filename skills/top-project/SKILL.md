@@ -1,0 +1,129 @@
+---
+name: top-project
+description: What's the one thing I can help you with? Start here. Tell it the project at the top of your list, such as a campaign, an event, leads going cold, next year's plan or a board update, and it gets to work, bringing in your team's context, what good teams do, benchmarks with their source, templates your organisation has already proven and the right skill for the job. Not for a job you've already named that has its own skill, such as `campaign-planning` or `inbound-response`. Use for "what can you help with", "help me get started", "here's what I'm working on", "I've got this to do this week", "where do I start", "what should I do first", or when Kowalah has just been connected.
+---
+
+# Your top project
+
+For the marketing team leader, or anyone in their team. They have a number to hit and a
+list that's too long. Whatever's at the top of it, help them land it. The aim of this
+conversation is a win on that thing, today: a plan, a brief, a draft or this week's first
+step they can use straight away.
+Not a set-up exercise, not a process map, not a list of twelve ideas.
+
+They don't need to know what's in this plugin or in Kowalah. You do: bring it to them.
+
+## 1. Know who you're helping
+
+Read the context first: `kowalah_get_context`, or `marketing-team-context.md` without the
+connector.
+
+- **Their role, their number and what they're working on are there:** play it back in one
+  line and ask if that's still the top thing.
+- **Their own layer is empty:** ask the three questions in `marketing-team-context`
+  (role, the number they're measured on, the one thing on their list), one at a time, and
+  nothing else. Offer to keep the answers.
+- **The first time they connect,** check which organisation they landed in, as
+  `marketing-team-context` describes, before saving anything.
+
+Never ask for something the context already holds.
+
+## 2. Get the project into one sentence
+
+What it is, when it's due, and what a win looks like: the number it moves, or the person
+it has to satisfy. Ask at most two questions to get there. If it ties to their number or a
+team goal (`kowalah_get_goals`), say so: that's what makes the win count.
+
+If they give you several things, ask which one matters most this week, and start there.
+
+## 3. Bring what good looks like
+
+Gather the help quietly, in this order, and use whatever is there. Don't narrate the
+lookups; say in one line what you're working from ("how good teams run events, your
+positioning and your CRM").
+
+1. **Their team's own way of doing it,** if they have one: the `playbooks` in the team
+   context, or a process in their team's unit (`kowalah_get_operating_model_unit`, then
+   `kowalah_get_process`). Their way comes first.
+2. **A skill in this plugin for the job.** If one fits, follow it from its "Help with this
+   one" part. Don't send them off to it, and don't ask them to pick.
+3. **Kowalah's reference for the work:** `kowalah_find_reference_map` with plain words
+   ("event", "lead follow-up"). Use its steps, KPIs, benchmarks with their source and the
+   common ways it goes wrong.
+4. **What the organisation has already proven:** `kowalah_find_accelerator`, searching the
+   problem, not a solution ("event follow-up", not "an AI for webinars"). A template or
+   agent that fits is the fastest win there is.
+5. **Their connected tools** (CRM, marketing automation, analytics) for the real numbers.
+
+| If the project is about | The skill that fits |
+|---|---|
+| A campaign | `campaign-planning` |
+| An event, webinar or field programme | `event-programme` |
+| A launch | `product-launch` |
+| Leads going cold, slow follow-up, buying signals | `inbound-response` |
+| Sales and marketing arguing about leads | `lead-handoff` |
+| Leads that aren't ready yet | `nurture` |
+| Top accounts or account-based work | `target-accounts` |
+| Next quarter's or next year's plan, the budget, spend | `marketing-plan` |
+| Where we are against plan, the QBR or board update | `pipeline-review` |
+| What we say about ourselves | `positioning-and-messaging` |
+| Getting content out | `content-production` |
+| The website | `website` |
+| Case studies, references, reviews | `customer-advocacy` |
+| Referrals | `referrals` |
+| Talking to customers | `customer-interviews` |
+| Why we win and lose, competitors | `win-loss-and-competitors` |
+| Tools that help buyers make the case | `buyer-enablement-tools` |
+| Getting sales to use what marketing makes | `sales-plays` |
+| Trying new ideas to grow pipeline | `growth-experiments` |
+| New customers getting to value | `customer-onboarding` |
+| Customers at risk, renewals, expansion | `churn-reduction` |
+| Too many requests coming into marketing | `marketing-requests` |
+| A new hire | `new-marketer-onboarding` |
+
+Nothing fits? Work it out from their context and what good marketing practice says, and be
+plain that there's no Kowalah reference for it yet. Quote no benchmark you can't source.
+
+## 4. Do the work
+
+Produce the thing itself, in this conversation:
+
+- **A first draft that passes.** Write from their context: what they sell, the ICP, their
+  positioning and voice, the claims they don't make. If it's going to their CMO, write it
+  for the CMO.
+- **Ask for the decisions only they can make,** one at a time, rather than guess: the
+  audience, the budget, the date.
+- **Too big for one sitting?** Do the first step that moves it this week, and say what
+  comes next.
+- **Show everything.** Nothing is sent, published, spent or written to another system
+  without a yes for that action.
+
+## 5. After the win
+
+Offer at most two of these, each only with a yes:
+
+- **Keep how you did it,** so next time is quicker and the team does it the same way. Use
+  the matching skill's "Keep it in Kowalah" part. Say it in their words ("keep this as how
+  we run events"), not as mapping a process.
+- **Record what it delivered** with `outcomes`, with their name on it. It's their win.
+- **What's next?** When the project is done, update `working_on` and ask what's now at the
+  top of the list.
+
+If the work needs more than a conversation can give (an agent built, a connector, an
+expert), offer to ask Kowalah for help with `raise-opportunity`.
+
+## Principles
+
+- The work comes first. Never open with set-up, a questionnaire or a process map.
+- One project at a time, tied to their number.
+- Start from what exists (their way, Kowalah's reference, the shelf) before a blank page.
+- Never make them learn the plugin. Don't ask them to choose a skill, and don't talk about
+  processes, steps or maps unless they do.
+- A win they can show beats a perfect plan they can't.
+
+## Rules
+
+- **Nothing is sent, published, spent or saved without an explicit yes** for that action.
+- **No invented facts,** and no figures from memory presented as benchmarks or as
+  Kowalah's.
+- **More than one organisation?** Ask which. Never guess.

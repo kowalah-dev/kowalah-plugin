@@ -1,7 +1,7 @@
 {
   "name": "kowalah",
-  "version": "1.0.1",
-  "description": "Run your AI operating model from ChatGPT or Codex. Read your vision map and process coverage, diagnose where cycle time goes, redesign processes, set quality bars on AI-run steps, track your AI estate and its outcomes, raise opportunities, and turn it into dashboards, decks and scheduled updates. Connects to your Kowalah account.",
+  "version": "1.1.0",
+  "description": "Whatever's top of your list, we'll help you land it. For marketing leaders and their teams: tell it the project you're working on, such as a campaign, an event or leads going cold, and get a first draft that passes, built the way the best marketing teams do it, from proven processes, KPIs, benchmarks with sources, your team's context and your real numbers from the tools you've connected. With Kowalah, the team keeps what worked: its context, goals, results and how it does the work, ready for whoever comes next.",
   "author": {
     "name": "Kowalah",
     "url": "https://www.kowalah.com"
@@ -10,36 +10,36 @@
   "repository": "https://github.com/kowalah-dev/kowalah-plugin",
   "license": "MIT",
   "keywords": [
-    "ai-transformation",
-    "operating-model",
-    "process-redesign",
-    "business-process",
-    "change-management",
-    "ai-implementation"
+    "marketing",
+    "demand-generation",
+    "lead-management",
+    "marketing-operations",
+    "revenue-marketing",
+    "business-process"
   ],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Kowalah",
-    "shortDescription": "Your AI operating model",
-    "longDescription": "Kowalah helps organisations roll out AI and get measurable value from it. Organisations map their business as an AI Operating Model: a tree of real processes, broken into steps, each with an owner, a quality bar, and a decision about whether a human or an AI runs it. This plugin puts that model in your conversation.\n\nRead your AI vision map, your process coverage, and any process in full, including where its cycle time actually goes and which steps have never been measured. Redesign a process from as-is to to-be. Set acceptance criteria and quality gates on the steps you hand to AI. Keep a register of the systems your work runs on and the AI your organisation actually uses, including what is unsanctioned, unowned or about to renew. Record the value AI has delivered, with claimed and verified figures kept apart. Search Kowalah's accelerator library before building something that already exists, and raise an opportunity with the Kowalah team.\n\nWho it's for: AI programme leads, process owners, and anyone in an organisation that maps its work in Kowalah. Everyone can read the whole operating model. What you can change depends on where you sit in it, and where you can't edit, you can propose a change instead.\n\nLimitations: it needs a Kowalah account. Signing in with a work email creates one, and the email domain places you in your company's organisation; a domain Kowalah doesn't recognise starts a new, empty organisation. It can't edit projects, deliverables, Expert Requests or contracts, and it never deletes your programme records or the processes in your map.",
+    "shortDescription": "Land your top marketing project",
+    "longDescription": "Whatever's top of your list, we'll help you land it. For marketing leaders and their teams: tell it the project you're working on, such as a campaign, an event or leads going cold, and get a first draft that passes, built the way the best marketing teams do it, from proven processes, KPIs, benchmarks with sources, your team's context and your real numbers from the tools you've connected. With Kowalah, the team keeps what worked: its context, goals, results and how it does the work, ready for whoever comes next.\n\nStart with what's on your list today. Tell it the project (\"we've got a customer event in March\", \"pipeline's behind for Q1\", \"write the launch brief\") and it gets to work: it reads what it already knows about your team, asks only for what's missing, and brings the right help to the job. That means the steps good teams follow and the common ways it goes wrong, KPIs and benchmarks with their source, and templates and agents your organisation has already proven. You get something you can use straight away: a plan, a brief, a sequence, a reply, a review.\n\nThere are skills for campaigns, events, launches, inbound leads, nurture, target accounts, content, positioning, the website, referrals, customer stories, onboarding and retention, the plan and the pipeline review. You don't need to know which one: say what you're doing and the right one picks it up. If your CRM, marketing automation or analytics tools are connected, it reads the real numbers from them.\n\nWith a Kowalah account, every win is kept for the team: the context nobody has to explain twice, the team's goals and the results against them, and the way the work was done, so the next person starts from what worked. You can also ask Kowalah for help with anything bigger.\n\nWho it's for: marketing team leaders and the people in their teams.\n\nLimitations: the Kowalah features need a Kowalah account. Signing in with a work email creates one, and the email domain places you in your company's organisation; a domain Kowalah doesn't recognise starts a new, empty organisation. Without the connector the skills still work, and keep your team's context in a local file.",
     "developerName": "Kowalah",
     "category": "Productivity",
     "capabilities": [
-      "Read your AI operating model and vision map",
-      "Diagnose and redesign business processes",
-      "Track your systems register and AI estate",
-      "Record the value AI has delivered",
-      "Raise opportunities with Kowalah"
+      "Start from the top project on your list",
+      "Get a first draft built the way good teams work",
+      "KPIs and benchmarks with their source",
+      "Read real numbers from your connected tools",
+      "Keep your team's context, goals and wins in Kowalah"
     ],
     "websiteURL": "https://www.kowalah.com",
     "supportURL": "https://www.kowalah.com/contact",
     "privacyPolicyURL": "https://www.kowalah.com/privacy-policy",
     "termsOfServiceURL": "https://www.kowalah.com/terms-and-conditions",
     "defaultPrompt": [
-      "Walk me through our slowest process. Where does the time actually go?",
-      "What AI tools do we have, and which are unsanctioned or unowned?",
-      "I have an idea for using AI in our team. Has it been done, and does it fit our vision?"
+      "What's the one thing I'm working on that you can help with today?",
+      "We've got a customer event in March. Help me make it pay off.",
+      "Pipeline's behind for Q1. What should we do first?"
     ],
     "brandColor": "#FA26A0",
     "composerIcon": "./assets/icon.png",
@@ -47,7 +47,7 @@
   },
   "extensions": {
     "com.openai": {
-      "onboardingSkill": "./skills/kowalah-setup/SKILL.md"
+      "onboardingSkill": "./skills/top-project/SKILL.md"
     }
   }
 }
