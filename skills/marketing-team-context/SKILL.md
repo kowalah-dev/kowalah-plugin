@@ -1,0 +1,172 @@
+---
+name: marketing-team-context
+description: What Kowalah knows about you and your team, so nobody has to explain it twice. Starts with three questions (your role, the number you're measured on, your top project) and fills in the rest only as the work needs it: what you sell and to whom, who owns what, your tools. Not for getting the top project done (`top-project`) or for positioning and messaging (`positioning-and-messaging`). Use for "set up my team", "here's what we do", "what do you know about my team", "update our context", "we've hired someone", "we've changed CRM", "our target changed", or when Kowalah has just been connected.
+---
+
+# Marketing team context
+
+For the marketing team leader and anyone in their team. Every other skill reads this
+context before it asks anything, so they say once what the business sells, what the team is
+on the hook for and who does what, and never have to say it again.
+
+**The point is the work, not the set-up.** Three questions, then straight on to the project
+at the top of their list. Everything else is asked when a task needs it, one or two things
+at a time, and kept. Never a questionnaire. A half-filled context that's true beats a full
+one that's guessed.
+
+## Where it's kept
+
+**With Kowalah connected,** the context lives in Kowalah in three layers, and the whole
+team shares the organisation and team layers:
+
+| Layer | Who sees it | What goes in it |
+|---|---|---|
+| Organisation | Everyone in the organisation | What we do and for whom, customers and ICP tiers, positioning, voice, claims we don't make, competitors |
+| Team | Everyone in the organisation | What the team owns and its share of the number, ICP focus, channels and systems, playbooks adopted, team voice, handoffs |
+| Person | Only that person | Their role, what they're working on, their number, how they like help |
+
+**Without the connector,** keep it in a file called `marketing-team-context.md`:
+
+- Where the assistant can keep files (Claude Code, Cowork, Codex, Cursor), save it in the
+  folder they work in and read it at the start of every task.
+- Where it can't (a plain chat), write the file out in full and tell them to add it to
+  their project's knowledge, or paste it at the start of a conversation.
+
+Use the same headings as the Kowalah layers, so the file can be moved into Kowalah later
+without rewriting. The template is in `references/local-file.md`.
+
+## 1. Read before you ask
+
+**Check the connection.** Call `kowalah_get_context` with no arguments.
+
+- `kind: "context_stack"`: connected. Carry on.
+- `kind: "no_organisation"`: signed in but not in an organisation yet. Use the local file,
+  and say what the tool says about setting one up.
+- The tool isn't there or fails: not connected. Look for `marketing-team-context.md`
+  first. If there's none, say once that connecting Kowalah lets the whole team share this
+  and keeps it across conversations, then carry on with the local file.
+  `references/connecting.md` covers connecting and every error.
+
+**The first time they connect,** also call `kowalah_get_update` with no query and check
+which organisation they landed in (`references/connecting.md`). If they expected their
+company's organisation and got a new one, say so before saving anything.
+
+**Then read what's there.** The context stack comes back nearest layer first. For each
+layer, note:
+
+- sections already **stated** (confirmed by a person): use them, don't ask again;
+- sections that are **draft** (proposed, never confirmed): show them and ask if they're
+  right;
+- `missing_sections`, each with the question to ask.
+
+Play back what you know in a few lines before asking anything: "Here's what Kowalah already
+has about you and the team. Three things are missing."
+
+**If no home team is set** (`gaps` says so), there's no team layer to read or write. Ask
+which team they lead, find it with `kowalah_get_operating_model`, and tell them an admin
+sets their home team on the People page. Meanwhile, read and write that team's layer with
+`scope: "org_unit"` and its id.
+
+## 2. Three questions to start
+
+When their own layer is empty, ask these, one at a time, and nothing else:
+
+1. **Your role, and which team?** (`role`; their team from `kowalah_get_operating_model`)
+2. **The number you're measured on?** (`my_number`; offer to link the team's goal, see
+   "The number" below; never require it)
+3. **The one thing on your list right now?** (`working_on`)
+
+Save them to their person layer once they've seen the wording, then go straight to that
+project with `top-project`. Don't ask anything else first.
+
+## 3. The rest, when the work needs it
+
+A task that needs something missing asks for it then, and offers to keep the answer here.
+When someone asks to set the team up properly, go through it in this order, from what
+changes least to what changes most. Ask one or two things at a time, in plain words. Offer
+to read it from somewhere rather than make them type it: their website, a positioning doc,
+a plan, a board pack.
+
+**The organisation** (organisation layer; skip any section that's already stated).
+
+1. What do you sell, and to whom? (`what_we_do`)
+2. Who are your best customers, and how do you tier them? (`customers_and_icp`)
+3. Who do you lose to, or what do buyers do instead? (`competitors`, `positioning`)
+4. How do you sound, and what do you never claim? (`voice`, `claims_we_dont_make`)
+
+If they're a member rather than an admin or core team, they can't change the organisation
+layer. Draft it in the conversation and suggest who to send it to; don't try the write.
+
+**The team** (team layer).
+
+5. What does the team own, and what's its share of the number? (`team_scope`) Get the
+   number as they say it: "£6m of pipeline this year, 60% of the company target". See
+   "The number" below.
+6. Which segment or accounts does the team focus on? (`icp_focus`)
+7. Who's in the team, and what does each person own? (`custom:who_owns_what`)
+8. What tools do you run on? CRM, marketing automation, website and forms, analytics,
+   enrichment, intent, chat, ads. (`channels_and_systems`)
+9. Who do you hand work to, and when? Usually sales: what you pass them and what you
+   expect back. (`handoffs`)
+10. Which processes do you run today, and which do you follow a set way? (`playbooks`)
+
+**The person** (person layer, private to them).
+
+11. How do you like help? (`how_i_like_help`) Short is fine.
+
+## 4. The details that matter
+
+**The number.** It's the most useful thing in the context and the easiest to get wrong.
+
+- With the connector, call `kowalah_get_goals` first. If the goal already exists, link to
+  it from `team_scope` (an item with `ref: { kind: "goal", id }`) and don't copy its
+  figures. Copied numbers go stale.
+- If there's no goal yet, offer to set one with `kowalah_save_goal`: a key result with
+  `baseline`, `target`, `target_date`, `value_unit` and `measured_by` ("HubSpot pipeline
+  report, monthly"). It saves as a draft that only leaders, its owner and its creator see.
+  Publish it (`status: "active"`) only when they say so.
+- Without the connector, write the number, the date and where it's measured into the file.
+
+**People.** For each person in the team, find them with `kowalah_find_person` and link
+them by `ref: { kind: "person", id }` in `custom:who_owns_what`, with what they own in the
+note ("Inbound follow-up and the SDR handover"). If someone isn't in Kowalah, offer to add
+them with `kowalah_save_person` (no login needed; adding an email doesn't invite them).
+Look before you add, and add only with their yes. Never record a judgement about a person:
+what they own, not how good they are.
+
+**Tools.** List them in `channels_and_systems`, linking to the organisation's systems
+register where the tool is already there (`kowalah_get_systems` with `search`, then
+`ref: { kind: "system", id }`). Then check which of those tools are connected to this
+assistant (look at the tools you have: a HubSpot, Salesforce, Marketo, GA4 or similar
+connector). Say which are connected and which aren't, because the process skills read real
+numbers only from connected ones. Don't add tools to the register from here.
+
+**Processes they run today.** Write them down as they describe them: a name, roughly how it
+works, who owns it, and whether it's written down anywhere. With the connector, look at
+their team's unit in `kowalah_get_operating_model_unit` first: a process already mapped
+there is the record, so link it (`ref: { kind: "process", id }`) rather than redescribing
+it. Don't map processes here. Each process skill offers to set up or map its own process.
+
+## 5. Save it
+
+**Nothing is saved until they've seen it.** Show the wording you'll save, layer by layer,
+then:
+
+- Save with `kowalah_update_context`, up to 20 changes in one call per layer. Use
+  `source: "proposed"` (a draft) unless they've confirmed the exact wording, then
+  `"stated"`. A draft can't overwrite a stated section: if they want to change a stated
+  section, they confirm the new wording and you save it as stated.
+- Give a one-line `reason` for team and organisation changes. Everyone in the organisation
+  can see that history.
+- Never store Kowalah's own labels for a person or their attitude to AI.
+- Without the connector, write or update `marketing-team-context.md` and say where it is.
+
+Finish with what's now known and get on with their top project (`top-project`). Don't list
+what's still missing: it gets asked when a task needs it.
+
+## Keeping it current
+
+Any skill that learns something new (a new hire, a changed target, a new CRM) offers to
+update the context at the end of its task, and only with a yes. When asked "what do you
+know about my team", read the context back plainly, nearest layer first, and point out
+anything that's still a draft.
