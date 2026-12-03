@@ -49,9 +49,12 @@ changes on `staging` and merge to `main` only when a release is ready.
    It shows the directory's findings without submitting anything. Fix any new policy hold
    on `staging` first, then press **Start over** to clear the form.
 2. Merge `staging` into `main`.
-3. Tag the merge commit `vX.Y.Z`, matching the manifests, and push the tag.
-   `release.yml` validates, builds the zips and attaches them to a GitHub Release. It
-   fails if the tag and the manifest version differ.
+3. Nothing to tag by hand. On the merge to `main`, `release.yml` tags the merge commit
+   `vX.Y.Z` from the manifests if that tag doesn't exist yet, validates, builds the zips
+   and attaches them to a GitHub Release. A merge that keeps the version (a docs or
+   workflow change) is left untagged. Pushing a tag by hand still works, and fails if
+   the tag and the manifest version differ. If the tag step fails, press **Run workflow**
+   on `main` in the Actions tab.
 
 ## 3. Other directories and Microsoft 365
 

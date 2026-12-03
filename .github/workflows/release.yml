@@ -3,8 +3,13 @@ name: Release plugin zip
 # Builds the distributable zips and attaches them to a GitHub Release.
 # Client org admins upload that zip to their own plugin library, because
 # Anthropic refuses public repositories as organization marketplaces.
+#
+# A merge to `main` tags itself: if the version in the manifests has no tag
+# yet, this tags the merge commit vX.Y.Z and releases it. Pushing a tag by
+# hand still works. A tag pushed from here doesn't start this workflow again.
 on:
   push:
+    branches: [main]
     tags: ["v*"]
   workflow_dispatch:
 
@@ -20,20 +25,41 @@ jobs:
         with:
           fetch-tags: true
 
+      # On a tag push, release that tag. On main, tag the manifest version if
+      # it isn't tagged yet; if it is, there's nothing new to release.
+      - name: Resolve release tag
+        id: tag
+        run: |
+          VER=$(python3 -c "import json;print(json.load(open('.claude-plugin/plugin.json'))['version'])")
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then
+            echo "tag=$GITHUB_REF_NAME" >> "$GITHUB_OUTPUT"
+          elif [[ "$GITHUB_REF" != refs/heads/main ]]; then
+            echo "Run from main or a v* tag." ; exit 1
+          elif git ls-remote --exit-code --tags origin "refs/tags/v$VER" >/dev/null; then
+            echo "v$VER is already tagged; nothing to release."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            git tag "v$VER"
+            git push origin "v$VER"
+            echo "tag=v$VER" >> "$GITHUB_OUTPUT"
+          fi
+
       # Deliberately NOT --strict. Anthropic's own directory review runs the
       # non-strict check, and --strict fails on `privacyPolicyUrl`, a field the
       # directory asks for and Claude Code ignores at load.
       - name: Validate Claude plugin
+        if: steps.tag.outputs.skip != 'true'
         run: npm i -g @anthropic-ai/claude-code && claude plugin validate .
 
       - name: Build zip
+        if: steps.tag.outputs.skip != 'true'
         run: ./scripts/package.sh
 
       # The tag must match the version in the manifests, or clients get a zip
       # whose filename disagrees with the version inside it. The tag is read
       # from git so this repo reads nothing from the runner's environment.
       - name: Check tag matches manifest version
-        if: startsWith(github.ref, 'refs/tags/v')
+        if: steps.tag.outputs.tag != ''
         run: |
           VER=$(python3 -c "import json;print(json.load(open('.claude-plugin/plugin.json'))['version'])")
           git tag --points-at HEAD | grep -qx "v$VER" || { echo "no tag v$VER on this commit"; exit 1; }
@@ -43,11 +69,12 @@ jobs:
       # version. The docs and README link there; the versioned files stay too.
       # package.sh builds exactly one Claude zip, kowalah-plugin-<version>.zip.
       - name: Add stable-name Claude zip
-        if: startsWith(github.ref, 'refs/tags/v')
+        if: steps.tag.outputs.tag != ''
         run: cp dist/kowalah-plugin-[0-9]*.zip dist/kowalah-plugin.zip
 
       - uses: softprops/action-gh-release@efb35369e0ad2afab669f228072c1b0d510eae64 # v3.0.3
-        if: startsWith(github.ref, 'refs/tags/v')
+        if: steps.tag.outputs.tag != ''
         with:
+          tag_name: ${{ steps.tag.outputs.tag }}
           files: dist/*.zip
           generate_release_notes: true

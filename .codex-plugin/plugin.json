@@ -1,7 +1,7 @@
 {
   "name": "kowalah",
-  "version": "1.1.0",
-  "description": "Whatever's top of your list, we'll help you land it. For marketing leaders and their teams: tell it the project you're working on, such as a campaign, an event or leads going cold, and get a first draft that passes, built the way the best marketing teams do it, from proven processes, KPIs, benchmarks with sources, your team's context and your real numbers from the tools you've connected. With Kowalah, the team keeps what worked: its context, goals, results and how it does the work, ready for whoever comes next.",
+  "version": "1.1.1",
+  "description": "For marketing team leaders rebuilding how their team works. Start from a reference process for your function, with KPIs and sourced benchmarks, so you can see what good looks like. Tell it the project you're on, such as a campaign, an event or leads going cold, and it drafts the plan, brief or reply. With a Kowalah account, the team's context, processes and goals sit in one place, so everyone works from the same playbook.",
   "author": {
     "name": "Kowalah",
     "url": "https://www.kowalah.com"
@@ -21,16 +21,16 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Kowalah",
-    "shortDescription": "Land your top marketing project",
-    "longDescription": "Whatever's top of your list, we'll help you land it. For marketing leaders and their teams: tell it the project you're working on, such as a campaign, an event or leads going cold, and get a first draft that passes, built the way the best marketing teams do it, from proven processes, KPIs, benchmarks with sources, your team's context and your real numbers from the tools you've connected. With Kowalah, the team keeps what worked: its context, goals, results and how it does the work, ready for whoever comes next.\n\nStart with what's on your list today. Tell it the project (\"we've got a customer event in March\", \"pipeline's behind for Q1\", \"write the launch brief\") and it gets to work: it reads what it already knows about your team, asks only for what's missing, and brings the right help to the job. That means the steps good teams follow and the common ways it goes wrong, KPIs and benchmarks with their source, and templates and agents your organisation has already proven. You get something you can use straight away: a plan, a brief, a sequence, a reply, a review.\n\nThere are skills for campaigns, events, launches, inbound leads, nurture, target accounts, content, positioning, the website, referrals, customer stories, onboarding and retention, the plan and the pipeline review. You don't need to know which one: say what you're doing and the right one picks it up. If your CRM, marketing automation or analytics tools are connected, it reads the real numbers from them.\n\nWith a Kowalah account, every win is kept for the team: the context nobody has to explain twice, the team's goals and the results against them, and the way the work was done, so the next person starts from what worked. You can also ask Kowalah for help with anything bigger.\n\nWho it's for: marketing team leaders and the people in their teams.\n\nLimitations: the Kowalah features need a Kowalah account. Signing in with a work email creates one, and the email domain places you in your company's organisation; a domain Kowalah doesn't recognise starts a new, empty organisation. Without the connector the skills still work, and keep your team's context in a local file.",
+    "shortDescription": "Plan and run marketing work",
+    "longDescription": "For marketing team leaders rebuilding how their team works. Start from a reference process for your function, with KPIs and sourced benchmarks, so you can see what good looks like. Tell it the project you're on, such as a campaign, an event or leads going cold, and it drafts the plan, brief or reply. With a Kowalah account, the team's context, processes and goals sit in one place, so everyone works from the same playbook.\n\nStart with what's on your list today. Tell it the project (\"we've got a customer event in March\", \"pipeline's behind for Q1\", \"write the launch brief\"). It reads what Kowalah already holds about your team, asks only for what's missing, and works from the steps in a reference process, the common ways that process goes wrong, KPIs and benchmarks with their source, and templates and agents your organisation has recorded. The result is a draft for you to review: a plan, a brief, a sequence, a reply or a review.\n\nThere are skills for campaigns, events, launches, inbound leads, nurture, target accounts, content, positioning, the website, referrals, customer stories, onboarding and retention, the marketing plan and the pipeline review. Describe the task and the matching skill is used. If your CRM, marketing automation or analytics tools are connected, it can read their numbers.\n\nWith a Kowalah account, the team's context, goals, results and processes are saved in Kowalah, so the next person starts from them. Nothing is saved without your confirmation, and new processes and goals start as drafts.\n\nWho it's for: marketing team leaders and the people in their teams.\n\nLimitations: the Kowalah features need a Kowalah account. Signing in with a work email creates one, and the email domain places you in your company's organisation; a domain Kowalah doesn't recognise starts a new, empty organisation. Kowalah's reference process library is growing and doesn't yet cover every marketing process. Without the connector the skills still work, and keep your team's context in a local file.",
     "developerName": "Kowalah",
-    "category": "Productivity",
+    "category": "Business & Operations",
     "capabilities": [
-      "Start from the top project on your list",
-      "Get a first draft built the way good teams work",
+      "Start from the project you're working on",
+      "Draft plans, briefs and replies from reference processes",
       "KPIs and benchmarks with their source",
-      "Read real numbers from your connected tools",
-      "Keep your team's context, goals and wins in Kowalah"
+      "Read numbers from your connected tools",
+      "Keep your team's context, goals and results in Kowalah"
     ],
     "websiteURL": "https://www.kowalah.com",
     "supportURL": "https://www.kowalah.com/contact",
