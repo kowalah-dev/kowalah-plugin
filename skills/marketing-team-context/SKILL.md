@@ -1,6 +1,6 @@
 ---
 name: marketing-team-context
-description: What Kowalah knows about you and your team, so nobody has to explain it twice. Starts with three questions (your role, the number you're measured on, your top project) and fills in the rest only as the work needs it: what you sell and to whom, who owns what, your tools. Not for getting the top project done (`top-project`) or for positioning and messaging (`positioning-and-messaging`). Use for "set up my team", "here's what we do", "what do you know about my team", "update our context", "we've hired someone", "we've changed CRM", "our target changed", or when Kowalah has just been connected.
+description: What Kowalah knows about you and your team, so nobody has to explain it twice. Starts with three questions (your role, the number you're measured on, your top project) and fills in the rest only as the work needs it, such as what you sell and to whom, who owns what and your tools. Not for getting the top project done (`top-project`) or for positioning and messaging (`positioning-and-messaging`). Use for "set up my team", "here's what we do", "what do you know about my team", "update our context", "we've hired someone", "we've changed CRM", "our target changed", or when Kowalah has just been connected.
 ---
 
 # Marketing team context

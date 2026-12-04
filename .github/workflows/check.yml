@@ -1,0 +1,17 @@
+name: Check plugin
+
+# Runs on every pull request, so a bad skill header is caught before it merges
+# rather than at release, or by Microsoft's certification team.
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  skill-headers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Check skill headers
+        run: python3 scripts/check-skill-headers.py
