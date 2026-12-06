@@ -47,9 +47,10 @@ positioning and your CRM").
    `kowalah_get_process`). Their way comes first.
 2. **A skill in this plugin for the job.** If one fits, follow it from its "Help with this
    one" part. Don't send them off to it, and don't ask them to pick.
-3. **Kowalah's reference for the work:** `kowalah_find_reference_map` with plain words
-   ("event", "lead follow-up"). Use its steps, KPIs, benchmarks with their source and the
-   common ways it goes wrong.
+3. **Kowalah's reference for the work:** `kowalah_find_reference_map` lists every map with
+   its entry points and steps. Choose the one that fits the project and the step it starts
+   at, then read it. Use its steps, KPIs, benchmarks with their source and the common ways
+   it goes wrong. If none fits, say so and carry on without one.
 4. **What the organisation has already proven:** `kowalah_find_accelerator`, searching the
    problem, not a solution ("event follow-up", not "an AI for webinars"). A template or
    agent that fits is the fastest win there is.

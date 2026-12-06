@@ -32,9 +32,9 @@ use it, and links to its page in the Kowalah app. For a step of a mapped process
 `process_step_id`. A result with `access: "preview"` is one their plan shows only in
 outline: say what it does and pass on the note, rather than guess at its contents.
 
-Also check `kowalah_find_reference_map`: if there's a published map for this work, the
-right move may be to set it up rather than raise an idea (for inbound, that's
-`inbound-response`).
+Also read the list from `kowalah_find_reference_map` and judge whether a published map
+covers this work: if one does, the right move may be to set it up rather than raise an
+idea (for inbound, that's `inbound-response`).
 
 **If something fits, the right outcome is them using it today**, not an idea raised for
 something that exists. Offer it, and carry on only if it doesn't fit.

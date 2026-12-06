@@ -49,6 +49,10 @@ if [ "$VERSION" != "$MKT" ] || [ "$VERSION" != "$CODEX" ] || [ "$VERSION" != "$C
   exit 1
 fi
 
+# A bad skill header fails Microsoft 365 for the whole package and leaves the
+# skill without a description in Claude, so refuse to build with one.
+python3 scripts/check-skill-headers.py
+
 rm -rf dist && mkdir -p dist
 
 # --- Claude ------------------------------------------------------------------
