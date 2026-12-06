@@ -21,9 +21,10 @@ today** or **one well-formed opportunity**. Not a list of twelve ideas.
    `kowalah_get_operating_model_unit`. If the work they describe is already a mapped
    process, read it with `kowalah_get_process`: its steps, owners, timings and gaps are the
    conversation, and you don't need to ask.
-3. **How good teams do it.** `kowalah_find_reference_map` with words for the work
-   ("inbound", "lead follow-up"). If there's a published map, it shows where AI usually
-   takes each step. If one of this plugin's process skills covers the work (for example
+3. **How good teams do it.** `kowalah_find_reference_map` lists every published map with
+   its entry points and steps. Choose the map and entry point that fit the work they
+   describe; don't rely on their words matching a map's. If one fits, it shows where AI
+   usually takes each step, and `your_processes` shows a version their team already runs. If one of this plugin's process skills covers the work (for example
    `inbound-response`), hand over to it: it goes deeper than this conversation can.
 4. **The organisation's AI vision,** if there is one: `kowalah_get_vision`. Use its
    principles in their own words when you test an idea. If it's empty, carry on without
