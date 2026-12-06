@@ -24,7 +24,15 @@ what it sets up.
 
 ## Install
 
-Kowalah is in Anthropic's plugin directory. How you get it depends on your Claude plan.
+**Quickest way:** paste this into Claude, ChatGPT or another AI tool. It gives you only the
+steps your tool and plan need, checks Kowalah is working, then starts on your top project.
+
+```text
+Set up Kowalah for me. Read https://docs.kowalah.com/setup and follow it.
+```
+
+Or do it by hand. Kowalah is in Anthropic's plugin directory. How you get it depends on
+your Claude plan.
 
 ### Claude Team or Enterprise
 
