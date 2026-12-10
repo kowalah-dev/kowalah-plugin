@@ -1,12 +1,15 @@
 ---
 name: buyer-enablement-tools
-description: What can we give buyers so they can make the case internally? Run, improve or set up how your team builds diagnostics, calculators and business-case tools that help a buyer work out their problem and sell it to their colleagues, with customer success, sales and product. Not for plays and assets for sellers (`sales-plays`) or case studies (`customer-advocacy`). Use for "buyers can't get budget signed off", "build an ROI calculator", "we need a diagnostic or assessment", "help our champion make the business case", "what should our calculator measure", "nobody uses our ROI tool", or "is our business case tool working".
+description: What do buyers find and use before they talk to us, and what can we give them to make the case internally? Run a buyer experience audit (what AI assistants, search, review sites and communities say, what buyers can learn and use without you, and how they raise a hand), and run, improve or set up the diagnostics, calculators and business-case tools that help a buyer sell it to their colleagues. Not for plays and assets for sellers (`sales-plays`), the website itself (`website`) or case studies (`customer-advocacy`). Use for "check how buyers find us", "what does ChatGPT say about us", "buyer experience audit", "are we on the shortlist", "buyers can't get budget signed off", "build an ROI calculator", "we need a diagnostic or assessment", "help our champion make the business case", "what should our calculator measure", "nobody uses our ROI tool", or "is our business case tool working".
 ---
 
 # Buyer enablement tools
 
-For the marketing team leader whose deals stall because the champion can't make the case
-to their colleagues. The job is a small set of tools (a diagnostic, a calculator, a
+For the marketing team leader whose buyers decide a lot before they ever talk to sales,
+and whose deals stall because the champion can't make the case to their colleagues.
+Buyers make first contact late, start it themselves more often than not, and pick the
+winner from the shortlist they had before they called. So the work starts with what a buyer finds and can
+do on their own, then builds tools for the gaps. The job is a small set of tools (a diagnostic, a calculator, a
 business-case builder) that help a buyer work out the size of their problem and explain
 it inside their own company, without needing a salesperson in the room.
 
@@ -75,9 +78,51 @@ up or improving how the team does it every time is an offer for after a win, unl
 ask for it first.
 
 - **Help with this one:** build or update one tool, step by step.
+- **Check how buyers find us:** a buyer experience audit, run from the outside in. Often
+  the best first step, because it shows which tool, page or answer to fix first.
 
 - **Set it up:** there are no tools, or there's a calculator nobody trusts.
 - **Improve what we have:** tools exist, but buyers don't use them or deals still stall.
+
+## Check how buyers find us
+
+The output is a **buyer experience audit**: a scorecard in four parts and three priorities,
+each with an owner and a measure. The frame is in `references/outputs.md`. The team's
+main contact runs it (or the consultant working with them); nobody needs to sign it off.
+Work through it in this order, and show each part as you finish it.
+
+1. **The questions.** Agree the buying roles and the 20 to 30 questions each asks before
+   they'd talk to a seller: what's the problem, what does it cost, what are the options,
+   how do others do it, what does it take, how do I sell it inside. Take them from call
+   notes, lost deals and sales emails where you can, and mark any you've had to guess.
+2. **Found.** Ask each question where buyers ask it: AI assistants first, then search,
+   review sites and communities. Ask it as a buyer would, never leading to the answer you
+   want. Run each question at least three times in each assistant and date every run,
+   because answers vary. Record whether they're named, how they're described, who else is
+   named and which sources the answer leans on. If you can't run an assistant yourself,
+   give them the questions to run and a sheet to paste the answers into.
+3. **Learn.** Walk the website and review profiles as each role. Can a buyer answer their
+   questions, see the price or how pricing works, and find proof from peers, without
+   filling in a form? Quote the line that answers each question, or say there is none.
+4. **Make the case.** Score each buyer tool (calculator, diagnostic, benchmark, business
+   case) from 1 to 5 on eight criteria: relevant, useful, easy to use, credible output,
+   shareable, meets an emotional need, gives confidence, unique. No tools is a finding.
+5. **Raise a hand.** Check how a ready buyer gets in touch, what signal a buyer's research
+   leaves in the CRM, and whether "How did you hear about us?" is asked and read. Hand
+   the follow-up itself to `inbound-response`.
+6. **Ask recent buyers.** Offer six short questions for customers who bought in the last
+   six months and prospects who chose someone else: where they started, what they asked
+   an AI assistant, who was on the shortlist and why, what they used to make the case
+   inside, what nearly stopped them, and when they first wanted to talk. Never contact
+   anyone yourself.
+7. **Three priorities.** Rank the gaps by how many questions and roles each touches, and
+   let the team pick three: a gap in what buyers find, a question they can't answer
+   without you, or a tool to build or fix. Each gets an owner and a measure. Fixes to
+   pages, messages or reviews go to their owners (`website`, `positioning-and-messaging`);
+   a tool to build goes to **Set it up**.
+
+Offer to rerun the found checks monthly, so they see when they drop off an answer or a
+competitor appears.
 
 ## Help with this one
 
@@ -180,5 +225,9 @@ and any value delivered through `outcomes`. Without Kowalah, add a dated line to
 - **Nothing is published or sent to a buyer without an explicit yes.**
 - **No steps, KPIs or benchmarks from memory presented as Kowalah's or as sourced.**
 - **Name the work, not the tool:** helping the buyer make the case.
+- **Audit answers are dated evidence, not a verdict.** AI answers change from run to run;
+  report what was asked, when, and how often they were named, never one answer alone.
+- **Public pages only.** Read public answers, reviews and threads; never profile the
+  people posting in them. Draft any reply for a person to post.
 - **Talk about the work, not the process.** Don't say process, step or map to them
   unless they do.

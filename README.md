@@ -154,7 +154,7 @@ they can't edit, they can propose a change instead.
 | `/kowalah:new-marketer-onboarding` | A new hire's first weeks, built from what the team keeps in Kowalah: what you sell, the number, who owns what and how each process runs. |
 | `/kowalah:referrals` | How do we get more referrals? One owner across teams, the right contact named before anyone asks, the closest person makes the ask, and results reported in one place. |
 | `/kowalah:customer-interviews` | When did we last talk to customers about why they bought? A standing interview programme by persona, covering buying, expanding, renewing and leaving, feeding positioning, win-loss and content. |
-| `/kowalah:buyer-enablement-tools` | What can we give buyers so they can make the case internally? Diagnostics and business-case tools built with sales, customer success and product, tested with real users. |
+| `/kowalah:buyer-enablement-tools` | What do buyers find before they talk to us, and what can we give them to make the case internally? A buyer experience audit across AI assistants, search, reviews and the site, plus diagnostics and business-case tools built with sales, customer success and product. |
 | `/kowalah:growth-experiments` | What should we test next to grow pipeline? A small rotating team that scores ideas, runs tests, keeps the winners and stops the rest. |
 | `/kowalah:sales-plays` | How do we get sales to actually use what marketing makes? Small plays for specific buyer and seller situations, in the flow of work, measured by what changes. |
 | `/kowalah:website` | Who owns the website, and is it doing its job? Page owners, how changes get in and published, a monthly review, and copy that matches your positioning. Not SEO or conversion craft. |
