@@ -163,7 +163,7 @@ people who decide. A short monthly loop fixes that.
    gathered, not one loud deal.
 
 Output: a one-page note of what was raised, where each item went and who owns it. Product
-gaps that need help can go to `raise-opportunity`.
+gaps that need help can go to `raise-idea`.
 
 ## Keep it in Kowalah
 
@@ -177,7 +177,7 @@ mapping exercise.
 - **With a published map:** admins and core team adopt it with
   `kowalah_adopt_reference_map` and the team's `org_unit_id`, then capture how each step
   is done today with `kowalah_save_process_step` (`current_disposition`). Members can ask
-  through `raise-opportunity`, naming the map.
+  through `raise-idea`, naming the map.
 - **Without one:** offer to save their own process with `kowalah_save_process` and
   `kowalah_save_process_step` (owners, `current_disposition`), and its KPIs through
   `kowalah_save_process` `kpis` (`baseline_value` now, `target_value` once agreed,
@@ -186,7 +186,7 @@ mapping exercise.
   analysis", "battlecard"). Before a step goes to an agent, agree its check with the
   owner and save it with `kowalah_save_process_step_eval`. Propose changes with
   `kowalah_propose_redesign` or `kowalah_propose_process_change`. If nothing fits, offer
-  `raise-opportunity`.
+  `raise-idea`.
 
 ## Real numbers
 

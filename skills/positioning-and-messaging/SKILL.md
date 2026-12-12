@@ -151,7 +151,7 @@ mapping exercise.
 - **Weak steps:** check the shelf with `kowalah_find_accelerator` (for example "message
   testing", "copy review"). Before a step goes to an agent, agree its check with the owner
   and save it with `kowalah_save_process_step_eval`. If nothing fits, offer
-  `raise-opportunity`.
+  `raise-idea`.
 
 ## Real numbers
 

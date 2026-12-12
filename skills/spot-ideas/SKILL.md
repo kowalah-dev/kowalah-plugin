@@ -1,14 +1,14 @@
 ---
-name: spot-opportunities
-description: Talk through your team's work and find where AI would actually help you hit your number, starting from what you already run and what already exists, not generic advice. Not for getting your top project done (`top-project`), or work that has its own skill, such as `inbound-response`. Use for "where could AI help my team", "what should we be using AI for", "my team's drowning, what can we take off them", "what should I automate first", "the CEO wants an AI plan for marketing", or when someone has been asked to find AI opportunities and doesn't know where to start.
+name: spot-ideas
+description: Talk through your team's work and find where AI would actually help you hit your number, starting from what you already run and what already exists, not generic advice. Not for getting your top project done (`top-project`), or work that has its own skill, such as `inbound-response`. Use for "where could AI help my team", "what should we be using AI for", "my team's drowning, what can we take off them", "what should I automate first", "the CEO wants an AI plan for marketing", or when someone has been asked to find where AI could help and doesn't know where to start.
 ---
 
-# Spot opportunities in your team's work
+# Spot ideas in your team's work
 
 For the marketing team leader, or anyone in their team. They've usually been told to "find
 where AI can help", and the internet has given them a list of fifty tools. This
 conversation gets from "here's what my team does all week" to **something they can use
-today** or **one well-formed opportunity**. Not a list of twelve ideas.
+today** or **one well-formed idea**. Not a list of twelve.
 
 ## Read before you ask
 
@@ -88,16 +88,16 @@ Pick one route, not all three.
 - **It's about a process already in Kowalah** → `kowalah_propose_process_change`, against
   the process and, if it fits, the step. The owner picks it up. Anyone can propose against
   any process they can see, and nothing changes until the owner acts.
-- **It's new** → hand over to `raise-opportunity`, which writes it up, scores it and puts
-  it on the organisation's backlog. Don't write the opportunity here.
+- **It's new** → hand over to `raise-idea`, which writes it up, scores it and puts
+  it on the organisation's backlog. Don't write the idea up here.
 
 ## Be straight with them
 
-- **Nothing is promised.** An opportunity is an idea the organisation's admins and core
+- **Nothing is promised.** An idea on the backlog is one the organisation's admins and core
   team weigh against everything else.
 - **"Nothing here" is a fine outcome.** A team leader who understands their own process
   better, with nothing logged, has had a useful half hour.
-- **They may not see everything.** Members see their own opportunities and those they're a
-  stakeholder on. `kowalah_list_opportunities` shows what they've raised before; there may
+- **They may not see everything.** Members see their own ideas and those they're a
+  stakeholder on. `kowalah_list_ideas` shows what they've raised before; there may
   be work on this already that they can't see.
 - **More than one organisation?** Ask which. Never guess.

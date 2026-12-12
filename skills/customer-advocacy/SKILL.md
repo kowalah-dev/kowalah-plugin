@@ -164,7 +164,7 @@ mapping exercise.
 - **With a map,** admins and core team adopt it with `kowalah_adopt_reference_map` and the
   team's `org_unit_id`, then capture how each step is done today with
   `kowalah_save_process_step` (`current_disposition`). Members suggest it to their admin
-  through `raise-opportunity`.
+  through `raise-idea`.
 - **Without a map,** offer to save their process with `kowalah_save_process` and
   `kowalah_save_process_step`: each step with its owner (marketing, customer success or
   sales) and how it's done today. Add KPIs with `kowalah_save_process` `kpis`:
@@ -174,7 +174,7 @@ mapping exercise.
   drafting", "reference matching"). Before a step goes to an agent, agree its check with
   the owner and save it with `kowalah_save_process_step_eval`. Propose changes to an
   existing process with `kowalah_propose_redesign` or `kowalah_propose_process_change`. If
-  nothing fits, offer `raise-opportunity`.
+  nothing fits, offer `raise-idea`.
 - **Proof that wins:** offer to add strong, approved proof points to the messaging house
   through `positioning-and-messaging`.
 
