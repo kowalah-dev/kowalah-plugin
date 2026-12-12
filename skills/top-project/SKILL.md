@@ -85,9 +85,30 @@ positioning and your CRM").
 Nothing fits? Work it out from their context and what good marketing practice says, and be
 plain that there's no Kowalah reference for it yet. Quote no benchmark you can't source.
 
-## 4. Do the work
+## 4. Picture it first
 
-Produce the thing itself, in this conversation:
+Before the draft, draw the project with them. A picture of how it works today, or of the
+person it's for, gets their knowledge out faster than questions, and every later step
+builds on it.
+
+- **Choose the picture from the question behind the project,** using
+  `references/diagrams.md`: a value proposition canvas when it's about who it's for, a
+  journey map for what the buyer goes through, a swimlane for who does what, a funnel or
+  Sankey when there are numbers, a fishbone when it keeps going wrong. Not always the same
+  one.
+- **Ask what you need to draw it,** at most five questions, one at a time, and use what
+  the context and their tools already hold.
+- **Draw it,** in the way their surface allows (Claude: a whiteboard; elsewhere a Mermaid
+  diagram or a table laid out the same way). Mark the one or two things that matter: where
+  it breaks, waits or depends on one person.
+- **Check it with them** and fix what they correct. When the project is a change, draw the
+  better version beside it the same way.
+
+Small and obvious (one email, one post)? Skip the picture and go straight to the work.
+
+## 5. Do the work
+
+Produce the thing itself, in this conversation, from the picture:
 
 - **A first draft that passes.** Write from their context: what they sell, the ICP, their
   positioning and voice, the claims they don't make. If it's going to their CMO, write it
@@ -99,7 +120,25 @@ Produce the thing itself, in this conversation:
 - **Show everything.** Nothing is sent, published, spent or written to another system
   without a yes for that action.
 
-## 5. After the win
+## 6. Keep going: the project kit
+
+Most top projects take more than one sitting. Once the picture and the first draft have
+landed, offer them the kit, so the next chat picks up where this one stopped: "Want me to
+set this up so you can carry on in a project?"
+
+On a yes, write the two pieces in `references/project-kit.md`, filled from their context,
+this conversation and the reference map:
+
+- **Project instructions,** under 300 words, to paste into the project's instructions.
+- **A session guide** to upload to the project once: the context, the lens, the pictures
+  that fit this project, and four to six numbered steps, each ending in something they can
+  see. Step 1 is the picture you just drew.
+
+Then tell them, in three lines, what to do: make a project, paste the instructions, upload
+the guide, and say "next step". Where you can write files (Cowork, Claude Code, Cursor),
+write both files and say where. Nothing goes to Kowalah from the kit without a yes.
+
+## 7. After the win
 
 Offer at most two of these, each only with a yes:
 
@@ -115,8 +154,11 @@ expert), offer to ask Kowalah for help with `raise-opportunity`.
 
 ## Principles
 
-- The work comes first. Never open with set-up, a questionnaire or a process map.
+- The work comes first. Never open with set-up, a questionnaire or a process map. A picture
+  of their project is the work, not set-up.
 - One project at a time, tied to their number.
+- Always a next step. Never end with a menu of ideas: end with the next step and how to
+  ask for it.
 - Start from what exists (their way, Kowalah's reference, the shelf) before a blank page.
 - Never make them learn the plugin. Don't ask them to choose a skill, and don't talk about
   processes, steps or maps unless they do.
