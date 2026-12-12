@@ -3,6 +3,40 @@
 Fill these from the process, the team context and the conversation. Leave a field blank
 and say it's missing rather than invent it. Keep each to a page.
 
+## The buyer experience audit (check how buyers find us)
+
+```markdown
+# Buyer experience audit: <company>, <date>
+Run by <main contact or consultant>. Roles: <buying roles>. Questions: <count>.
+
+## In one line
+<the biggest gap, and what to do about it>
+
+## Found
+| Question | Role | Assistant or channel | Runs | Times named | How described | Others named | Sources cited |
+|---|---|---|---|---|---|---|---|
+Share of questions where they're named: <x of y>, by assistant.
+
+## Learn
+| Question | Answered without contacting you? | Where (quote the line) |
+|---|---|---|
+
+## Make the case
+| Tool | Relevant | Useful | Easy | Credible | Shareable | Emotional need | Confidence | Unique | Total /40 |
+|---|---|---|---|---|---|---|---|---|---|
+
+## Raise a hand
+How a ready buyer gets in touch; the signal research leaves in the CRM; whether
+"How did you hear about us?" is asked and read.
+
+## What recent buyers said
+<themes from the six questions, with counts; blank until asked>
+
+## Three priorities
+| Priority | Owner | Measure | By |
+|---|---|---|---|
+```
+
 ## The tool spec (set it up)
 
 ```markdown
