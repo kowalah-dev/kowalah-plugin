@@ -1,11 +1,11 @@
 ---
-name: raise-opportunity
+name: raise-idea
 description: Raise an idea for where AI could help your team, properly. Check what already exists, say what it would move, score it, and put it on your organisation's backlog for triage. Not for testing a growth idea yourself (`growth-experiments`). Use for "I've got an idea", "we should look into", "can we get help with", "raise this with Kowalah", "log this for later", or when a process review turns up a gap someone wants to act on.
 ---
 
-# Raise an opportunity
+# Raise an idea
 
-`kowalah_create_opportunity` is the single way in for anything a team might want help
+`kowalah_create_idea` is the single way in for anything a team might want help
 with: a quick question, a piece of work, a new agent, a project to scope. **They don't
 need to decide in advance which it is.** They describe what they're trying to do. Anyone in
 the organisation can raise one.
@@ -98,6 +98,6 @@ worth if it worked?" is a question a team leader can usually answer.
 
 ## After
 
-Give them the opportunity number and say who looks at it next: their organisation's admins
+Give them the idea number (IDEA-0012; older ones may show OPP-) and say who looks at it next: their organisation's admins
 and core team. `kowalah_get_update` with that number shows its status later. The response
-also lists their recent opportunities; show them if there are several in flight.
+also lists their recent ideas; show them if there are several in flight.

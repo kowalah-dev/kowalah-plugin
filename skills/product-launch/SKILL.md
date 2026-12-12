@@ -144,7 +144,7 @@ mapping exercise.
 - **With a map,** admins and core team adopt it with `kowalah_adopt_reference_map`
   (`product-launch`, the team's `org_unit_id`), then capture how each step is done today
   with `kowalah_save_process_step` (`current_disposition`). Members can ask through
-  `raise-opportunity`.
+  `raise-idea`.
 - **Without a map,** offer to save their process with `kowalah_save_process` and a
   `kowalah_save_process_step` for each step (owner, `current_disposition`), and KPIs with
   `kowalah_save_process` (`kpis`): `baseline_value` now, `target_value` once agreed, a
@@ -152,7 +152,7 @@ mapping exercise.
 - **Weak steps:** `kowalah_find_accelerator` (for example "launch brief", "sales
   enablement", "release notes"). Agree any agent's check with the owner and save it with
   `kowalah_save_process_step_eval`. Propose changes with `kowalah_propose_redesign` or
-  `kowalah_propose_process_change`. If nothing fits, offer `raise-opportunity`.
+  `kowalah_propose_process_change`. If nothing fits, offer `raise-idea`.
 
 ## Real numbers
 

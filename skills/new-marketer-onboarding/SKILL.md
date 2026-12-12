@@ -144,7 +144,7 @@ mapping exercise.
   readings with `kowalah_save_process` `kpis`. If they can't edit it, propose the change
   to its owner with `kowalah_propose_process_change`.
 - **With a map,** admins and core team adopt it with `kowalah_adopt_reference_map` and the
-  team's `org_unit_id`. Members suggest it to their admin through `raise-opportunity`.
+  team's `org_unit_id`. Members suggest it to their admin through `raise-idea`.
 - **Without a map,** offer to save the onboarding process itself with
   `kowalah_save_process` and `kowalah_save_process_step`, so the next starter gets the same
   plan. Add KPIs with `kowalah_save_process` `kpis`: `baseline_value` now, `target_value`
@@ -154,7 +154,7 @@ mapping exercise.
 - **Weak steps:** check the shelf with `kowalah_find_accelerator` (for example
   "onboarding", "induction"). Propose changes to an existing process with
   `kowalah_propose_redesign` or `kowalah_propose_process_change`. If nothing fits, offer
-  `raise-opportunity`.
+  `raise-idea`.
 
 ## Real numbers
 

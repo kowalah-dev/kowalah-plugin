@@ -141,7 +141,7 @@ mapping exercise.
   only when they say so. Link them from the team context.
 - **With a map,** admins and core team adopt it with `kowalah_adopt_reference_map` and the
   team's `org_unit_id`, then capture each step with `kowalah_save_process_step`. Members
-  suggest it through `raise-opportunity`.
+  suggest it through `raise-idea`.
 - **Without a map,** offer to save their planning process with `kowalah_save_process` and
   `kowalah_save_process_step`, and its KPIs with `kowalah_save_process` `kpis`:
   `baseline_value` now, `target_value` once agreed, `benchmark_value` only with a
@@ -149,7 +149,7 @@ mapping exercise.
 - **Weak steps:** pulling past results together is the usual one. Check the shelf with
   `kowalah_find_accelerator` ("marketing plan", "funnel model", "budget"). Agree an
   agent's check and save it with `kowalah_save_process_step_eval`, or use
-  `raise-opportunity` if nothing fits.
+  `raise-idea` if nothing fits.
 
 ## Real numbers
 
