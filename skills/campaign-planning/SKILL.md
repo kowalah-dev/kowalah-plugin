@@ -146,7 +146,7 @@ mapping exercise.
 - **With a map,** admins and core team adopt it with `kowalah_adopt_reference_map`
   (`campaign-planning`, the team's `org_unit_id`), then capture how each step is done
   today with `kowalah_save_process_step` (`current_disposition`). Members can ask through
-  `raise-opportunity`, naming the map.
+  `raise-idea`, naming the map.
 - **Without a map,** offer to save their process: `kowalah_save_process`, then a
   `kowalah_save_process_step` for each step with its owner and `current_disposition`.
   Add KPIs with `kowalah_save_process` (`kpis`): `baseline_value` now, `target_value` once
@@ -155,7 +155,7 @@ mapping exercise.
   brief", "ad copy", "campaign reporting"). Before a step goes to an agent, agree its check
   with the owner and save it with `kowalah_save_process_step_eval`. Propose changes with
   `kowalah_propose_redesign` or `kowalah_propose_process_change`. If nothing fits, offer
-  `raise-opportunity`.
+  `raise-idea`.
 
 ## Real numbers
 

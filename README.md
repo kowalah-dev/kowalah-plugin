@@ -158,9 +158,9 @@ they can't edit, they can propose a change instead.
 | `/kowalah:growth-experiments` | What should we test next to grow pipeline? A small rotating team that scores ideas, runs tests, keeps the winners and stops the rest. |
 | `/kowalah:sales-plays` | How do we get sales to actually use what marketing makes? Small plays for specific buyer and seller situations, in the flow of work, measured by what changes. |
 | `/kowalah:website` | Who owns the website, and is it doing its job? Page owners, how changes get in and published, a monthly review, and copy that matches your positioning. Not SEO or conversion craft. |
-| `/kowalah:spot-opportunities` | Talk through your team's work and find where AI would help you hit your number, starting from what you already run and what already exists. |
+| `/kowalah:spot-ideas` | Talk through your team's work and find where AI would help you hit your number, starting from what you already run and what already exists. |
 | `/kowalah:outcomes` | Record what your team's AI work has delivered, on the step it happened in and against the goal it counts towards, and report it honestly: verified apart from claimed, recurring apart from one-off. |
-| `/kowalah:raise-opportunity` | Raise an idea properly: check what exists, say what it would move, score it, and put it on your organisation's backlog. |
+| `/kowalah:raise-idea` | Raise an idea properly: check what exists, say what it would move, score it, and put it on your organisation's backlog. |
 
 You don't need to know which skill to use: say what you're working on and the right one
 picks it up. The slash commands are there when you want to be explicit.
@@ -220,12 +220,12 @@ Read: `kowalah_get_context`, `kowalah_find_reference_map`, `kowalah_get_referenc
 `kowalah_get_operating_model`, `kowalah_get_operating_model_unit`, `kowalah_get_process`,
 `kowalah_get_goals`, `kowalah_get_systems`, `kowalah_get_ai_estate`, `kowalah_get_vision`,
 `kowalah_get_update`, `kowalah_find_person`, `kowalah_find_accelerator`,
-`kowalah_list_opportunities`
+`kowalah_list_ideas`
 
 Write: `kowalah_update_context`, `kowalah_adopt_reference_map`, `kowalah_save_process`,
 `kowalah_save_process_step`, `kowalah_save_process_step_eval`, `kowalah_propose_redesign`,
 `kowalah_propose_process_change`, `kowalah_save_goal`, `kowalah_record_goal_reading`,
-`kowalah_save_outcome`, `kowalah_save_person`, `kowalah_create_opportunity`
+`kowalah_save_outcome`, `kowalah_save_person`, `kowalah_create_idea`
 
 All writes are permission-checked against the caller's role and position in the
 organisation. Where someone can't edit something directly, the tools route them to a

@@ -44,7 +44,7 @@ How to work with me:
 - Show work visually: <the artifact types this surface has>.
 - Be direct. Challenge us when a claim has no proof or an idea won't move the number.
 - <Claims we don't make, from the context.>
-- Park new ideas with raise-opportunity rather than chasing them.
+- Park new ideas with raise-idea rather than chasing them.
 - <Their voice, from the context.>
 - End each chat with the next step and anything worth saving to Kowalah.
 ```
