@@ -142,7 +142,7 @@ mapping exercise.
   readings with `kowalah_save_process` `kpis`. If they can't edit it, propose the change
   to its owner with `kowalah_propose_process_change`.
 - **With a map,** admins and core team adopt it with `kowalah_adopt_reference_map` and the
-  team's `org_unit_id`. Members suggest it through `raise-opportunity`.
+  team's `org_unit_id`. Members suggest it through `raise-idea`.
 - **Without a map,** offer to save their process with `kowalah_save_process` and
   `kowalah_save_process_step`: each step with its owner and how it's done today. Add KPIs
   with `kowalah_save_process` `kpis`: `baseline_value` now, `target_value` once agreed, and
@@ -152,7 +152,7 @@ mapping exercise.
 - **Weak steps:** check the shelf with `kowalah_find_accelerator` (for example "website
   requests", "content review"). Before a step goes to an agent, agree its check with the
   owner and save it with `kowalah_save_process_step_eval`. If nothing fits, offer
-  `raise-opportunity`.
+  `raise-idea`.
 
 ## Real numbers
 

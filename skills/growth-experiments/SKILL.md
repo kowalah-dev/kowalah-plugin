@@ -138,11 +138,11 @@ mapping exercise.
   readings with `kowalah_save_process` `kpis`. If they can't edit it, propose the change
   to its owner with `kowalah_propose_process_change`.
 - **The ideas:** each experiment idea can go on the organisation's backlog with
-  `kowalah_create_opportunity`, with its ICE scores and reasons, through
-  `raise-opportunity`. `kowalah_list_opportunities` shows what's already there, so ideas
+  `kowalah_create_idea`, with its ICE scores and reasons, through
+  `raise-idea`. `kowalah_list_ideas` shows what's already there, so ideas
   aren't raised twice.
 - **With a map,** admins and core team adopt it with `kowalah_adopt_reference_map` and the
-  team's `org_unit_id`. Members suggest it through `raise-opportunity`.
+  team's `org_unit_id`. Members suggest it through `raise-idea`.
 - **Without a map,** offer to save their process with `kowalah_save_process` and
   `kowalah_save_process_step`: each step with its owner and how it's done today. Add KPIs
   with `kowalah_save_process` `kpis`: `baseline_value` now, `target_value` once agreed, and
@@ -161,7 +161,7 @@ unfinished, not a win.
 ## Log what happened
 
 Offer to record what changed, only with a yes: a winning test's result through `outcomes`
-(on the process step or the opportunity it came from, linked to the team's goal), a KPI
+(on the process step or the idea it came from, linked to the team's goal), a KPI
 reading with `kowalah_save_process` `kpis` (`current_value`), and progress on the goal with
 `kowalah_record_goal_reading`. Without Kowalah, add a dated line to
 `marketing-team-context.md`.

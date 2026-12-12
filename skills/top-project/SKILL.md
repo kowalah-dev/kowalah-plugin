@@ -111,7 +111,7 @@ Offer at most two of these, each only with a yes:
   top of the list.
 
 If the work needs more than a conversation can give (an agent built, a connector, an
-expert), offer to ask Kowalah for help with `raise-opportunity`.
+expert), offer to ask Kowalah for help with `raise-idea`.
 
 ## Principles
 

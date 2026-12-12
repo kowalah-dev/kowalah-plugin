@@ -36,7 +36,7 @@ shared to keep it: add it, dated, to the context file.
 
 - `process_step`: "the enrichment agent saves two hours a day" is on the enrichment step.
   This is the most useful place, because the process then shows what it has delivered.
-- `process`, `org_unit` or `opportunity` when it's wider than one step.
+- `process`, `org_unit` or `idea` when it's wider than one step.
 - `organization` only for organisation-wide milestones.
 - `deliverable` or `expert_request` for value from a piece of Kowalah's work.
 

@@ -123,7 +123,7 @@ and core team adopt the map with `kowalah_adopt_reference_map` (`reference_map:
 map's steps, KPIs and benchmarks. Then capture how each step is done today: ask "how do
 you do this today?" and save its `current_disposition` with `kowalah_save_process_step`.
 Until a step is captured, its gap is unknown, not zero. Members can't adopt; offer
-`raise-opportunity` to ask their admin, naming the map.
+`raise-idea` to ask their admin, naming the map.
 
 ## Improve what we have
 
@@ -148,7 +148,7 @@ costs, and the two or three changes that matter most.
 **Weak steps and agents.** For any step they want to hand to AI, check the shelf before
 anyone builds: the step's `accelerators` in the reference map, then `kowalah_find_accelerator` with
 words for the work. The reference map's `agents` are the templates to start from. If nothing fits,
-offer `raise-opportunity`. Before a step goes to an agent, agree its check with the step's
+offer `raise-idea`. Before a step goes to an agent, agree its check with the step's
 owner, starting from the process's checks, or the reference map's; with Kowalah, save it with
 `kowalah_save_process_step_eval`.
 
