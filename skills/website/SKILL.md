@@ -1,6 +1,6 @@
 ---
 name: website
-description: Who owns the website, and is it doing its job? Run, improve or set up how your team owns and changes the website, from who owns which pages and how change requests come in to a monthly review of what converts, what's stale and what no longer matches your positioning. Not for writing the content (`content-production`) or deciding the messaging (`positioning-and-messaging`). Use for "who owns the website", "everyone wants changes to the site", "our website's out of date", "set up how we handle website requests", "review the website this month", "does our site match our messaging", or "where should our case studies and tools live on the site".
+description: Who owns the website, and is it doing its job? Run, improve or set up how your team owns and changes the website, from who owns which pages and how change requests come in to a monthly review of what converts, what's stale and what no longer matches your positioning. Not for writing the content (`content-production`) or deciding the messaging (`positioning-and-messaging`). Use for "who owns the website", "everyone wants changes to the site", "our website's out of date", "set up how we handle website requests", "review the website this month", "does our site match our messaging", or "where should our case studies and tools live on the site", or "we need to rebuild our website".
 ---
 
 # Website
@@ -12,8 +12,9 @@ come in and get published, a monthly look at what's working and what's stale, an
 that stays in line with the team's positioning.
 
 This skill is about running the website, not the specialist craft. Deep search engine
-work, conversion optimisation and site builds are jobs for a specialist. Say so when a
-request needs one, and stay out of it.
+work and conversion optimisation are jobs for a specialist. Say so when a request needs
+one, and stay out of it. A full rebuild has its own reference map: see **Rebuild the
+site** below.
 
 This skill is the method: how to run the conversation, what to produce and where the
 numbers come from. **The process itself (its steps, who or what runs each one, its KPIs,
@@ -50,7 +51,7 @@ into Kowalah.
    this work, ask. Read it with `kowalah_get_process`: its steps, owners, KPIs, baselines
    and targets are what you run from. If the team context doesn't link it yet, offer to
    add the link through `marketing-team-context`.
-2. **The reference map:** `kowalah_get_reference_map` with `website`. When they have their
+2. **The reference map:** `kowalah_get_reference_map` with `run-website`. When they have their
    own process, use the map only to compare: where theirs differs, benchmarks their KPIs
    don't have, and anything the map has added since they set theirs up. Theirs wins
    wherever the two differ: offer changes, never make them. When they have no process of
@@ -81,6 +82,8 @@ ask for it first.
 - **Set it up:** nobody clearly owns the site, or changes arrive by email and chat.
 - **Improve what we have:** there's a process, but the backlog grows, pages go stale, or
   the site says things the team no longer says.
+- **Rebuild the site:** the site no longer matches what they sell, or the team can't
+  change it themselves.
 
 ## Help with this one
 
@@ -92,6 +95,16 @@ ready for sign-off.
 2. **Flag stale or off-message pages** from the monthly review.
 3. **Draft copy changes** in the team's voice, within the claims they make and the ones
    they don't. Show them for sign-off. Nothing is published without an explicit yes.
+
+## Rebuild the site
+
+When the site no longer matches what they sell, or it's stuck on a platform or with an
+agency the team can't change, a refresh won't do: they need a rebuild. Read the
+`build-website` reference map with `kowalah_get_reference_map` and run the rebuild from it,
+from the goal and positioning through design, the stack, pages, copy and launch checks to
+the handover. Its last step hands the site back to this skill's way of running it. If the
+map isn't available, say so and help from what they have, without quoting benchmarks you
+can't source.
 
 ## Set it up
 
