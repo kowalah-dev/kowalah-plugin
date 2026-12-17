@@ -20,6 +20,8 @@ connector.
 
 - **Their role, their number and what they're working on are there:** play it back in one
   line and ask if that's still the top thing.
+- **They already have a top project in Kowalah:** `kowalah_list_projects` shows it first,
+  starred. Pick it up from where it is (its goal, its last update) rather than asking again.
 - **Their own layer is empty:** ask the three questions in `marketing-team-context`
   (role, the number they're measured on, the one thing on their list), one at a time, and
   nothing else. Offer to keep the answers.
@@ -35,6 +37,11 @@ it has to satisfy. Ask at most two questions to get there. If it ties to their n
 team goal (`kowalah_get_goals`), say so: that's what makes the win count.
 
 If they give you several things, ask which one matters most this week, and start there.
+
+Once it's in one sentence, offer to keep it as their top project, so the next conversation
+starts from it: `kowalah_save_project` with the title in their words, `is_top: true` and the
+goal it moves. Only on a yes. It works on every plan, and it's theirs: only they, their
+admins and core team can change it.
 
 ## 3. Bring what good looks like
 
@@ -145,9 +152,14 @@ Offer at most two of these, each only with a yes:
 - **Keep how you did it,** so next time is quicker and the team does it the same way. Use
   the matching skill's "Keep it in Kowalah" part. Say it in their words ("keep this as how
   we run events"), not as mapping a process.
-- **Record what it delivered** with `outcomes`, with their name on it. It's their win.
-- **What's next?** When the project is done, update `working_on` and ask what's now at the
-  top of the list.
+- **Record what it delivered** with `outcomes`, with their name on it and the project it
+  came from. It's their win.
+- **Post where it stands** on the project (`kowalah_post_project_update`): what moved, what's
+  next, anything blocked, so the team sees it without a meeting.
+- **What's next?** When the project is done, offer to mark it completed with
+  `kowalah_save_project`. It first lists anything still open under it: read that back, and
+  confirm only once they say yes. Then update `working_on` and ask what's now at the top of
+  the list.
 
 If the work needs more than a conversation can give (an agent built, a connector, an
 expert), offer to ask Kowalah for help with `raise-idea`.

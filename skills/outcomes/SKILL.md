@@ -50,6 +50,10 @@ contributed to the number. If the goal is a number that moved (meetings this mon
 also record the new value as a reading with `kowalah_record_goal_reading`, naming the
 source ("HubSpot pipeline report").
 
+**Credit the project it came from.** When the win came out of one of their projects (their
+top project, usually), set `project_id` from `kowalah_list_projects`, so it shows on the
+project too.
+
 **Link what produced it.** If an agent, skill or automation delivered it, set
 `ai_asset_id` (from `kowalah_get_ai_estate`), so the team can see which tools earn their
 keep.
