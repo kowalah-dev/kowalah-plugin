@@ -44,11 +44,16 @@ Find the id first: `kowalah_get_process` for steps, `kowalah_get_operating_model
 the team's processes. Members can only record on a deliverable or expert request they're a
 stakeholder on.
 
-**Link it to the goal it counts towards.** Read `kowalah_get_goals` and set `goal_id`: the
-team's pipeline or meetings target, usually. That's how the result is tied to what AI
-contributed to the number. If the goal is a number that moved (meetings this month, pipeline to date),
-also record the new value as a reading with `kowalah_record_goal_reading`, naming the
-source ("HubSpot pipeline report").
+**Link it to the number it moved.** Read `kowalah_get_numbers` and set `kpi_id`: the
+person's own number or the team's (pipeline created, meetings booked). If a target sits on
+that number, read `kowalah_get_goals` and set `goal_id` as well. That's how the result is
+tied to what AI contributed to the number. If the number moved (meetings this month,
+pipeline to date), also record the new value as a reading with `kowalah_record_reading`,
+naming the source ("HubSpot pipeline report").
+
+**Credit the project it came from.** When the win came out of one of their projects (their
+top project, usually), set `project_id` from `kowalah_list_projects`, so it shows on the
+project too.
 
 **Link what produced it.** If an agent, skill or automation delivered it, set
 `ai_asset_id` (from `kowalah_get_ai_estate`), so the team can see which tools earn their

@@ -150,10 +150,9 @@ not a zero.
 
 ## Log what happened
 
-Offer to record, only with a yes: KPI readings with `kowalah_save_process` `kpis`
-(`current_value`), opportunities from nurture as a reading on the team's goal with
-`kowalah_record_goal_reading`, and value delivered through `outcomes`. Without Kowalah,
-add a dated line to `marketing-team-context.md`.
+Offer to record, only with a yes: opportunities from nurture as a reading on the number
+with `kowalah_record_reading`, and value delivered through `outcomes`. Without Kowalah, add
+a dated line to `marketing-team-context.md`.
 
 ## Principles that hold whatever the version
 

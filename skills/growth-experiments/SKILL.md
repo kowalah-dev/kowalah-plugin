@@ -161,9 +161,8 @@ unfinished, not a win.
 ## Log what happened
 
 Offer to record what changed, only with a yes: a winning test's result through `outcomes`
-(on the process step or the idea it came from, linked to the team's goal), a KPI
-reading with `kowalah_save_process` `kpis` (`current_value`), and progress on the goal with
-`kowalah_record_goal_reading`. Without Kowalah, add a dated line to
+(on the process step or the idea it came from, linked to the team's goal), and a reading on
+the number it moved with `kowalah_record_reading`. Without Kowalah, add a dated line to
 `marketing-team-context.md`.
 
 ## Principles that hold whatever the version

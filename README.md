@@ -218,14 +218,14 @@ server.
 
 Read: `kowalah_get_context`, `kowalah_find_reference_map`, `kowalah_get_reference_map`,
 `kowalah_get_operating_model`, `kowalah_get_operating_model_unit`, `kowalah_get_process`,
-`kowalah_get_goals`, `kowalah_get_systems`, `kowalah_get_ai_estate`, `kowalah_get_vision`,
+`kowalah_get_goals`, `kowalah_get_numbers`, `kowalah_get_systems`, `kowalah_get_ai_estate`, `kowalah_get_vision`,
 `kowalah_get_update`, `kowalah_find_person`, `kowalah_find_accelerator`,
 `kowalah_list_ideas`
 
 Write: `kowalah_update_context`, `kowalah_adopt_reference_map`, `kowalah_save_process`,
 `kowalah_save_process_step`, `kowalah_save_process_step_eval`, `kowalah_propose_redesign`,
-`kowalah_propose_process_change`, `kowalah_save_goal`, `kowalah_record_goal_reading`,
-`kowalah_save_outcome`, `kowalah_save_person`, `kowalah_create_idea`
+`kowalah_propose_process_change`, `kowalah_save_number`, `kowalah_record_reading`,
+`kowalah_save_goal`, `kowalah_save_outcome`, `kowalah_save_person`, `kowalah_create_idea`
 
 All writes are permission-checked against the caller's role and position in the
 organisation. Where someone can't edit something directly, the tools route them to a

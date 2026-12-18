@@ -160,11 +160,11 @@ and the plan says so.
 
 ## Log what happened
 
-Offer to record, only with a yes: the plan's targets as goals, readings on them with
-`kowalah_record_goal_reading` as the period runs, KPI readings with
-`kowalah_save_process` `kpis` (`current_value`), and value delivered through `outcomes`.
-Without Kowalah, add a dated line to `marketing-team-context.md`. Offer to update the
-team's number in the context when the plan is agreed.
+Offer to record, only with a yes: the number the plan moves with `kowalah_save_number` and
+the plan's targets as goals on it, readings with `kowalah_record_reading` as the period
+runs, and value delivered through `outcomes`. Without Kowalah, add a dated line to
+`marketing-team-context.md`. Offer to update the team's number in the context when the plan
+is agreed.
 
 ## Principles that hold whatever the version
 

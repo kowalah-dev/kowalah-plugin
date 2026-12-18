@@ -201,9 +201,8 @@ Where there's no reliable benchmark, say that too.
 
 At the end, offer to record what changed, in one go and only with a yes. With Kowalah:
 
-- a KPI reading on their process: `kowalah_save_process` with `kpis` (`current_value`,
-  by id);
-- progress on the team's goal: `kowalah_record_goal_reading`, naming the source;
+- a reading on the number the work moves (a KPI on their process, or the team's number):
+  `kowalah_record_reading`, naming the source. A target on that number moves with it;
 - value delivered (hours saved, a meeting booked from a signal): offer `outcomes`.
 
 Without Kowalah, add a dated line to `marketing-team-context.md`. If they told you

@@ -18,8 +18,16 @@ They don't need to know what's in this plugin or in Kowalah. You do: bring it to
 Read the context first: `kowalah_get_context`, or `marketing-team-context.md` without the
 connector.
 
-- **Their role, their number and what they're working on are there:** play it back in one
-  line and ask if that's still the top thing.
+- **Open with their number.** `numbers.yours` in the context holds it, with its latest
+  reading, its trend and any target on it. Lead with where it stands in one line ("Pipeline
+  created is £410k against £600k for the quarter, 3 weeks to go"), then what they're
+  working on, and ask if that's still the top thing. No reading yet, or the last one is
+  older than its cadence: offer to read it now from their CRM or ask them for it.
+- **Their role and what they're working on are there, but no number:** play it back in one
+  line, ask if that's still the top thing, and offer to save their number as
+  `marketing-team-context` describes.
+- **They already have a top project in Kowalah:** `kowalah_list_projects` shows it first,
+  starred. Pick it up from where it is (its goal, its last update) rather than asking again.
 - **Their own layer is empty:** ask the three questions in `marketing-team-context`
   (role, the number they're measured on, the one thing on their list), one at a time, and
   nothing else. Offer to keep the answers.
@@ -32,9 +40,15 @@ Never ask for something the context already holds.
 
 What it is, when it's due, and what a win looks like: the number it moves, or the person
 it has to satisfy. Ask at most two questions to get there. If it ties to their number or a
-team goal (`kowalah_get_goals`), say so: that's what makes the win count.
+team target (`kowalah_get_numbers`, `kowalah_get_goals`), say so: that's what makes the
+win count, and it's what you work to move.
 
 If they give you several things, ask which one matters most this week, and start there.
+
+Once it's in one sentence, offer to keep it as their top project, so the next conversation
+starts from it: `kowalah_save_project` with the title in their words, `is_top: true` and the
+goal it moves. Only on a yes. It works on every plan, and it's theirs: only they, their
+admins and core team can change it.
 
 ## 3. Bring what good looks like
 
@@ -140,14 +154,22 @@ write both files and say where. Nothing goes to Kowalah from the kit without a y
 
 ## 7. After the win
 
-Offer at most two of these, each only with a yes:
+Offer at most two of these, each only with a yes. When the number moved, recording it is
+one of the two:
 
 - **Keep how you did it,** so next time is quicker and the team does it the same way. Use
   the matching skill's "Keep it in Kowalah" part. Say it in their words ("keep this as how
   we run events"), not as mapping a process.
-- **Record what it delivered** with `outcomes`, with their name on it. It's their win.
-- **What's next?** When the project is done, update `working_on` and ask what's now at the
-  top of the list.
+- **Record what moved:** a new reading on their number with `kowalah_record_reading`,
+  naming the source, so the target on it moves too.
+- **Record what it delivered** with `outcomes`, with their name on it, the number it moved
+  and the project it came from. It's their win.
+- **Post where it stands** on the project (`kowalah_post_project_update`): what moved, what's
+  next, anything blocked, so the team sees it without a meeting.
+- **What's next?** When the project is done, offer to mark it completed with
+  `kowalah_save_project`. It first lists anything still open under it: read that back, and
+  confirm only once they say yes. Then update `working_on` and ask what's now at the top of
+  the list.
 
 If the work needs more than a conversation can give (an agent built, a connector, an
 expert), offer to ask Kowalah for help with `raise-idea`.

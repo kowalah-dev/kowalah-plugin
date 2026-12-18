@@ -72,12 +72,12 @@ sets their home team on the People page. Meanwhile, read and write that team's l
 When their own layer is empty, ask these, one at a time, and nothing else:
 
 1. **Your role, and which team?** (`role`; their team from `kowalah_get_operating_model`)
-2. **The number you're measured on?** (`my_number`; offer to link the team's goal, see
-   "The number" below; never require it)
+2. **The number you're measured on?** (saved as their number, see "The number" below;
+   never require it)
 3. **The one thing on your list right now?** (`working_on`)
 
-Save them to their person layer once they've seen the wording, then go straight to that
-project with `top-project`. Don't ask anything else first.
+Save the role and the project to their person layer, and the number as above, once
+they've seen the wording, then go straight to that project with `top-project`. Don't ask anything else first.
 
 ## 3. The rest, when the work needs it
 
@@ -117,14 +117,23 @@ layer. Draft it in the conversation and suggest who to send it to; don't try the
 ## 4. The details that matter
 
 **The number.** It's the most useful thing in the context and the easiest to get wrong.
+It's what every other skill works to move, so keep it as a number, not as text.
 
-- With the connector, call `kowalah_get_goals` first. If the goal already exists, link to
-  it from `team_scope` (an item with `ref: { kind: "goal", id }`) and don't copy its
-  figures. Copied numbers go stale.
-- If there's no goal yet, offer to set one with `kowalah_save_goal`: a key result with
-  `baseline`, `target`, `target_date`, `value_unit` and `measured_by` ("HubSpot pipeline
-  report, monthly"). It saves as a draft that only leaders, its owner and its creator see.
-  Publish it (`status: "active"`) only when they say so.
+- With the connector, call `kowalah_get_numbers` first. If their number or the team's
+  already exists, use it and don't copy its figures. Copied numbers go stale.
+- **Their own number.** Offer to save it with `kowalah_save_number`: a name in their words
+  ("pipeline created"), `value_unit`, `aggregation` (`sum` for a count or total over a
+  period, `latest` for a level like win rate), `cadence` and where it's measured. It's
+  private to them unless they choose to share it with leadership or the team; say so.
+  Then offer a first reading with `kowalah_record_reading`, naming the source and, for a
+  `sum`, the period it covers.
+- **The team's number.** `kowalah_get_context` already shows the team's tracked numbers,
+  so `team_scope` names the number in words and doesn't copy its figures. If a target
+  exists, link it from `team_scope` (an item with `ref: { kind: "goal", id }`). For a new
+  target ("£6m by February"), offer `kowalah_save_goal` with `kpi_id`: a key result on that number with `target`,
+  `target_date` and, for a `sum`, `period_start`. It saves as a draft that only leaders,
+  its owner and its creator see. Publish it (`status: "active"`) only when they say so. A
+  target can't sit on a private number: offer to share the number first.
 - Without the connector, write the number, the date and where it's measured into the file.
 
 **People.** For each person in the team, find them with `kowalah_find_person` and link
