@@ -166,11 +166,10 @@ isn't set up in the CRM, say so: it's a finding, not a zero.
 
 ## Log what happened
 
-Offer, with a yes, to record KPI readings (`kowalah_save_process`, `kpis`,
-`current_value`), progress on the team's goal (`kowalah_record_goal_reading`, naming the
-source) and value delivered (`outcomes`). Without Kowalah, add a dated line to
-`marketing-team-context.md`. If you learned something new about the team, offer to update
-the context.
+Offer, with a yes, to record a reading on the number the work moves
+(`kowalah_record_reading`, naming the source; a target on it moves too) and value delivered
+(`outcomes`). Without Kowalah, add a dated line to `marketing-team-context.md`. If you
+learned something new about the team, offer to update the context.
 
 ## Principles that hold whatever the version
 
