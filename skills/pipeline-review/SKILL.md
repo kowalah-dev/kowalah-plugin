@@ -166,11 +166,10 @@ read is a finding, not a zero.
 
 ## Log what happened
 
-Offer to record, only with a yes: the latest pipeline figure as a reading on the team's
-goal with `kowalah_record_goal_reading` (naming the report), KPI readings with
-`kowalah_save_process` `kpis` (`current_value`), and value delivered through `outcomes`.
-Without Kowalah, add a dated line to `marketing-team-context.md`. If the target changed,
-offer to update the context.
+Offer to record, only with a yes: the latest pipeline figure as a reading on the number
+with `kowalah_record_reading` (naming the report; a target on it moves too), and value
+delivered through `outcomes`. Without Kowalah, add a dated line to
+`marketing-team-context.md`. If the target changed, offer to update the context.
 
 ## Principles that hold whatever the version
 

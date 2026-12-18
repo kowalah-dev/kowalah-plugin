@@ -191,10 +191,11 @@ nobody records is a finding.
 
 ## Log what happened
 
-Offer, in one go and only with a yes: a KPI reading with `kowalah_save_process` (`kpis`,
-`current_value`), progress on the team's goal with `kowalah_record_goal_reading`, and
-value delivered (a customer kept) through `outcomes`. Without Kowalah, add a dated line to
-`marketing-team-context.md`. Offer to update the context if something changed.
+Offer, in one go and only with a yes: a reading on the number the work moves with
+`kowalah_record_reading` (a KPI on the process or the team's number; a target on it moves
+too), and value delivered (a customer kept) through `outcomes`. Without Kowalah, add a
+dated line to `marketing-team-context.md`. Offer to update the context if something
+changed.
 
 ## Principles that hold whatever the version
 

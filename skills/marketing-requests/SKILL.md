@@ -159,11 +159,11 @@ zero.
 
 ## Log what happened
 
-Offer to record what changed, only with a yes: a KPI reading with `kowalah_save_process`
-`kpis` (`current_value`), progress on the team's goal with `kowalah_record_goal_reading`,
-and time won back through `outcomes`. Without Kowalah, add a dated line to
-`marketing-team-context.md`. If they told you something new about the team, offer to
-update the context.
+Offer to record what changed, only with a yes: a reading on the number the work moves with
+`kowalah_record_reading` (a KPI on the process or the team's number; a target on it moves
+too), and time won back through `outcomes`. Without Kowalah, add a dated line to
+`marketing-team-context.md`. If they told you something new about the team, offer to update
+the context.
 
 ## Principles that hold whatever the version
 

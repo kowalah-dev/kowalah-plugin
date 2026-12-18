@@ -162,8 +162,8 @@ lands, say so: that's a finding.
 
 ## Log what happened
 
-Offer to record what changed, only with a yes: a KPI reading with `kowalah_save_process`
-`kpis` (`current_value`), and value delivered through `outcomes`. Without Kowalah, date the
+Offer to record what changed, only with a yes: a reading on the number it moves with
+`kowalah_record_reading`, and value delivered through `outcomes`. Without Kowalah, date the
 Organisation section of `marketing-team-context.md`.
 
 ## Principles that hold whatever the version
