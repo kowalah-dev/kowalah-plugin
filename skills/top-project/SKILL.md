@@ -152,7 +152,27 @@ Then tell them, in three lines, what to do: make a project, paste the instructio
 the guide, and say "next step". Where you can write files (Cowork, Claude Code, Cursor),
 write both files and say where. Nothing goes to Kowalah from the kit without a yes.
 
-## 7. After the win
+## 7. The weekly move
+
+A project they have to remember to open loses to a busy week. Once the kit is set up,
+offer to bring the next step to them: "Want me to bring you the next move every Monday
+morning, with the first piece of work already drafted?"
+
+On a yes, follow `references/weekly-move.md`:
+
+- **Fill the gaps first.** The move needs their number and the top project, with a date.
+  If either is missing from their context, ask for it now and save it on their yes.
+- **Write the task,** from the template, for their surface: a weekly scheduled task in
+  Claude, or a scheduled task in ChatGPT. It reads, picks one move, drafts it, and closes
+  with what's new since last week and any change it suggests to itself.
+- **Show it, then create it.** Show the prompt, the day and time, and where the result
+  lands. Where you can create scheduled tasks, create it on their yes; otherwise give them
+  the prompt and the three clicks to add it.
+
+Every run drafts. It never sends, publishes, saves or changes a record, and it changes
+its own schedule or prompt only when they say yes in the run.
+
+## 8. After the win
 
 Offer at most two of these, each only with a yes. When the number moved, recording it is
 one of the two:
