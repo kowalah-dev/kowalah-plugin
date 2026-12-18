@@ -10,8 +10,8 @@
       "name": "kowalah",
       "displayName": "Kowalah",
       "source": "./",
-      "description": "For marketing team leaders rebuilding how their team works. Start from a reference process for your function, with KPIs and sourced benchmarks, so you can see what good looks like. Tell it the project you're on, such as a campaign, an event or leads going cold, and it drafts the plan, brief or reply. With a Kowalah account, the team's context, processes and goals sit in one place, so everyone works from the same playbook.",
-      "version": "1.2.0",
+      "description": "For marketing leaders and their teams with a revenue number to hit. A world-class marketing team in your pocket: tell it what's top of your list, such as pipeline behind for the quarter, leads going cold, an event to make pay off or next year's plan, and it pictures the project with you, then hands back the plan, brief or first draft. It works from what good teams do, with KPIs and sourced benchmarks. With a Kowalah account, the team's context, goals and results sit in one place.",
+      "version": "1.2.1",
       "author": {
         "name": "Kowalah",
         "url": "https://kowalah.com"
