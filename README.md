@@ -134,6 +134,7 @@ they can't edit, they can propose a change instead.
 | Skill | What it does |
 |---|---|
 | `/kowalah:top-project` | What's the one thing I can help you with? Start here. Tell it the project at the top of your list and it gets to work, bringing in your team's context, what good teams do, benchmarks, templates and the right skill below. |
+| `/kowalah:focus-and-coaching` | Where should your time go? What to focus on today, this week or this month, three things it can take off your plate, the goals for the quarter or the year, or coaching through a decision. Tied to your number, your goals and your projects. |
 | `/kowalah:marketing-team-context` | Three questions to start (your role, your number, your top project), then the rest of your team's context only as the work needs it: what you sell, who owns what, your tools. Every other skill reads it first. Also connects Kowalah and checks which organisation you landed in. |
 | `/kowalah:inbound-response` | How fast should we follow up leads, and who does it? Set up, improve or run inbound response and signal follow-up, from the form fill or buying signal to a meeting handed to sales. Replies to a lead and follow-ups on a signal are drafted for you to approve. |
 | `/kowalah:lead-handoff` | Sales says our leads are rubbish. Agree what a good lead is, scoring both teams trust, the handoff and the feedback that comes back. |
@@ -205,7 +206,7 @@ a finding, not a zero.
   mcp.json             The same Kowalah server, in the shape Cursor reads
 assets/                Plugin icon for Cursor and Codex
 .mcp.json              Registers mcp.kowalah.com as an authenticated HTTP connector
-skills/                Twenty-eight skills, one directory each. `marketing-team-context` also
+skills/                Twenty-nine skills, one directory each. `marketing-team-context` also
                        covers connecting and troubleshooting
 ```
 
