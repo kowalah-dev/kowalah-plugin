@@ -1,6 +1,6 @@
 ---
 name: top-project
-description: What's the one thing I can help you with? Start here. Tell it the project at the top of your list, such as a campaign, an event, leads going cold, next year's plan or a board update, and it gets to work, bringing in your team's context, what good teams do, benchmarks with their source, templates your organisation has already proven and the right skill for the job. Not for a job you've already named that has its own skill, such as `campaign-planning` or `inbound-response`. Use for "what can you help with", "help me get started", "here's what I'm working on", "I've got this to do this week", "where do I start", "what should I do first", or when Kowalah has just been connected.
+description: What's the one thing I can help you with? Start here. Tell it the project at the top of your list, such as a campaign, an event, leads going cold, next year's plan or a board update, and it gets to work, bringing in your team's context, what good teams do, benchmarks with their source, templates your organisation has already proven and the right skill for the job. Not for a job you've already named that has its own skill, such as `campaign-planning` or `inbound-response`, or for deciding where your day or week goes (`focus-and-coaching`). Use for "what can you help with", "help me get started", "here's what I'm working on", "I've got this to do this week", "where do I start", "what should I do first", or when Kowalah has just been connected.
 ---
 
 # Your top project
