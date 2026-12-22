@@ -172,7 +172,7 @@ one of the two:
   the list.
 
 If the work needs more than a conversation can give (an agent built, a connector, an
-expert), offer to ask Kowalah for help with `raise-idea`.
+expert), offer to ask Kowalah for a person with `expert-help`.
 
 ## Principles
 
