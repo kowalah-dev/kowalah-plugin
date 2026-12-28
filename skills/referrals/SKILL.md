@@ -56,7 +56,7 @@ too. Read from their tools; never copy customer data into Kowalah.
    their own, the map is the starting point. Use it as it returns it (`why_it_matters`,
    `steps` and `transitions`, and each step's `recommended_disposition`,
    `redesign_pattern`, `escalation_trigger`, `kpis` and `checks`), say which version, and
-   offer to adopt it.
+   apply it to the work now. Offer to set it up as their own only after a win.
 3. **Neither:** say plainly that Kowalah has no reference process for this yet, and build
    the process with them from how they work today and good practice. Label it as theirs,
    not a Kowalah reference, and quote no benchmark you can't source. Offer to keep it in
@@ -72,7 +72,7 @@ the steps). Carry on with the principles at the end of this skill.
 
 Start with **Help with this one**: the work in front of them, whenever it's due. Setting
 up or improving how the team does it every time is an offer for after a win, unless they
-ask for it first.
+ask for it first. Never show these as a menu to choose from.
 
 - **Help with this one:** decide who to ask this week, and draft the asks.
 
