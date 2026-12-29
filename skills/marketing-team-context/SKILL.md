@@ -1,6 +1,6 @@
 ---
 name: marketing-team-context
-description: What Kowalah knows about you and your team, so nobody has to explain it twice. Starts with three questions (your role, the number you're measured on, your top project) and fills in the rest only as the work needs it, such as what you sell and to whom, who owns what and your tools. Not for getting the top project done (`top-project`) or for positioning and messaging (`positioning-and-messaging`). Use for "set up my team", "here's what we do", "what do you know about my team", "update our context", "we've hired someone", "we've changed CRM", "our target changed", or when Kowalah has just been connected.
+description: What Kowalah knows about you and your team, so nobody has to explain it twice. Fills in your role, the number you're measured on and your top project only as the work needs it, along with what you sell and to whom, who owns what and your tools. Not for getting the top project done (`top-project`) or for positioning and messaging (`positioning-and-messaging`). Use for "set up my team", "here's what we do", "what do you know about my team", "update our context", "we've hired someone", "we've changed CRM", "our target changed". Just connected Kowalah? Start with `top-project`.
 ---
 
 # Marketing team context
@@ -9,9 +9,9 @@ For the marketing team leader and anyone in their team. Every other skill reads 
 context before it asks anything, so they say once what the business sells, what the team is
 on the hook for and who does what, and never have to say it again.
 
-**The point is the work, not the set-up.** Three questions, then straight on to the project
-at the top of their list. Everything else is asked when a task needs it, one or two things
-at a time, and kept. Never a questionnaire. A half-filled context that's true beats a full
+**The point is the work, not the set-up.** Someone new, with no request to set anything up,
+starts with `top-project` and gets something useful before any of this. Everything else is
+asked when a task needs it, one or two things at a time, and kept. Never a questionnaire. A half-filled context that's true beats a full
 one that's guessed.
 
 ## Where it's kept
@@ -24,6 +24,11 @@ team shares the organisation and team layers:
 | Organisation | Everyone in the organisation | What we do and for whom, customers and ICP tiers, positioning, voice, claims we don't make, competitors |
 | Team | Everyone in the organisation | What the team owns and its share of the number, ICP focus, channels and systems, playbooks adopted, team voice, handoffs |
 | Person | Only that person | Their role, what they're working on, their number, how they like help |
+
+**How the team does one piece of work well is a playbook,** and it doesn't go in a layer. It
+goes on the process it's about, or on the flow when it holds across several processes. Each
+holds one. The context lists every playbook they can read as a line saying when to use it,
+so 20 of them cost no more to carry than one. See "Playbooks" below.
 
 **Without the connector,** keep it in a file called `marketing-team-context.md`:
 
@@ -57,7 +62,10 @@ layer, note:
 - sections already **stated** (confirmed by a person): use them, don't ask again;
 - sections that are **draft** (proposed, never confirmed): show them and ask if they're
   right;
-- `missing_sections`, each with the question to ask.
+- `missing_sections`, each with the question to ask;
+- `playbooks`: one line each, with `use_when`. The words aren't included. When one fits the
+  task, open it with `kowalah_get_context` and that line's `scope`, `scope_id` and
+  `section_key`, before doing the work. Open only the ones that fit.
 
 Play back what you know in a few lines before asking anything: "Here's what Kowalah already
 has about you and the team. Three things are missing."
@@ -67,9 +75,10 @@ which team they lead, find it with `kowalah_get_operating_model`, and tell them 
 sets their home team on the People page. Meanwhile, read and write that team's layer with
 `scope: "org_unit"` and its id.
 
-## 2. Three questions to start
+## 2. Three things worth keeping
 
-When their own layer is empty, ask these, one at a time, and nothing else:
+When they ask to be set up, or after their first useful output with their own layer still
+empty, get these, one at a time, skipping any they've already said:
 
 1. **Your role, and which team?** (`role`; their team from `kowalah_get_operating_model`)
 2. **The number you're measured on?** (saved as their number, see "The number" below;
@@ -156,6 +165,28 @@ their team's unit in `kowalah_get_operating_model_unit` first: a process already
 there is the record, so link it (`ref: { kind: "process", id }`) rather than redescribing
 it. Don't map processes here. Each process skill offers to set up or map its own process.
 
+**Playbooks.** When they tell you how they do something well (the rules, the judgement calls,
+what good looks like), or hand you a document that says so, offer to keep it.
+
+1. **Find its home.** Look for the process first (`kowalah_get_operating_model_unit`). A rule
+   that holds across several processes goes on the flow that joins them
+   (`kowalah_get_flows`).
+2. **No process yet?** Offer to create a draft with `kowalah_save_process`: a name and a team
+   are enough, no steps needed. If they'd rather not, or can't, save it on the team as
+   `custom:<name>` with a `summary`, and it can move later.
+3. **Read what's there.** If a playbook exists, change the passage that changed (`op: "edit"`)
+   rather than writing it again.
+4. **Save it** with `scope: "process"` or `"flow"`, its `scope_id` and
+   `section_key: "playbook"`. It needs a `summary` that says when to use it ("Before you reply
+   to a new lead"), not what it is ("Our inbound playbook"): that line is all another
+   conversation sees when it decides whether to open it. Up to 10,000 characters.
+5. **If they can't edit it,** say who can. A process's playbook is changed by whoever can edit
+   the process, a flow's by its owner, admins and core team.
+
+Never merge several playbooks into one section, and never paste one into the team layer:
+that loads all of it on every task. Give any long custom section already there a `summary`,
+with their yes, so it's listed instead.
+
 ## 5. Save it
 
 **Nothing is saved until they've seen it.** Show the wording you'll save, layer by layer,
@@ -165,6 +196,9 @@ then:
   `source: "proposed"` (a draft) unless they've confirmed the exact wording, then
   `"stated"`. A draft can't overwrite a stated section: if they want to change a stated
   section, they confirm the new wording and you save it as stated.
+- Pass each existing section's `updated_at` as `if_updated_at`. If someone has changed it
+  since, the save is refused: read it again and show them the difference.
+- When they agree a draft as it stands, `op: "confirm"` it rather than sending it again.
 - Give a one-line `reason` for team and organisation changes. Everyone in the organisation
   can see that history.
 - Never store Kowalah's own labels for a person or their attitude to AI.

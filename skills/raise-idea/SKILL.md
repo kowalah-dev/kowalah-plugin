@@ -1,18 +1,21 @@
 ---
 name: raise-idea
-description: Raise an idea for where AI could help your team, properly. Check what already exists, say what it would move, score it, and put it on your organisation's backlog for triage. Not for testing a growth idea yourself (`growth-experiments`). Use for "I've got an idea", "we should look into", "can we get help with", "raise this with Kowalah", "log this for later", or when a process review turns up a gap someone wants to act on.
+description: Raise an idea for where AI could help your team, properly. Check what already exists, say what it would move, score it, and put it on your organisation's backlog for triage. Not for testing a growth idea yourself (`growth-experiments`), or for asking Kowalah for a person or sending it feedback (`expert-help`). Use for "I've got an idea", "we should look into", "put this on our backlog", "log this for later", or when a process review turns up a gap someone wants to act on.
 ---
 
 # Raise an idea
 
-`kowalah_create_idea` is the single way in for anything a team might want help
-with: a quick question, a piece of work, a new agent, a project to scope. **They don't
+`kowalah_create_idea` is the single way onto the organisation's backlog for anything a
+team might want help with: a quick question, a piece of work, a new agent, a project to scope. **They don't
 need to decide in advance which it is.** They describe what they're trying to do. Anyone in
 the organisation can raise one.
 
 **The organisation triages its own backlog.** Its admins and core team review what's
 raised, shortlist and score it, and decide where each idea goes: the team itself, a
 partner, or Kowalah. Kowalah is one place an idea can go, not the gate.
+
+**It doesn't send Kowalah a message.** If they want a person at Kowalah now, or have
+feedback on Kowalah itself, use `expert-help`.
 
 This skill is the four things to do before raising it. Skipping them is how thin ideas
 that nobody can score end up on the backlog.

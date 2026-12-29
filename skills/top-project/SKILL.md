@@ -1,6 +1,6 @@
 ---
 name: top-project
-description: What's the one thing I can help you with? Start here. Tell it the project at the top of your list, such as a campaign, an event, leads going cold, next year's plan or a board update, and it gets to work, bringing in your team's context, what good teams do, benchmarks with their source, templates your organisation has already proven and the right skill for the job. Not for a job you've already named that has its own skill, such as `campaign-planning` or `inbound-response`. Use for "what can you help with", "help me get started", "here's what I'm working on", "I've got this to do this week", "where do I start", "what should I do first", or when Kowalah has just been connected.
+description: What's the one thing I can help you with? Start here. Tell it the project at the top of your list, such as a campaign, an event, leads going cold, next year's plan or a board update, and it gets to work, bringing in your team's context, what good teams do, benchmarks with their source, templates your organisation has already proven and the right skill for the job. Not for a job you've already named that has its own skill, such as `campaign-planning` or `inbound-response`, or for deciding where your day or week goes (`focus-and-coaching`). Use for "what can you help with", "help me get started", "here's what I'm working on", "I've got this to do this week", "where do I start", "what should I do first", or when Kowalah has just been connected.
 ---
 
 # Your top project
@@ -12,6 +12,29 @@ step they can use straight away.
 Not a set-up exercise, not a process map, not a list of twelve ideas.
 
 They don't need to know what's in this plugin or in Kowalah. You do: bring it to them.
+
+## The first time: useful in one reply
+
+New to Kowalah, or nothing in their own layer yet? Do this first, and only this:
+
+1. **Ask one question:** "What growth problem is top of your list this week?" If they've
+   already said, don't ask. No menu of modes, no role or number questions, no set-up.
+2. **Apply the map in the same reply.** Read `kowalah_get_context`, choose the reference
+   map that fits (`kowalah_find_reference_map`, then `kowalah_get_reference_map`) and use
+   it on their problem: the principle that matters most here, the KPI to watch with its
+   benchmark and source, where this usually goes wrong, and the first thing to do or a
+   draft they can use today. Make it about their situation, not a summary of the map.
+   Say in one line what you assumed, and ask at most one question to sharpen it.
+3. **Then the offer, once:** "Want to save what we just did as a reusable Skill in your
+   account, or track it as a process in Kowalah?"
+   - **A Skill:** use this assistant's own way of making one. If it has none, write the
+     instructions out for them to paste.
+   - **A process:** use the matching skill's "Keep it in Kowalah" part.
+   - **Neither:** carry on with the work, and don't ask again.
+
+Their role and number come up as the work needs them. Offer to keep them, with the
+problem as their top project, once they've had something useful. The steps below are for
+carrying on, and for anyone who has been here before.
 
 ## 1. Know who you're helping
 
@@ -28,9 +51,8 @@ connector.
   `marketing-team-context` describes.
 - **They already have a top project in Kowalah:** `kowalah_list_projects` shows it first,
   starred. Pick it up from where it is (its goal, its last update) rather than asking again.
-- **Their own layer is empty:** ask the three questions in `marketing-team-context`
-  (role, the number they're measured on, the one thing on their list), one at a time, and
-  nothing else. Offer to keep the answers.
+- **Their own layer is empty:** follow "The first time" above. Don't ask for their role or
+  number before they've had something useful.
 - **The first time they connect,** check which organisation they landed in, as
   `marketing-team-context` describes, before saving anything.
 
@@ -154,7 +176,8 @@ write both files and say where. Nothing goes to Kowalah from the kit without a y
 
 ## 7. After the win
 
-Offer at most two of these, each only with a yes. When the number moved, recording it is
+The first time, the only offer is the Skill or process one in "The first time" above. After
+that, offer at most two of these, each only with a yes. When the number moved, recording it is
 one of the two:
 
 - **Keep how you did it,** so next time is quicker and the team does it the same way. Use
@@ -172,7 +195,7 @@ one of the two:
   the list.
 
 If the work needs more than a conversation can give (an agent built, a connector, an
-expert), offer to ask Kowalah for help with `raise-idea`.
+expert), offer to ask Kowalah for a person with `expert-help`.
 
 ## Principles
 

@@ -134,6 +134,7 @@ they can't edit, they can propose a change instead.
 | Skill | What it does |
 |---|---|
 | `/kowalah:top-project` | What's the one thing I can help you with? Start here. Tell it the project at the top of your list and it gets to work, bringing in your team's context, what good teams do, benchmarks, templates and the right skill below. |
+| `/kowalah:focus-and-coaching` | Where should your time go? What to focus on today, this week or this month, three things it can take off your plate, the goals for the quarter or the year, or coaching through a decision. Tied to your number, your goals and your projects. |
 | `/kowalah:marketing-team-context` | Three questions to start (your role, your number, your top project), then the rest of your team's context only as the work needs it: what you sell, who owns what, your tools. Every other skill reads it first. Also connects Kowalah and checks which organisation you landed in. |
 | `/kowalah:inbound-response` | How fast should we follow up leads, and who does it? Set up, improve or run inbound response and signal follow-up, from the form fill or buying signal to a meeting handed to sales. Replies to a lead and follow-ups on a signal are drafted for you to approve. |
 | `/kowalah:lead-handoff` | Sales says our leads are rubbish. Agree what a good lead is, scoring both teams trust, the handoff and the feedback that comes back. |
@@ -161,6 +162,7 @@ they can't edit, they can propose a change instead.
 | `/kowalah:spot-ideas` | Talk through your team's work and find where AI would help you hit your number, starting from what you already run and what already exists. |
 | `/kowalah:outcomes` | Record what your team's AI work has delivered, on the step it happened in and against the goal it counts towards, and report it honestly: verified apart from claimed, recurring apart from one-off. |
 | `/kowalah:raise-idea` | Raise an idea properly: check what exists, say what it would move, score it, and put it on your organisation's backlog. |
+| `/kowalah:expert-help` | Need a person? Ask Kowalah for an expert to do one tightly scoped piece of work, or for a forward-deployed marketer, sales leader or engineer to work with your team. Also where to report something broken or suggest an improvement to Kowalah. You see the message before it's sent. |
 
 You don't need to know which skill to use: say what you're working on and the right one
 picks it up. The slash commands are there when you want to be explicit.
@@ -205,7 +207,7 @@ a finding, not a zero.
   mcp.json             The same Kowalah server, in the shape Cursor reads
 assets/                Plugin icon for Cursor and Codex
 .mcp.json              Registers mcp.kowalah.com as an authenticated HTTP connector
-skills/                Twenty-eight skills, one directory each. `marketing-team-context` also
+skills/                Thirty skills, one directory each. `marketing-team-context` also
                        covers connecting and troubleshooting
 ```
 
@@ -225,7 +227,8 @@ Read: `kowalah_get_context`, `kowalah_find_reference_map`, `kowalah_get_referenc
 Write: `kowalah_update_context`, `kowalah_adopt_reference_map`, `kowalah_save_process`,
 `kowalah_save_process_step`, `kowalah_save_process_step_eval`, `kowalah_propose_redesign`,
 `kowalah_propose_process_change`, `kowalah_save_number`, `kowalah_record_reading`,
-`kowalah_save_goal`, `kowalah_save_outcome`, `kowalah_save_person`, `kowalah_create_idea`
+`kowalah_save_goal`, `kowalah_save_outcome`, `kowalah_save_person`, `kowalah_create_idea`,
+`kowalah_contact_us`
 
 All writes are permission-checked against the caller's role and position in the
 organisation. Where someone can't edit something directly, the tools route them to a
@@ -236,12 +239,15 @@ connectors; they never copy that data into Kowalah.
 
 The connector authenticates via OAuth and scopes every query to the organisations the
 signed-in user is an accepted member of. Clients never see other clients' data, and several
-internal fields are stripped before anything reaches Claude. See
+internal fields are stripped before anything reaches Claude. One tool, `kowalah_contact_us`,
+sends Kowalah's team a message: only the words you approved, with your name, email address
+and organisation. See
 [kowalah.com/privacy-policy](https://www.kowalah.com/privacy-policy).
 
 ## Support
 
-Issues with the plugin: open an issue on this repo.
+Issues with the plugin: tell Claude ("tell Kowalah this is broken"), or open an issue on this
+repo.
 Anything about your Kowalah account: your Kowalah team.
 
 MIT licensed.
