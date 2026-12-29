@@ -1,6 +1,6 @@
 ---
 name: marketing-team-context
-description: What Kowalah knows about you and your team, so nobody has to explain it twice. Starts with three questions (your role, the number you're measured on, your top project) and fills in the rest only as the work needs it, such as what you sell and to whom, who owns what and your tools. Not for getting the top project done (`top-project`) or for positioning and messaging (`positioning-and-messaging`). Use for "set up my team", "here's what we do", "what do you know about my team", "update our context", "we've hired someone", "we've changed CRM", "our target changed", or when Kowalah has just been connected.
+description: What Kowalah knows about you and your team, so nobody has to explain it twice. Fills in your role, the number you're measured on and your top project only as the work needs it, along with what you sell and to whom, who owns what and your tools. Not for getting the top project done (`top-project`) or for positioning and messaging (`positioning-and-messaging`). Use for "set up my team", "here's what we do", "what do you know about my team", "update our context", "we've hired someone", "we've changed CRM", "our target changed". Just connected Kowalah? Start with `top-project`.
 ---
 
 # Marketing team context
@@ -9,9 +9,9 @@ For the marketing team leader and anyone in their team. Every other skill reads 
 context before it asks anything, so they say once what the business sells, what the team is
 on the hook for and who does what, and never have to say it again.
 
-**The point is the work, not the set-up.** Three questions, then straight on to the project
-at the top of their list. Everything else is asked when a task needs it, one or two things
-at a time, and kept. Never a questionnaire. A half-filled context that's true beats a full
+**The point is the work, not the set-up.** Someone new, with no request to set anything up,
+starts with `top-project` and gets something useful before any of this. Everything else is
+asked when a task needs it, one or two things at a time, and kept. Never a questionnaire. A half-filled context that's true beats a full
 one that's guessed.
 
 ## Where it's kept
@@ -67,9 +67,10 @@ which team they lead, find it with `kowalah_get_operating_model`, and tell them 
 sets their home team on the People page. Meanwhile, read and write that team's layer with
 `scope: "org_unit"` and its id.
 
-## 2. Three questions to start
+## 2. Three things worth keeping
 
-When their own layer is empty, ask these, one at a time, and nothing else:
+When they ask to be set up, or after their first useful output with their own layer still
+empty, get these, one at a time, skipping any they've already said:
 
 1. **Your role, and which team?** (`role`; their team from `kowalah_get_operating_model`)
 2. **The number you're measured on?** (saved as their number, see "The number" below;
