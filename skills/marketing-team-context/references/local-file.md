@@ -37,5 +37,9 @@ The number: <target>, by <date>, measured in <report or system>. Today: <value> 
 ### How I like help
 ```
 
+A playbook (how the team does one piece of work well) gets its own file, such as
+`playbook-webinars.md`. List it under "Processes we run today" with a line saying when to use
+it, and open it only when the task needs it.
+
 Keep the **Me** section only in the leader's own copy. If the file is shared with the
 team, take it out first.
