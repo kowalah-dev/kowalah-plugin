@@ -15,3 +15,12 @@ the Microsoft 365 Copilot package uses.
   `scripts/verify.sh`, which builds from a released tag of this repo.
 - Never commit tenant IDs, app IDs, client names, client data or test results.
 - British English, plain and short.
+
+## Testing and scope
+
+Claude checks its own work more since Opus 5.6, so long runs come from re-testing rather than from the work itself.
+
+- Run the tests for what you changed, once. Run the full set of checks once at the end.
+- Don't benchmark, compare old and new, or re-run passing tests unless asked.
+- Do what was asked. If you notice other work worth doing, list it at the end and leave it alone.
+- For a bug that's hard to reproduce, or a risky change such as a migration, check as much as you need to.
