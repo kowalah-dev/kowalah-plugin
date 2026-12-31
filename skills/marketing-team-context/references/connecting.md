@@ -61,6 +61,12 @@ their `organizations` (each with `id`, `name` and `role`).
 
 ## If something fails
 
+If it isn't one of these, look it up. With the connector working, search Kowalah's docs with
+`kowalah_search_docs`, using a few keywords and nothing about the user or their company.
+Without it, or if that tool isn't there, use
+https://docs.kowalah.com/get-started/troubleshooting: read it if you can open web pages,
+otherwise give them the link.
+
 - **No Kowalah tools at all, or every call fails:** the connector isn't connected. The
   skills load either way, so this is easy to miss. Walk them through Connecting.
 - **401 or an authentication error:** the session expired. Sign in again.

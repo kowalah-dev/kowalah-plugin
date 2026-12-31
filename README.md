@@ -222,7 +222,7 @@ Read: `kowalah_get_context`, `kowalah_find_reference_map`, `kowalah_get_referenc
 `kowalah_get_operating_model`, `kowalah_get_operating_model_unit`, `kowalah_get_process`,
 `kowalah_get_goals`, `kowalah_get_numbers`, `kowalah_get_systems`, `kowalah_get_ai_estate`, `kowalah_get_vision`,
 `kowalah_get_update`, `kowalah_find_person`, `kowalah_find_accelerator`,
-`kowalah_list_ideas`
+`kowalah_list_ideas`, `kowalah_search_docs`
 
 Write: `kowalah_update_context`, `kowalah_adopt_reference_map`, `kowalah_save_process`,
 `kowalah_save_process_step`, `kowalah_save_process_step_eval`, `kowalah_propose_redesign`,
@@ -241,10 +241,14 @@ The connector authenticates via OAuth and scopes every query to the organisation
 signed-in user is an accepted member of. Clients never see other clients' data, and several
 internal fields are stripped before anything reaches Claude. One tool, `kowalah_contact_us`,
 sends Kowalah's team a message: only the words you approved, with your name, email address
-and organisation. See
+and organisation. `kowalah_search_docs` sends the search words, and nothing about you, to
+Mintlify, which hosts our docs. See
 [kowalah.com/privacy-policy](https://www.kowalah.com/privacy-policy).
 
 ## Support
+
+Stuck? Start with [troubleshooting](https://docs.kowalah.com/get-started/troubleshooting), or
+ask Claude how to do something in Kowalah and it searches the docs for you.
 
 Issues with the plugin: tell Claude ("tell Kowalah this is broken"), or open an issue on this
 repo.
