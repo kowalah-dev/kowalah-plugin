@@ -197,6 +197,10 @@ one of the two:
 If the work needs more than a conversation can give (an agent built, a connector, an
 expert), offer to ask Kowalah for a person with `expert-help`.
 
+If they ask how to do something in Kowalah itself, look it up with `kowalah_search_docs` (or
+send them to https://docs.kowalah.com) rather than answering from memory, then go back to
+the project.
+
 ## Principles
 
 - The work comes first. Never open with set-up, a questionnaire or a process map. A picture

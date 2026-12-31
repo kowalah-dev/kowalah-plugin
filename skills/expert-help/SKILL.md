@@ -57,10 +57,17 @@ answer: Kowalah works it out with them.
 
 Keep it quick. They're doing Kowalah a favour.
 
+**Check the docs first when something isn't working or they can't see how to do it.** Search
+with `kowalah_search_docs`, using a few keywords and nothing about them or their company. If
+the docs have the fix, give it with the link, and don't send anything unless they still want
+to. No such tool? Point them to https://docs.kowalah.com/get-started/troubleshooting.
+
 - **Something's broken** (`bug`): what they asked for, what happened, what they expected.
   Name the tool, skill or page in `about`, and include the error message. If it failed in
   this conversation, you already have all of this, so don't ask for it. Try the obvious fix
   first: `marketing-team-context` covers connecting and signing in.
+- **A docs page is wrong or out of date** (`bug`): what it says, what's true, and the page's
+  link in `about`.
 - **It could be better** (`idea`): what they were trying to do and what would have helped.
 - **Anything else** (`other`): in their words, praise included.
 
